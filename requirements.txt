@@ -1,7 +1,8 @@
 numpy==2.4.2
 pandas==2.3.3
 scikit-learn==1.8.0
-xgboost==3.2.0
+xgboost==3.2.0; sys_platform != "linux"
+xgboost-cpu==3.2.0; sys_platform == "linux"
 streamlit==1.55.0
 plotly==7.1.0
 requests==2.32.5
