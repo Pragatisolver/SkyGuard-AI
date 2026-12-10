@@ -1,0 +1,61 @@
+{
+  "source": "Open-Meteo / ERA5 historical reanalysis (model-based; not raw AWS measurements)",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.076&longitude=72.8777&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&timezone=UTC&models=era5&temperature_unit=celsius",
+  "documentation": "https://open-meteo.com/en/docs/historical-weather-api",
+  "location": "Mumbai",
+  "requested_coordinates": [
+    19.076,
+    72.8777
+  ],
+  "returned_coordinates": [
+    19.0,
+    73.0
+  ],
+  "elevation": 6.0,
+  "start": "2025-01-01 00:00:00+00:00",
+  "end": "2025-12-31 23:00:00+00:00",
+  "records": 8760,
+  "units": {
+    "temperature": "\u00b0C",
+    "pressure": "hPa",
+    "humidity": "%"
+  },
+  "model": "era5",
+  "timezone": "UTC",
+  "quality": {
+    "records": 8760,
+    "duplicate_timestamps": 0,
+    "missing": {
+      "temperature": 0,
+      "pressure": 0,
+      "humidity": 0
+    },
+    "invalid": {
+      "temperature": 0,
+      "pressure": 0,
+      "humidity": 0
+    },
+    "non_hourly_intervals": 0,
+    "units": {
+      "temperature": "\u00b0C",
+      "pressure": "hPa",
+      "humidity": "%"
+    },
+    "ranges": {
+      "temperature": [
+        16.9,
+        35.5
+      ],
+      "pressure": [
+        995.0,
+        1017.4
+      ],
+      "humidity": [
+        25.0,
+        98.0
+      ]
+    }
+  },
+  "downloaded_at": "2026-12-09T16:42:46.401340+00:00",
+  "sha256": "f1dc9fddb2315be284f1915af1d0c41c3ff2e489e6d2741aa0ccb0e5857563d9"
+}

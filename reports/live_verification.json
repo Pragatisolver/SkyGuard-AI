@@ -1,0 +1,32 @@
+[
+  {
+    "city": "Agartala",
+    "timestamp": "2026-12-10 05:00:00+00:00",
+    "context_rows": 102,
+    "last_gap": 0.0,
+    "decision": "NORMAL",
+    "model_score": 0.01691817305982113,
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=23.8315&longitude=91.2868&current=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&hourly=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&past_days=4&forecast_days=1&timezone=UTC&temperature_unit=celsius",
+    "retrieved_at": "2026-12-10T05:07:27.685211+00:00"
+  },
+  {
+    "city": "Mumbai",
+    "timestamp": "2026-12-10 05:00:00+00:00",
+    "context_rows": 102,
+    "last_gap": 0.0,
+    "decision": "NORMAL",
+    "model_score": 0.02781660296022892,
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=19.076&longitude=72.8777&current=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&hourly=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&past_days=4&forecast_days=1&timezone=UTC&temperature_unit=celsius",
+    "retrieved_at": "2026-12-10T05:07:29.056120+00:00"
+  },
+  {
+    "city": "New Delhi",
+    "timestamp": "2026-12-10 05:00:00+00:00",
+    "context_rows": 102,
+    "last_gap": 0.0,
+    "decision": "NORMAL",
+    "model_score": 0.023422833532094955,
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=28.6139&longitude=77.209&current=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&hourly=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&past_days=4&forecast_days=1&timezone=UTC&temperature_unit=celsius",
+    "retrieved_at": "2026-12-10T05:07:26.152705+00:00"
+  }
+]

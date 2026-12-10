@@ -1,0 +1,331 @@
+{
+  "evaluation": "Held-out chronological test: clean records plus independently injected copies; no field-failure labels.",
+  "positive_class": "Injected, actually modified sensor reading",
+  "confusion_matrix_axes": "rows: actual [normal, fault]; columns: predicted [normal, fault]",
+  "xgboost": {
+    "accuracy": 0.970054063186349,
+    "precision": 0.9122023809523809,
+    "recall": 0.6747385800770501,
+    "f1": 0.7757038911736792,
+    "false_positive_rate": 0.005398234136968754,
+    "confusion_matrix": [
+      [
+        21741,
+        118
+      ],
+      [
+        591,
+        1226
+      ]
+    ],
+    "records": 23676,
+    "positives": 1817,
+    "per_fault_type": {
+      "spike": {
+        "records": 27,
+        "recall": 0.48148148148148145
+      },
+      "stuck": {
+        "records": 381,
+        "recall": 0.6902887139107612
+      },
+      "drift": {
+        "records": 445,
+        "recall": 0.33707865168539325
+      },
+      "missing": {
+        "records": 98,
+        "recall": 1.0
+      },
+      "invalid": {
+        "records": 441,
+        "recall": 1.0
+      },
+      "bias": {
+        "records": 425,
+        "recall": 0.6141176470588235
+      }
+    }
+  },
+  "xgboost_with_qc": {
+    "accuracy": 0.970054063186349,
+    "precision": 0.9122023809523809,
+    "recall": 0.6747385800770501,
+    "f1": 0.7757038911736792,
+    "false_positive_rate": 0.005398234136968754,
+    "confusion_matrix": [
+      [
+        21741,
+        118
+      ],
+      [
+        591,
+        1226
+      ]
+    ],
+    "records": 23676,
+    "positives": 1817,
+    "per_fault_type": {
+      "spike": {
+        "records": 27,
+        "recall": 0.48148148148148145
+      },
+      "stuck": {
+        "records": 381,
+        "recall": 0.6902887139107612
+      },
+      "drift": {
+        "records": 445,
+        "recall": 0.33707865168539325
+      },
+      "missing": {
+        "records": 98,
+        "recall": 1.0
+      },
+      "invalid": {
+        "records": 441,
+        "recall": 1.0
+      },
+      "bias": {
+        "records": 425,
+        "recall": 0.6141176470588235
+      }
+    }
+  },
+  "threshold_baseline": {
+    "accuracy": 0.9486399729684069,
+    "precision": 0.9044414535666218,
+    "recall": 0.3698403962575674,
+    "f1": 0.525,
+    "false_positive_rate": 0.0032480900315659455,
+    "confusion_matrix": [
+      [
+        21788,
+        71
+      ],
+      [
+        1145,
+        672
+      ]
+    ],
+    "records": 23676,
+    "positives": 1817,
+    "per_fault_type": {
+      "spike": {
+        "records": 27,
+        "recall": 0.4074074074074074
+      },
+      "stuck": {
+        "records": 381,
+        "recall": 0.12860892388451445
+      },
+      "drift": {
+        "records": 445,
+        "recall": 0.035955056179775284
+      },
+      "missing": {
+        "records": 98,
+        "recall": 1.0
+      },
+      "invalid": {
+        "records": 441,
+        "recall": 1.0
+      },
+      "bias": {
+        "records": 425,
+        "recall": 0.13411764705882354
+      }
+    }
+  },
+  "validation_threshold_search": [
+    {
+      "threshold": 0.1,
+      "f1": 0.6817064998883181
+    },
+    {
+      "threshold": 0.125,
+      "f1": 0.7132967295297207
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "f1": 0.7313656828414207
+    },
+    {
+      "threshold": 0.17500000000000002,
+      "f1": 0.7461220268872802
+    },
+    {
+      "threshold": 0.2,
+      "f1": 0.758840733847381
+    },
+    {
+      "threshold": 0.225,
+      "f1": 0.7674734838183301
+    },
+    {
+      "threshold": 0.25,
+      "f1": 0.7705053852526926
+    },
+    {
+      "threshold": 0.275,
+      "f1": 0.7724484104852203
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "f1": 0.772176851591101
+    },
+    {
+      "threshold": 0.325,
+      "f1": 0.7731811697574893
+    },
+    {
+      "threshold": 0.35,
+      "f1": 0.7736506094022054
+    },
+    {
+      "threshold": 0.375,
+      "f1": 0.7701790431464631
+    },
+    {
+      "threshold": 0.4,
+      "f1": 0.7700945626477541
+    },
+    {
+      "threshold": 0.42500000000000004,
+      "f1": 0.768955223880597
+    },
+    {
+      "threshold": 0.45000000000000007,
+      "f1": 0.7673788745109841
+    },
+    {
+      "threshold": 0.475,
+      "f1": 0.7619047619047619
+    },
+    {
+      "threshold": 0.5,
+      "f1": 0.758578431372549
+    },
+    {
+      "threshold": 0.525,
+      "f1": 0.7543913713405239
+    },
+    {
+      "threshold": 0.55,
+      "f1": 0.7496121625814458
+    },
+    {
+      "threshold": 0.5750000000000001,
+      "f1": 0.7454035525085696
+    },
+    {
+      "threshold": 0.6,
+      "f1": 0.7394852479598242
+    },
+    {
+      "threshold": 0.625,
+      "f1": 0.7324478178368121
+    },
+    {
+      "threshold": 0.65,
+      "f1": 0.7287166454891995
+    },
+    {
+      "threshold": 0.675,
+      "f1": 0.7249521378430122
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "f1": 0.7217223650385605
+    },
+    {
+      "threshold": 0.725,
+      "f1": 0.7181143041653213
+    },
+    {
+      "threshold": 0.75,
+      "f1": 0.7161855335711969
+    },
+    {
+      "threshold": 0.775,
+      "f1": 0.7099510603588907
+    },
+    {
+      "threshold": 0.8,
+      "f1": 0.7026315789473684
+    },
+    {
+      "threshold": 0.8250000000000001,
+      "f1": 0.6912595546693253
+    },
+    {
+      "threshold": 0.85,
+      "f1": 0.6825503355704698
+    },
+    {
+      "threshold": 0.875,
+      "f1": 0.6714188730482009
+    },
+    {
+      "threshold": 0.9,
+      "f1": 0.6510182947877114
+    }
+  ],
+  "threshold": 0.35,
+  "context_policy": {
+    "accuracy": 0.9556090555837135,
+    "precision": 0.9974025974025974,
+    "recall": 0.42267473858007704,
+    "f1": 0.5937379203710862,
+    "false_positive_rate": 9.149549384692804e-05,
+    "confusion_matrix": [
+      [
+        21857,
+        2
+      ],
+      [
+        1049,
+        768
+      ]
+    ],
+    "records": 23676,
+    "positives": 1817,
+    "per_fault_type": {
+      "spike": {
+        "records": 27,
+        "recall": 0.48148148148148145
+      },
+      "stuck": {
+        "records": 381,
+        "recall": 0.3359580052493438
+      },
+      "drift": {
+        "records": 445,
+        "recall": 0.04719101123595506
+      },
+      "missing": {
+        "records": 98,
+        "recall": 1.0
+      },
+      "invalid": {
+        "records": 441,
+        "recall": 1.0
+      },
+      "bias": {
+        "records": 425,
+        "recall": 0.15764705882352942
+      }
+    },
+    "uncertain_rate": 0.0317621219800642,
+    "scoring_note": "Only PROBABLE SENSOR FAULT counts positive. UNCERTAIN is an abstention, counted negative for these metrics; report abstention rate alongside recall."
+  },
+  "unmodified_unusual_weather": {
+    "records": 366,
+    "selection": "Unmodified test reanalysis outside training location-specific 1\u201399% parameter quantiles.",
+    "decision_counts": {
+      "METEOROLOGICALLY CONSISTENT EXTREME": 365,
+      "UNCERTAIN": 1
+    },
+    "limitation": "Statistically unusual reanalysis only; no independently verified extreme event labels. Not a validated extreme-weather accuracy metric."
+  }
+}

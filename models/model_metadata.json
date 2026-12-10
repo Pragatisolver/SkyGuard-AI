@@ -1,0 +1,261 @@
+{
+  "created_at": "2026-12-10T04:59:18.195719+00:00",
+  "model": "XGBoost binary classifier",
+  "model_config": {
+    "n_estimators": 150,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss"
+  },
+  "feature_columns": [
+    "elapsed_hours",
+    "gap",
+    "hour",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "temperature",
+    "temperature_previous",
+    "temperature_diff",
+    "temperature_rate",
+    "temperature_mean",
+    "temperature_std",
+    "temperature_median",
+    "temperature_mad",
+    "temperature_deviation",
+    "temperature_z",
+    "temperature_identical",
+    "temperature_missing",
+    "temperature_invalid",
+    "temperature_history_count",
+    "temperature_lag24",
+    "temperature_daily_deviation",
+    "temperature_trend",
+    "pressure",
+    "pressure_previous",
+    "pressure_diff",
+    "pressure_rate",
+    "pressure_mean",
+    "pressure_std",
+    "pressure_median",
+    "pressure_mad",
+    "pressure_deviation",
+    "pressure_z",
+    "pressure_identical",
+    "pressure_missing",
+    "pressure_invalid",
+    "pressure_history_count",
+    "pressure_lag24",
+    "pressure_daily_deviation",
+    "pressure_trend",
+    "humidity",
+    "humidity_previous",
+    "humidity_diff",
+    "humidity_rate",
+    "humidity_mean",
+    "humidity_std",
+    "humidity_median",
+    "humidity_mad",
+    "humidity_deviation",
+    "humidity_z",
+    "humidity_identical",
+    "humidity_missing",
+    "humidity_invalid",
+    "humidity_history_count",
+    "humidity_lag24",
+    "humidity_daily_deviation",
+    "humidity_trend",
+    "temperature_humidity_corr",
+    "temperature_pressure_corr",
+    "pressure_humidity_corr"
+  ],
+  "threshold": 0.35,
+  "score_note": "Uncalibrated model score; not a confidence probability.",
+  "data_sha256": "469dfd099c7f38802a6c8f3e4ee95c86494e6c2ff0c627e7674227d0fd1f7e15",
+  "source_records": 78912,
+  "source_description": "Open-Meteo / ERA5 historical reanalysis (model-based; not raw AWS measurements)",
+  "split": {
+    "train": {
+      "original_records": 55236,
+      "start": "2023-01-01 00:00:00+00:00",
+      "end": "2025-02-06 03:00:00+00:00"
+    },
+    "validation": {
+      "original_records": 11838,
+      "start": "2025-02-06 04:00:00+00:00",
+      "end": "2025-07-20 13:00:00+00:00"
+    },
+    "test": {
+      "original_records": 11838,
+      "start": "2025-07-20 14:00:00+00:00",
+      "end": "2025-12-31 23:00:00+00:00"
+    }
+  },
+  "injection_seeds": {
+    "train": 42,
+    "validation": 43,
+    "test": 44
+  },
+  "training_samples": 110472,
+  "feature_importance": {
+    "pressure_identical": 0.10723095387220383,
+    "temperature_identical": 0.0892164558172226,
+    "humidity_identical": 0.08003991842269897,
+    "humidity_invalid": 0.067421093583107,
+    "pressure_deviation": 0.06502452492713928,
+    "pressure_daily_deviation": 0.05376910790801048,
+    "humidity": 0.04295635595917702,
+    "temperature_daily_deviation": 0.04134105145931244,
+    "temperature_deviation": 0.039218537509441376,
+    "temperature_humidity_corr": 0.035017695277929306,
+    "pressure_lag24": 0.033839184790849686,
+    "temperature_lag24": 0.03036997839808464,
+    "humidity_daily_deviation": 0.02596224471926689,
+    "pressure": 0.021518494933843613,
+    "pressure_trend": 0.01996959000825882,
+    "temperature_z": 0.012916715815663338,
+    "temperature": 0.012812914326786995,
+    "humidity_lag24": 0.012085244990885258,
+    "humidity_deviation": 0.011003703810274601,
+    "pressure_std": 0.010989476926624775,
+    "month_cos": 0.010580449365079403,
+    "pressure_z": 0.009826533496379852,
+    "humidity_rate": 0.009739833883941174,
+    "temperature_mad": 0.007891526445746422,
+    "month": 0.007850193418562412,
+    "humidity_z": 0.007649298757314682,
+    "pressure_diff": 0.006860712543129921,
+    "temperature_median": 0.006713420152664185,
+    "pressure_mean": 0.006525594275444746,
+    "hour": 0.006504046265035868,
+    "hour_cos": 0.006426953710615635,
+    "temperature_mean": 0.006413578987121582,
+    "temperature_history_count": 0.00638332637026906,
+    "temperature_std": 0.006084590218961239,
+    "humidity_diff": 0.006049016956239939,
+    "humidity_mean": 0.005755166988819838,
+    "month_sin": 0.0057495408691465855,
+    "humidity_previous": 0.005545668303966522,
+    "pressure_previous": 0.0054710907861590385,
+    "pressure_mad": 0.005459068343043327,
+    "humidity_median": 0.005368133541196585,
+    "temperature_trend": 0.005344179924577475,
+    "pressure_median": 0.005168699659407139,
+    "humidity_std": 0.004262367729097605,
+    "temperature_diff": 0.004130905494093895,
+    "pressure_rate": 0.004057572688907385,
+    "humidity_mad": 0.003940271213650703,
+    "humidity_trend": 0.003594305831938982,
+    "temperature_previous": 0.003486244473606348,
+    "pressure_humidity_corr": 0.003071210579946637,
+    "temperature_pressure_corr": 0.0026291022077202797,
+    "temperature_rate": 0.002488455269485712,
+    "hour_sin": 0.0002757887705229223,
+    "elapsed_hours": 0.0,
+    "gap": 0.0,
+    "temperature_missing": 0.0,
+    "temperature_invalid": 0.0,
+    "pressure_missing": 0.0,
+    "pressure_invalid": 0.0,
+    "pressure_history_count": 0.0,
+    "humidity_missing": 0.0,
+    "humidity_history_count": 0.0
+  },
+  "context_profiles": {
+    "Agartala": {
+      "distance_limit": 1.8870655326576404,
+      "reference_rows": 6000,
+      "training_rows": 18412,
+      "sensors": {
+        "temperature": {
+          "low": 12.6,
+          "high": 35.78899999999994,
+          "rate_limit": 5.399999999999999,
+          "stuck_limit": 12
+        },
+        "pressure": {
+          "low": 995.5,
+          "high": 1017.7,
+          "rate_limit": 1.5949999999999864,
+          "stuck_limit": 12
+        },
+        "humidity": {
+          "low": 38.0,
+          "high": 99.0,
+          "rate_limit": 24.0,
+          "stuck_limit": 12
+        }
+      }
+    },
+    "Mumbai": {
+      "distance_limit": 1.7892873657393618,
+      "reference_rows": 6000,
+      "training_rows": 18412,
+      "sensors": {
+        "temperature": {
+          "low": 19.2,
+          "high": 33.9,
+          "rate_limit": 3.900000000000002,
+          "stuck_limit": 12
+        },
+        "pressure": {
+          "low": 999.8,
+          "high": 1016.0,
+          "rate_limit": 1.400000000000091,
+          "stuck_limit": 12
+        },
+        "humidity": {
+          "low": 37.0,
+          "high": 94.0,
+          "rate_limit": 14.0,
+          "stuck_limit": 12
+        }
+      }
+    },
+    "New Delhi": {
+      "distance_limit": 1.8527740815195093,
+      "reference_rows": 6000,
+      "training_rows": 18412,
+      "sensors": {
+        "temperature": {
+          "low": 7.2,
+          "high": 42.2,
+          "rate_limit": 5.399999999999999,
+          "stuck_limit": 12
+        },
+        "pressure": {
+          "low": 971.2,
+          "high": 996.4,
+          "rate_limit": 1.599999999999909,
+          "stuck_limit": 12
+        },
+        "humidity": {
+          "low": 18.0,
+          "high": 99.0,
+          "rate_limit": 18.0,
+          "stuck_limit": 12
+        }
+      }
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "machine": "arm64",
+    "system": "macOS-15.5-arm64-arm-64bit",
+    "xgboost": "3.2.0",
+    "sklearn": "1.8.0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.2"
+  },
+  "model_sha256": "3ac9d046d51ca7eae1e4861b898fdbc57250a510afd1b79367cdd07c9237b82c",
+  "context_sha256": "9b8b61feef73a8b475b3dae69eb69637037d74a2f551d3e6bbd17f312fffd947"
+}

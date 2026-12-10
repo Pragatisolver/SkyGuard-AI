@@ -1,0 +1,1831 @@
+timestamp,location,sensor,fault_type,original_reading,modified_reading,label,event_id
+2025-07-22 22:00:00+00:00,Agartala,temperature,spike,27.2,32.958865733750756,1,44-Agartala-0
+2025-07-25 18:00:00+00:00,Agartala,temperature,stuck,26.9,27.6,1,44-Agartala-1
+2025-07-25 19:00:00+00:00,Agartala,temperature,stuck,26.8,27.6,1,44-Agartala-1
+2025-07-25 20:00:00+00:00,Agartala,temperature,stuck,26.7,27.6,1,44-Agartala-1
+2025-07-25 21:00:00+00:00,Agartala,temperature,stuck,26.5,27.6,1,44-Agartala-1
+2025-07-25 22:00:00+00:00,Agartala,temperature,stuck,26.8,27.6,1,44-Agartala-1
+2025-07-25 23:00:00+00:00,Agartala,temperature,stuck,26.9,27.6,1,44-Agartala-1
+2025-07-26 00:00:00+00:00,Agartala,temperature,stuck,27.1,27.6,1,44-Agartala-1
+2025-07-26 01:00:00+00:00,Agartala,temperature,stuck,27.1,27.6,1,44-Agartala-1
+2025-07-26 02:00:00+00:00,Agartala,temperature,stuck,28.7,27.6,1,44-Agartala-1
+2025-07-26 03:00:00+00:00,Agartala,temperature,stuck,29.2,27.6,1,44-Agartala-1
+2025-07-26 04:00:00+00:00,Agartala,temperature,stuck,29.0,27.6,1,44-Agartala-1
+2025-07-26 05:00:00+00:00,Agartala,temperature,stuck,30.2,27.6,1,44-Agartala-1
+2025-07-26 06:00:00+00:00,Agartala,temperature,stuck,30.6,27.6,1,44-Agartala-1
+2025-07-26 07:00:00+00:00,Agartala,temperature,stuck,30.9,27.6,1,44-Agartala-1
+2025-07-26 08:00:00+00:00,Agartala,temperature,stuck,30.8,27.6,1,44-Agartala-1
+2025-07-26 09:00:00+00:00,Agartala,temperature,stuck,30.6,27.6,1,44-Agartala-1
+2025-07-26 10:00:00+00:00,Agartala,temperature,stuck,29.8,27.6,1,44-Agartala-1
+2025-07-26 11:00:00+00:00,Agartala,temperature,stuck,30.0,27.6,1,44-Agartala-1
+2025-07-26 12:00:00+00:00,Agartala,temperature,stuck,29.8,27.6,1,44-Agartala-1
+2025-07-26 13:00:00+00:00,Agartala,temperature,stuck,29.6,27.6,1,44-Agartala-1
+2025-07-26 14:00:00+00:00,Agartala,temperature,stuck,28.6,27.6,1,44-Agartala-1
+2025-07-26 15:00:00+00:00,Agartala,temperature,stuck,28.4,27.6,1,44-Agartala-1
+2025-07-26 16:00:00+00:00,Agartala,temperature,stuck,28.3,27.6,1,44-Agartala-1
+2025-07-26 17:00:00+00:00,Agartala,temperature,stuck,27.9,27.6,1,44-Agartala-1
+2025-07-29 00:00:00+00:00,Agartala,temperature,drift,26.6,25.892362784206238,1,44-Agartala-2
+2025-07-29 01:00:00+00:00,Agartala,temperature,drift,26.8,25.384725568412474,1,44-Agartala-2
+2025-07-29 02:00:00+00:00,Agartala,temperature,drift,29.2,27.07708835261871,1,44-Agartala-2
+2025-07-29 03:00:00+00:00,Agartala,temperature,drift,29.3,26.469451136824947,1,44-Agartala-2
+2025-07-29 04:00:00+00:00,Agartala,temperature,drift,29.7,26.161813921031182,1,44-Agartala-2
+2025-07-29 05:00:00+00:00,Agartala,temperature,drift,31.0,26.75417670523742,1,44-Agartala-2
+2025-07-29 06:00:00+00:00,Agartala,temperature,drift,32.2,27.246539489443656,1,44-Agartala-2
+2025-07-29 07:00:00+00:00,Agartala,temperature,drift,32.3,26.638902273649887,1,44-Agartala-2
+2025-07-29 08:00:00+00:00,Agartala,temperature,drift,30.4,24.031265057856125,1,44-Agartala-2
+2025-07-29 09:00:00+00:00,Agartala,temperature,drift,30.0,22.923627842062363,1,44-Agartala-2
+2025-07-31 22:00:00+00:00,Agartala,humidity,missing,95.0,,1,44-Agartala-3
+2025-07-31 23:00:00+00:00,Agartala,humidity,missing,96.0,,1,44-Agartala-3
+2025-08-01 00:00:00+00:00,Agartala,humidity,missing,95.0,,1,44-Agartala-3
+2025-08-03 18:00:00+00:00,Agartala,humidity,invalid,93.0,139.76058270994315,1,44-Agartala-4
+2025-08-03 19:00:00+00:00,Agartala,humidity,invalid,93.0,139.76058270994315,1,44-Agartala-4
+2025-08-03 20:00:00+00:00,Agartala,humidity,invalid,95.0,139.76058270994315,1,44-Agartala-4
+2025-08-03 21:00:00+00:00,Agartala,humidity,invalid,94.0,139.76058270994315,1,44-Agartala-4
+2025-08-03 22:00:00+00:00,Agartala,humidity,invalid,97.0,139.76058270994315,1,44-Agartala-4
+2025-08-03 23:00:00+00:00,Agartala,humidity,invalid,96.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 00:00:00+00:00,Agartala,humidity,invalid,95.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 01:00:00+00:00,Agartala,humidity,invalid,96.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 02:00:00+00:00,Agartala,humidity,invalid,93.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 03:00:00+00:00,Agartala,humidity,invalid,93.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 04:00:00+00:00,Agartala,humidity,invalid,92.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 05:00:00+00:00,Agartala,humidity,invalid,92.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 06:00:00+00:00,Agartala,humidity,invalid,80.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 07:00:00+00:00,Agartala,humidity,invalid,80.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 08:00:00+00:00,Agartala,humidity,invalid,81.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 09:00:00+00:00,Agartala,humidity,invalid,88.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 10:00:00+00:00,Agartala,humidity,invalid,89.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 11:00:00+00:00,Agartala,humidity,invalid,89.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 12:00:00+00:00,Agartala,humidity,invalid,88.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 13:00:00+00:00,Agartala,humidity,invalid,89.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 14:00:00+00:00,Agartala,humidity,invalid,92.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 15:00:00+00:00,Agartala,humidity,invalid,94.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 16:00:00+00:00,Agartala,humidity,invalid,95.0,139.76058270994315,1,44-Agartala-4
+2025-08-04 17:00:00+00:00,Agartala,humidity,invalid,95.0,139.76058270994315,1,44-Agartala-4
+2025-08-06 18:00:00+00:00,Agartala,temperature,bias,26.7,43.062460609476375,1,44-Agartala-5
+2025-08-06 19:00:00+00:00,Agartala,temperature,bias,26.6,42.96246060947638,1,44-Agartala-5
+2025-08-06 20:00:00+00:00,Agartala,temperature,bias,26.3,42.662460609476376,1,44-Agartala-5
+2025-08-06 21:00:00+00:00,Agartala,temperature,bias,26.3,42.662460609476376,1,44-Agartala-5
+2025-08-06 22:00:00+00:00,Agartala,temperature,bias,25.8,42.162460609476376,1,44-Agartala-5
+2025-08-06 23:00:00+00:00,Agartala,temperature,bias,25.8,42.162460609476376,1,44-Agartala-5
+2025-08-07 00:00:00+00:00,Agartala,temperature,bias,26.1,42.46246060947638,1,44-Agartala-5
+2025-08-07 01:00:00+00:00,Agartala,temperature,bias,26.4,42.76246060947638,1,44-Agartala-5
+2025-08-07 02:00:00+00:00,Agartala,temperature,bias,27.6,43.96246060947638,1,44-Agartala-5
+2025-08-07 03:00:00+00:00,Agartala,temperature,bias,27.8,44.162460609476376,1,44-Agartala-5
+2025-08-07 04:00:00+00:00,Agartala,temperature,bias,28.4,44.76246060947638,1,44-Agartala-5
+2025-08-07 05:00:00+00:00,Agartala,temperature,bias,30.0,46.36246060947637,1,44-Agartala-5
+2025-08-07 06:00:00+00:00,Agartala,temperature,bias,30.3,46.662460609476376,1,44-Agartala-5
+2025-08-07 07:00:00+00:00,Agartala,temperature,bias,31.2,47.562460609476375,1,44-Agartala-5
+2025-08-07 08:00:00+00:00,Agartala,temperature,bias,31.2,47.562460609476375,1,44-Agartala-5
+2025-08-07 09:00:00+00:00,Agartala,temperature,bias,29.2,45.562460609476375,1,44-Agartala-5
+2025-08-07 10:00:00+00:00,Agartala,temperature,bias,28.8,45.162460609476376,1,44-Agartala-5
+2025-08-07 11:00:00+00:00,Agartala,temperature,bias,28.8,45.162460609476376,1,44-Agartala-5
+2025-08-09 20:00:00+00:00,Agartala,pressure,spike,1006.0,1011.1404164670781,1,44-Agartala-6
+2025-08-12 16:00:00+00:00,Agartala,humidity,stuck,87.0,86.0,1,44-Agartala-7
+2025-08-12 17:00:00+00:00,Agartala,humidity,stuck,90.0,86.0,1,44-Agartala-7
+2025-08-12 18:00:00+00:00,Agartala,humidity,stuck,92.0,86.0,1,44-Agartala-7
+2025-08-12 19:00:00+00:00,Agartala,humidity,stuck,92.0,86.0,1,44-Agartala-7
+2025-08-12 20:00:00+00:00,Agartala,humidity,stuck,94.0,86.0,1,44-Agartala-7
+2025-08-12 21:00:00+00:00,Agartala,humidity,stuck,94.0,86.0,1,44-Agartala-7
+2025-08-12 22:00:00+00:00,Agartala,humidity,stuck,97.0,86.0,1,44-Agartala-7
+2025-08-12 23:00:00+00:00,Agartala,humidity,stuck,97.0,86.0,1,44-Agartala-7
+2025-08-13 00:00:00+00:00,Agartala,humidity,stuck,96.0,86.0,1,44-Agartala-7
+2025-08-13 01:00:00+00:00,Agartala,humidity,stuck,96.0,86.0,1,44-Agartala-7
+2025-08-13 02:00:00+00:00,Agartala,humidity,stuck,93.0,86.0,1,44-Agartala-7
+2025-08-13 03:00:00+00:00,Agartala,humidity,stuck,96.0,86.0,1,44-Agartala-7
+2025-08-13 04:00:00+00:00,Agartala,humidity,stuck,97.0,86.0,1,44-Agartala-7
+2025-08-13 05:00:00+00:00,Agartala,humidity,stuck,95.0,86.0,1,44-Agartala-7
+2025-08-13 06:00:00+00:00,Agartala,humidity,stuck,95.0,86.0,1,44-Agartala-7
+2025-08-13 07:00:00+00:00,Agartala,humidity,stuck,93.0,86.0,1,44-Agartala-7
+2025-08-13 08:00:00+00:00,Agartala,humidity,stuck,90.0,86.0,1,44-Agartala-7
+2025-08-13 09:00:00+00:00,Agartala,humidity,stuck,89.0,86.0,1,44-Agartala-7
+2025-08-13 10:00:00+00:00,Agartala,humidity,stuck,82.0,86.0,1,44-Agartala-7
+2025-08-13 11:00:00+00:00,Agartala,humidity,stuck,84.0,86.0,1,44-Agartala-7
+2025-08-13 12:00:00+00:00,Agartala,humidity,stuck,87.0,86.0,1,44-Agartala-7
+2025-08-13 13:00:00+00:00,Agartala,humidity,stuck,89.0,86.0,1,44-Agartala-7
+2025-08-15 20:00:00+00:00,Agartala,humidity,drift,95.0,96.34964474222696,1,44-Agartala-8
+2025-08-15 21:00:00+00:00,Agartala,humidity,drift,96.0,98.6992894844539,1,44-Agartala-8
+2025-08-15 22:00:00+00:00,Agartala,humidity,drift,95.0,99.04893422668086,1,44-Agartala-8
+2025-08-15 23:00:00+00:00,Agartala,humidity,drift,95.0,100.3985789689078,1,44-Agartala-8
+2025-08-16 00:00:00+00:00,Agartala,humidity,drift,93.0,99.74822371113476,1,44-Agartala-8
+2025-08-16 01:00:00+00:00,Agartala,humidity,drift,93.0,101.09786845336171,1,44-Agartala-8
+2025-08-16 02:00:00+00:00,Agartala,humidity,drift,80.0,89.44751319558866,1,44-Agartala-8
+2025-08-16 03:00:00+00:00,Agartala,humidity,drift,80.0,90.7971579378156,1,44-Agartala-8
+2025-08-16 04:00:00+00:00,Agartala,humidity,drift,77.0,89.14680268004255,1,44-Agartala-8
+2025-08-16 05:00:00+00:00,Agartala,humidity,drift,69.0,82.49644742226951,1,44-Agartala-8
+2025-08-16 06:00:00+00:00,Agartala,humidity,drift,68.0,82.84609216449645,1,44-Agartala-8
+2025-08-19 01:00:00+00:00,Agartala,humidity,missing,85.0,,1,44-Agartala-9
+2025-08-19 02:00:00+00:00,Agartala,humidity,missing,74.0,,1,44-Agartala-9
+2025-08-19 03:00:00+00:00,Agartala,humidity,missing,73.0,,1,44-Agartala-9
+2025-08-19 04:00:00+00:00,Agartala,humidity,missing,72.0,,1,44-Agartala-9
+2025-08-19 05:00:00+00:00,Agartala,humidity,missing,69.0,,1,44-Agartala-9
+2025-08-21 21:00:00+00:00,Agartala,temperature,invalid,25.3,94.24064975071099,1,44-Agartala-10
+2025-08-21 22:00:00+00:00,Agartala,temperature,invalid,25.1,94.24064975071099,1,44-Agartala-10
+2025-08-21 23:00:00+00:00,Agartala,temperature,invalid,25.1,94.24064975071099,1,44-Agartala-10
+2025-08-22 00:00:00+00:00,Agartala,temperature,invalid,25.1,94.24064975071099,1,44-Agartala-10
+2025-08-22 01:00:00+00:00,Agartala,temperature,invalid,25.1,94.24064975071099,1,44-Agartala-10
+2025-08-22 02:00:00+00:00,Agartala,temperature,invalid,26.7,94.24064975071099,1,44-Agartala-10
+2025-08-22 03:00:00+00:00,Agartala,temperature,invalid,26.7,94.24064975071099,1,44-Agartala-10
+2025-08-22 04:00:00+00:00,Agartala,temperature,invalid,26.6,94.24064975071099,1,44-Agartala-10
+2025-08-22 05:00:00+00:00,Agartala,temperature,invalid,28.2,94.24064975071099,1,44-Agartala-10
+2025-08-22 06:00:00+00:00,Agartala,temperature,invalid,29.9,94.24064975071099,1,44-Agartala-10
+2025-08-22 07:00:00+00:00,Agartala,temperature,invalid,29.5,94.24064975071099,1,44-Agartala-10
+2025-08-22 08:00:00+00:00,Agartala,temperature,invalid,29.6,94.24064975071099,1,44-Agartala-10
+2025-08-22 09:00:00+00:00,Agartala,temperature,invalid,29.8,94.24064975071099,1,44-Agartala-10
+2025-08-24 21:00:00+00:00,Agartala,pressure,bias,1003.4,997.9559207790224,1,44-Agartala-11
+2025-08-24 22:00:00+00:00,Agartala,pressure,bias,1004.2,998.7559207790225,1,44-Agartala-11
+2025-08-24 23:00:00+00:00,Agartala,pressure,bias,1003.4,997.9559207790224,1,44-Agartala-11
+2025-08-25 00:00:00+00:00,Agartala,pressure,bias,1003.6,998.1559207790225,1,44-Agartala-11
+2025-08-25 01:00:00+00:00,Agartala,pressure,bias,1003.8,998.3559207790224,1,44-Agartala-11
+2025-08-25 02:00:00+00:00,Agartala,pressure,bias,1004.4,998.9559207790224,1,44-Agartala-11
+2025-08-25 03:00:00+00:00,Agartala,pressure,bias,1004.7,999.2559207790225,1,44-Agartala-11
+2025-08-25 04:00:00+00:00,Agartala,pressure,bias,1004.6,999.1559207790225,1,44-Agartala-11
+2025-08-25 05:00:00+00:00,Agartala,pressure,bias,1004.5,999.0559207790225,1,44-Agartala-11
+2025-08-25 06:00:00+00:00,Agartala,pressure,bias,1004.0,998.5559207790225,1,44-Agartala-11
+2025-08-25 07:00:00+00:00,Agartala,pressure,bias,1003.1,997.6559207790225,1,44-Agartala-11
+2025-08-25 08:00:00+00:00,Agartala,pressure,bias,1001.8,996.3559207790224,1,44-Agartala-11
+2025-08-25 09:00:00+00:00,Agartala,pressure,bias,1000.7,995.2559207790225,1,44-Agartala-11
+2025-08-25 10:00:00+00:00,Agartala,pressure,bias,1000.1,994.6559207790225,1,44-Agartala-11
+2025-08-25 11:00:00+00:00,Agartala,pressure,bias,999.5,994.0559207790225,1,44-Agartala-11
+2025-08-25 12:00:00+00:00,Agartala,pressure,bias,1000.0,994.5559207790225,1,44-Agartala-11
+2025-08-25 13:00:00+00:00,Agartala,pressure,bias,1001.0,995.5559207790225,1,44-Agartala-11
+2025-08-25 14:00:00+00:00,Agartala,pressure,bias,1001.9,996.4559207790224,1,44-Agartala-11
+2025-08-25 15:00:00+00:00,Agartala,pressure,bias,1003.1,997.6559207790225,1,44-Agartala-11
+2025-08-25 16:00:00+00:00,Agartala,pressure,bias,1004.0,998.5559207790225,1,44-Agartala-11
+2025-08-25 17:00:00+00:00,Agartala,pressure,bias,1004.3,998.8559207790224,1,44-Agartala-11
+2025-08-25 18:00:00+00:00,Agartala,pressure,bias,1004.2,998.7559207790225,1,44-Agartala-11
+2025-08-27 19:00:00+00:00,Agartala,humidity,spike,88.0,115.26704889347845,1,44-Agartala-12
+2025-08-30 20:00:00+00:00,Agartala,pressure,stuck,1005.2,1005.5,1,44-Agartala-13
+2025-08-30 21:00:00+00:00,Agartala,pressure,stuck,1004.7,1005.5,1,44-Agartala-13
+2025-08-30 22:00:00+00:00,Agartala,pressure,stuck,1004.9,1005.5,1,44-Agartala-13
+2025-08-30 23:00:00+00:00,Agartala,pressure,stuck,1004.8,1005.5,1,44-Agartala-13
+2025-08-31 00:00:00+00:00,Agartala,pressure,stuck,1004.7,1005.5,1,44-Agartala-13
+2025-08-31 01:00:00+00:00,Agartala,pressure,stuck,1005.1,1005.5,1,44-Agartala-13
+2025-08-31 02:00:00+00:00,Agartala,pressure,stuck,1005.5,1005.5,0,44-Agartala-13
+2025-08-31 03:00:00+00:00,Agartala,pressure,stuck,1005.6,1005.5,1,44-Agartala-13
+2025-08-31 04:00:00+00:00,Agartala,pressure,stuck,1005.5,1005.5,0,44-Agartala-13
+2025-09-02 17:00:00+00:00,Agartala,pressure,drift,1003.5,1002.5470441996017,1,44-Agartala-14
+2025-09-02 18:00:00+00:00,Agartala,pressure,drift,1003.7,1001.7940883992036,1,44-Agartala-14
+2025-09-02 19:00:00+00:00,Agartala,pressure,drift,1003.3,1000.4411325988052,1,44-Agartala-14
+2025-09-02 20:00:00+00:00,Agartala,pressure,drift,1003.2,999.3881767984071,1,44-Agartala-14
+2025-09-02 21:00:00+00:00,Agartala,pressure,drift,1002.8,998.0352209980088,1,44-Agartala-14
+2025-09-02 22:00:00+00:00,Agartala,pressure,drift,1002.7,996.9822651976107,1,44-Agartala-14
+2025-09-02 23:00:00+00:00,Agartala,pressure,drift,1002.5,995.8293093972123,1,44-Agartala-14
+2025-09-03 00:00:00+00:00,Agartala,pressure,drift,1003.1,995.4763535968142,1,44-Agartala-14
+2025-09-03 01:00:00+00:00,Agartala,pressure,drift,1003.8,995.2233977964158,1,44-Agartala-14
+2025-09-03 02:00:00+00:00,Agartala,pressure,drift,1004.1,994.5704419960177,1,44-Agartala-14
+2025-09-03 03:00:00+00:00,Agartala,pressure,drift,1003.8,993.3174861956194,1,44-Agartala-14
+2025-09-03 04:00:00+00:00,Agartala,pressure,drift,1004.0,992.5645303952211,1,44-Agartala-14
+2025-09-03 05:00:00+00:00,Agartala,pressure,drift,1003.8,991.4115745948229,1,44-Agartala-14
+2025-09-03 06:00:00+00:00,Agartala,pressure,drift,1003.0,989.6586187944247,1,44-Agartala-14
+2025-09-03 07:00:00+00:00,Agartala,pressure,drift,1002.1,987.8056629940265,1,44-Agartala-14
+2025-09-03 08:00:00+00:00,Agartala,pressure,drift,1001.3,986.0527071936282,1,44-Agartala-14
+2025-09-03 09:00:00+00:00,Agartala,pressure,drift,1001.7,985.4997513932301,1,44-Agartala-14
+2025-09-03 10:00:00+00:00,Agartala,pressure,drift,1001.1,983.9467955928318,1,44-Agartala-14
+2025-09-03 11:00:00+00:00,Agartala,pressure,drift,1000.9,982.7938397924336,1,44-Agartala-14
+2025-09-03 12:00:00+00:00,Agartala,pressure,drift,1001.5,982.4408839920353,1,44-Agartala-14
+2025-09-03 13:00:00+00:00,Agartala,pressure,drift,1002.5,982.4879281916371,1,44-Agartala-14
+2025-09-05 16:00:00+00:00,Agartala,humidity,missing,83.0,,1,44-Agartala-15
+2025-09-05 17:00:00+00:00,Agartala,humidity,missing,87.0,,1,44-Agartala-15
+2025-09-08 19:00:00+00:00,Agartala,humidity,invalid,92.0,140.05335350630224,1,44-Agartala-16
+2025-09-08 20:00:00+00:00,Agartala,humidity,invalid,94.0,140.05335350630224,1,44-Agartala-16
+2025-09-08 21:00:00+00:00,Agartala,humidity,invalid,94.0,140.05335350630224,1,44-Agartala-16
+2025-09-08 22:00:00+00:00,Agartala,humidity,invalid,95.0,140.05335350630224,1,44-Agartala-16
+2025-09-08 23:00:00+00:00,Agartala,humidity,invalid,95.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 00:00:00+00:00,Agartala,humidity,invalid,95.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 01:00:00+00:00,Agartala,humidity,invalid,95.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 02:00:00+00:00,Agartala,humidity,invalid,87.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 03:00:00+00:00,Agartala,humidity,invalid,90.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 04:00:00+00:00,Agartala,humidity,invalid,85.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 05:00:00+00:00,Agartala,humidity,invalid,73.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 06:00:00+00:00,Agartala,humidity,invalid,74.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 07:00:00+00:00,Agartala,humidity,invalid,74.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 08:00:00+00:00,Agartala,humidity,invalid,74.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 09:00:00+00:00,Agartala,humidity,invalid,74.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 10:00:00+00:00,Agartala,humidity,invalid,76.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 11:00:00+00:00,Agartala,humidity,invalid,75.0,140.05335350630224,1,44-Agartala-16
+2025-09-09 12:00:00+00:00,Agartala,humidity,invalid,80.0,140.05335350630224,1,44-Agartala-16
+2025-09-11 18:00:00+00:00,Agartala,pressure,bias,1005.7,990.0656921678004,1,44-Agartala-17
+2025-09-11 19:00:00+00:00,Agartala,pressure,bias,1005.6,989.9656921678004,1,44-Agartala-17
+2025-09-11 20:00:00+00:00,Agartala,pressure,bias,1005.3,989.6656921678003,1,44-Agartala-17
+2025-09-11 21:00:00+00:00,Agartala,pressure,bias,1004.9,989.2656921678004,1,44-Agartala-17
+2025-09-11 22:00:00+00:00,Agartala,pressure,bias,1005.2,989.5656921678004,1,44-Agartala-17
+2025-09-11 23:00:00+00:00,Agartala,pressure,bias,1005.3,989.6656921678003,1,44-Agartala-17
+2025-09-12 00:00:00+00:00,Agartala,pressure,bias,1005.6,989.9656921678004,1,44-Agartala-17
+2025-09-12 01:00:00+00:00,Agartala,pressure,bias,1006.5,990.8656921678004,1,44-Agartala-17
+2025-09-12 02:00:00+00:00,Agartala,pressure,bias,1007.2,991.5656921678004,1,44-Agartala-17
+2025-09-12 03:00:00+00:00,Agartala,pressure,bias,1007.5,991.8656921678004,1,44-Agartala-17
+2025-09-12 04:00:00+00:00,Agartala,pressure,bias,1007.9,992.2656921678004,1,44-Agartala-17
+2025-09-12 05:00:00+00:00,Agartala,pressure,bias,1007.7,992.0656921678004,1,44-Agartala-17
+2025-09-12 06:00:00+00:00,Agartala,pressure,bias,1007.0,991.3656921678004,1,44-Agartala-17
+2025-09-12 07:00:00+00:00,Agartala,pressure,bias,1005.7,990.0656921678004,1,44-Agartala-17
+2025-09-12 08:00:00+00:00,Agartala,pressure,bias,1004.6,988.9656921678004,1,44-Agartala-17
+2025-09-12 09:00:00+00:00,Agartala,pressure,bias,1004.2,988.5656921678004,1,44-Agartala-17
+2025-09-12 10:00:00+00:00,Agartala,pressure,bias,1004.0,988.3656921678004,1,44-Agartala-17
+2025-09-12 11:00:00+00:00,Agartala,pressure,bias,1003.8,988.1656921678003,1,44-Agartala-17
+2025-09-12 12:00:00+00:00,Agartala,pressure,bias,1004.8,989.1656921678003,1,44-Agartala-17
+2025-09-12 13:00:00+00:00,Agartala,pressure,bias,1005.1,989.4656921678004,1,44-Agartala-17
+2025-09-12 14:00:00+00:00,Agartala,pressure,bias,1006.5,990.8656921678004,1,44-Agartala-17
+2025-09-12 15:00:00+00:00,Agartala,pressure,bias,1007.0,991.3656921678004,1,44-Agartala-17
+2025-09-12 16:00:00+00:00,Agartala,pressure,bias,1007.5,991.8656921678004,1,44-Agartala-17
+2025-09-12 17:00:00+00:00,Agartala,pressure,bias,1007.3,991.6656921678003,1,44-Agartala-17
+2025-09-14 23:00:00+00:00,Agartala,pressure,spike,1005.7,989.9051872524398,1,44-Agartala-18
+2025-09-18 00:00:00+00:00,Agartala,pressure,stuck,1006.0,1005.3,1,44-Agartala-19
+2025-09-18 01:00:00+00:00,Agartala,pressure,stuck,1006.7,1005.3,1,44-Agartala-19
+2025-09-18 02:00:00+00:00,Agartala,pressure,stuck,1007.2,1005.3,1,44-Agartala-19
+2025-09-18 03:00:00+00:00,Agartala,pressure,stuck,1007.6,1005.3,1,44-Agartala-19
+2025-09-18 04:00:00+00:00,Agartala,pressure,stuck,1007.5,1005.3,1,44-Agartala-19
+2025-09-18 05:00:00+00:00,Agartala,pressure,stuck,1006.8,1005.3,1,44-Agartala-19
+2025-09-18 06:00:00+00:00,Agartala,pressure,stuck,1006.2,1005.3,1,44-Agartala-19
+2025-09-18 07:00:00+00:00,Agartala,pressure,stuck,1004.8,1005.3,1,44-Agartala-19
+2025-09-18 08:00:00+00:00,Agartala,pressure,stuck,1003.9,1005.3,1,44-Agartala-19
+2025-09-18 09:00:00+00:00,Agartala,pressure,stuck,1003.3,1005.3,1,44-Agartala-19
+2025-09-18 10:00:00+00:00,Agartala,pressure,stuck,1003.5,1005.3,1,44-Agartala-19
+2025-09-18 11:00:00+00:00,Agartala,pressure,stuck,1002.5,1005.3,1,44-Agartala-19
+2025-09-20 17:00:00+00:00,Agartala,temperature,drift,27.3,28.201266178811412,1,44-Agartala-20
+2025-09-20 18:00:00+00:00,Agartala,temperature,drift,27.2,29.002532357622822,1,44-Agartala-20
+2025-09-20 19:00:00+00:00,Agartala,temperature,drift,27.0,29.703798536434235,1,44-Agartala-20
+2025-09-20 20:00:00+00:00,Agartala,temperature,drift,26.7,30.305064715245646,1,44-Agartala-20
+2025-09-20 21:00:00+00:00,Agartala,temperature,drift,26.5,31.006330894057058,1,44-Agartala-20
+2025-09-20 22:00:00+00:00,Agartala,temperature,drift,27.1,32.50759707286847,1,44-Agartala-20
+2025-09-20 23:00:00+00:00,Agartala,temperature,drift,27.2,33.508863251679884,1,44-Agartala-20
+2025-09-21 00:00:00+00:00,Agartala,temperature,drift,27.4,34.61012943049129,1,44-Agartala-20
+2025-09-21 01:00:00+00:00,Agartala,temperature,drift,27.4,35.5113956093027,1,44-Agartala-20
+2025-09-21 02:00:00+00:00,Agartala,temperature,drift,30.6,39.61266178811412,1,44-Agartala-20
+2025-09-21 03:00:00+00:00,Agartala,temperature,drift,30.9,40.813927966925526,1,44-Agartala-20
+2025-09-21 04:00:00+00:00,Agartala,temperature,drift,31.2,42.01519414573694,1,44-Agartala-20
+2025-09-21 05:00:00+00:00,Agartala,temperature,drift,33.2,44.91646032454835,1,44-Agartala-20
+2025-09-21 06:00:00+00:00,Agartala,temperature,drift,33.5,46.11772650335976,1,44-Agartala-20
+2025-09-21 07:00:00+00:00,Agartala,temperature,drift,33.6,47.11899268217118,1,44-Agartala-20
+2025-09-23 19:00:00+00:00,Agartala,pressure,missing,1002.4,,1,44-Agartala-21
+2025-09-23 20:00:00+00:00,Agartala,pressure,missing,1001.4,,1,44-Agartala-21
+2025-09-26 18:00:00+00:00,Agartala,humidity,invalid,86.0,129.05400354817044,1,44-Agartala-22
+2025-09-26 19:00:00+00:00,Agartala,humidity,invalid,86.0,129.05400354817044,1,44-Agartala-22
+2025-09-26 20:00:00+00:00,Agartala,humidity,invalid,88.0,129.05400354817044,1,44-Agartala-22
+2025-09-26 21:00:00+00:00,Agartala,humidity,invalid,89.0,129.05400354817044,1,44-Agartala-22
+2025-09-26 22:00:00+00:00,Agartala,humidity,invalid,89.0,129.05400354817044,1,44-Agartala-22
+2025-09-26 23:00:00+00:00,Agartala,humidity,invalid,89.0,129.05400354817044,1,44-Agartala-22
+2025-09-27 00:00:00+00:00,Agartala,humidity,invalid,89.0,129.05400354817044,1,44-Agartala-22
+2025-09-27 01:00:00+00:00,Agartala,humidity,invalid,88.0,129.05400354817044,1,44-Agartala-22
+2025-09-27 02:00:00+00:00,Agartala,humidity,invalid,75.0,129.05400354817044,1,44-Agartala-22
+2025-09-27 03:00:00+00:00,Agartala,humidity,invalid,75.0,129.05400354817044,1,44-Agartala-22
+2025-09-30 00:00:00+00:00,Agartala,pressure,bias,1001.1,993.4773142047454,1,44-Agartala-23
+2025-09-30 01:00:00+00:00,Agartala,pressure,bias,1001.7,994.0773142047454,1,44-Agartala-23
+2025-09-30 02:00:00+00:00,Agartala,pressure,bias,1002.1,994.4773142047454,1,44-Agartala-23
+2025-09-30 03:00:00+00:00,Agartala,pressure,bias,1002.2,994.5773142047454,1,44-Agartala-23
+2025-09-30 04:00:00+00:00,Agartala,pressure,bias,1001.9,994.2773142047454,1,44-Agartala-23
+2025-09-30 05:00:00+00:00,Agartala,pressure,bias,1001.1,993.4773142047454,1,44-Agartala-23
+2025-09-30 06:00:00+00:00,Agartala,pressure,bias,1000.3,992.6773142047454,1,44-Agartala-23
+2025-09-30 07:00:00+00:00,Agartala,pressure,bias,999.2,991.5773142047454,1,44-Agartala-23
+2025-09-30 08:00:00+00:00,Agartala,pressure,bias,998.1,990.4773142047454,1,44-Agartala-23
+2025-09-30 09:00:00+00:00,Agartala,pressure,bias,997.6,989.9773142047454,1,44-Agartala-23
+2025-09-30 10:00:00+00:00,Agartala,pressure,bias,997.4,989.7773142047454,1,44-Agartala-23
+2025-09-30 11:00:00+00:00,Agartala,pressure,bias,997.9,990.2773142047454,1,44-Agartala-23
+2025-09-30 12:00:00+00:00,Agartala,pressure,bias,998.3,990.6773142047454,1,44-Agartala-23
+2025-09-30 13:00:00+00:00,Agartala,pressure,bias,999.6,991.9773142047454,1,44-Agartala-23
+2025-09-30 14:00:00+00:00,Agartala,pressure,bias,1001.5,993.8773142047454,1,44-Agartala-23
+2025-09-30 15:00:00+00:00,Agartala,pressure,bias,1003.2,995.5773142047454,1,44-Agartala-23
+2025-09-30 16:00:00+00:00,Agartala,pressure,bias,1003.0,995.3773142047454,1,44-Agartala-23
+2025-09-30 17:00:00+00:00,Agartala,pressure,bias,1002.8,995.1773142047454,1,44-Agartala-23
+2025-09-30 18:00:00+00:00,Agartala,pressure,bias,1003.1,995.4773142047454,1,44-Agartala-23
+2025-09-30 19:00:00+00:00,Agartala,pressure,bias,1002.3,994.6773142047454,1,44-Agartala-23
+2025-09-30 20:00:00+00:00,Agartala,pressure,bias,1002.5,994.8773142047454,1,44-Agartala-23
+2025-10-02 18:00:00+00:00,Agartala,temperature,spike,25.5,13.927897278586693,1,44-Agartala-24
+2025-10-05 16:00:00+00:00,Agartala,temperature,stuck,26.3,26.0,1,44-Agartala-25
+2025-10-05 17:00:00+00:00,Agartala,temperature,stuck,25.8,26.0,1,44-Agartala-25
+2025-10-05 18:00:00+00:00,Agartala,temperature,stuck,25.6,26.0,1,44-Agartala-25
+2025-10-05 19:00:00+00:00,Agartala,temperature,stuck,25.7,26.0,1,44-Agartala-25
+2025-10-05 20:00:00+00:00,Agartala,temperature,stuck,25.4,26.0,1,44-Agartala-25
+2025-10-05 21:00:00+00:00,Agartala,temperature,stuck,25.4,26.0,1,44-Agartala-25
+2025-10-05 22:00:00+00:00,Agartala,temperature,stuck,25.5,26.0,1,44-Agartala-25
+2025-10-05 23:00:00+00:00,Agartala,temperature,stuck,25.5,26.0,1,44-Agartala-25
+2025-10-08 23:00:00+00:00,Agartala,humidity,drift,96.0,94.17977679673893,1,44-Agartala-26
+2025-10-09 00:00:00+00:00,Agartala,humidity,drift,96.0,92.35955359347787,1,44-Agartala-26
+2025-10-09 01:00:00+00:00,Agartala,humidity,drift,96.0,90.53933039021682,1,44-Agartala-26
+2025-10-09 02:00:00+00:00,Agartala,humidity,drift,86.0,78.71910718695575,1,44-Agartala-26
+2025-10-09 03:00:00+00:00,Agartala,humidity,drift,86.0,76.89888398369469,1,44-Agartala-26
+2025-10-09 04:00:00+00:00,Agartala,humidity,drift,81.0,70.07866078043364,1,44-Agartala-26
+2025-10-09 05:00:00+00:00,Agartala,humidity,drift,70.0,57.25843757717257,1,44-Agartala-26
+2025-10-09 06:00:00+00:00,Agartala,humidity,drift,71.0,56.43821437391151,1,44-Agartala-26
+2025-10-09 07:00:00+00:00,Agartala,humidity,drift,71.0,54.61799117065044,1,44-Agartala-26
+2025-10-09 08:00:00+00:00,Agartala,humidity,drift,76.0,57.79776796738938,1,44-Agartala-26
+2025-10-09 09:00:00+00:00,Agartala,humidity,drift,78.0,57.977544764128325,1,44-Agartala-26
+2025-10-09 10:00:00+00:00,Agartala,humidity,drift,84.0,62.15732156086726,1,44-Agartala-26
+2025-10-09 11:00:00+00:00,Agartala,humidity,drift,87.0,63.337098357606195,1,44-Agartala-26
+2025-10-09 12:00:00+00:00,Agartala,humidity,drift,90.0,64.51687515434514,1,44-Agartala-26
+2025-10-09 13:00:00+00:00,Agartala,humidity,drift,90.0,62.69665195108408,1,44-Agartala-26
+2025-10-09 14:00:00+00:00,Agartala,humidity,drift,94.0,64.87642874782301,1,44-Agartala-26
+2025-10-09 15:00:00+00:00,Agartala,humidity,drift,93.0,62.05620554456195,1,44-Agartala-26
+2025-10-09 16:00:00+00:00,Agartala,humidity,drift,94.0,61.23598234130089,1,44-Agartala-26
+2025-10-09 17:00:00+00:00,Agartala,humidity,drift,95.0,60.415759138039824,1,44-Agartala-26
+2025-10-11 22:00:00+00:00,Agartala,temperature,missing,24.8,,1,44-Agartala-27
+2025-10-11 23:00:00+00:00,Agartala,temperature,missing,24.6,,1,44-Agartala-27
+2025-10-12 00:00:00+00:00,Agartala,temperature,missing,24.7,,1,44-Agartala-27
+2025-10-14 15:00:00+00:00,Agartala,humidity,invalid,89.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 16:00:00+00:00,Agartala,humidity,invalid,89.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 17:00:00+00:00,Agartala,humidity,invalid,92.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 18:00:00+00:00,Agartala,humidity,invalid,93.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 19:00:00+00:00,Agartala,humidity,invalid,93.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 20:00:00+00:00,Agartala,humidity,invalid,95.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 21:00:00+00:00,Agartala,humidity,invalid,95.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 22:00:00+00:00,Agartala,humidity,invalid,95.0,116.8011500716942,1,44-Agartala-28
+2025-10-14 23:00:00+00:00,Agartala,humidity,invalid,95.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 00:00:00+00:00,Agartala,humidity,invalid,94.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 01:00:00+00:00,Agartala,humidity,invalid,94.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 02:00:00+00:00,Agartala,humidity,invalid,78.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 03:00:00+00:00,Agartala,humidity,invalid,77.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 04:00:00+00:00,Agartala,humidity,invalid,74.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 05:00:00+00:00,Agartala,humidity,invalid,63.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 06:00:00+00:00,Agartala,humidity,invalid,61.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 07:00:00+00:00,Agartala,humidity,invalid,61.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 08:00:00+00:00,Agartala,humidity,invalid,62.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 09:00:00+00:00,Agartala,humidity,invalid,63.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 10:00:00+00:00,Agartala,humidity,invalid,76.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 11:00:00+00:00,Agartala,humidity,invalid,77.0,116.8011500716942,1,44-Agartala-28
+2025-10-15 12:00:00+00:00,Agartala,humidity,invalid,77.0,116.8011500716942,1,44-Agartala-28
+2025-10-17 16:00:00+00:00,Agartala,humidity,bias,92.0,71.08114175580265,1,44-Agartala-29
+2025-10-17 17:00:00+00:00,Agartala,humidity,bias,92.0,71.08114175580265,1,44-Agartala-29
+2025-10-17 18:00:00+00:00,Agartala,humidity,bias,92.0,71.08114175580265,1,44-Agartala-29
+2025-10-17 19:00:00+00:00,Agartala,humidity,bias,93.0,72.08114175580265,1,44-Agartala-29
+2025-10-17 20:00:00+00:00,Agartala,humidity,bias,95.0,74.08114175580265,1,44-Agartala-29
+2025-10-17 21:00:00+00:00,Agartala,humidity,bias,96.0,75.08114175580265,1,44-Agartala-29
+2025-10-17 22:00:00+00:00,Agartala,humidity,bias,97.0,76.08114175580265,1,44-Agartala-29
+2025-10-17 23:00:00+00:00,Agartala,humidity,bias,97.0,76.08114175580265,1,44-Agartala-29
+2025-10-18 00:00:00+00:00,Agartala,humidity,bias,98.0,77.08114175580265,1,44-Agartala-29
+2025-10-18 01:00:00+00:00,Agartala,humidity,bias,99.0,78.08114175580265,1,44-Agartala-29
+2025-10-18 02:00:00+00:00,Agartala,humidity,bias,86.0,65.08114175580265,1,44-Agartala-29
+2025-10-18 03:00:00+00:00,Agartala,humidity,bias,85.0,64.08114175580265,1,44-Agartala-29
+2025-10-18 04:00:00+00:00,Agartala,humidity,bias,81.0,60.08114175580265,1,44-Agartala-29
+2025-10-18 05:00:00+00:00,Agartala,humidity,bias,65.0,44.08114175580265,1,44-Agartala-29
+2025-10-18 06:00:00+00:00,Agartala,humidity,bias,61.0,40.08114175580265,1,44-Agartala-29
+2025-10-18 07:00:00+00:00,Agartala,humidity,bias,61.0,40.08114175580265,1,44-Agartala-29
+2025-10-18 08:00:00+00:00,Agartala,humidity,bias,58.0,37.08114175580265,1,44-Agartala-29
+2025-10-18 09:00:00+00:00,Agartala,humidity,bias,58.0,37.08114175580265,1,44-Agartala-29
+2025-10-18 10:00:00+00:00,Agartala,humidity,bias,76.0,55.08114175580265,1,44-Agartala-29
+2025-10-18 11:00:00+00:00,Agartala,humidity,bias,84.0,63.08114175580265,1,44-Agartala-29
+2025-10-20 23:00:00+00:00,Agartala,humidity,spike,97.0,86.41521871455976,1,44-Agartala-30
+2025-10-23 19:00:00+00:00,Agartala,pressure,stuck,1009.2,1009.7,1,44-Agartala-31
+2025-10-23 20:00:00+00:00,Agartala,pressure,stuck,1009.1,1009.7,1,44-Agartala-31
+2025-10-23 21:00:00+00:00,Agartala,pressure,stuck,1009.2,1009.7,1,44-Agartala-31
+2025-10-23 22:00:00+00:00,Agartala,pressure,stuck,1009.6,1009.7,1,44-Agartala-31
+2025-10-23 23:00:00+00:00,Agartala,pressure,stuck,1009.2,1009.7,1,44-Agartala-31
+2025-10-24 00:00:00+00:00,Agartala,pressure,stuck,1010.0,1009.7,1,44-Agartala-31
+2025-10-24 01:00:00+00:00,Agartala,pressure,stuck,1010.7,1009.7,1,44-Agartala-31
+2025-10-24 02:00:00+00:00,Agartala,pressure,stuck,1011.5,1009.7,1,44-Agartala-31
+2025-10-24 03:00:00+00:00,Agartala,pressure,stuck,1011.3,1009.7,1,44-Agartala-31
+2025-10-24 04:00:00+00:00,Agartala,pressure,stuck,1011.1,1009.7,1,44-Agartala-31
+2025-10-24 05:00:00+00:00,Agartala,pressure,stuck,1010.4,1009.7,1,44-Agartala-31
+2025-10-24 06:00:00+00:00,Agartala,pressure,stuck,1009.4,1009.7,1,44-Agartala-31
+2025-10-24 07:00:00+00:00,Agartala,pressure,stuck,1008.2,1009.7,1,44-Agartala-31
+2025-10-24 08:00:00+00:00,Agartala,pressure,stuck,1007.4,1009.7,1,44-Agartala-31
+2025-10-24 09:00:00+00:00,Agartala,pressure,stuck,1006.8,1009.7,1,44-Agartala-31
+2025-10-24 10:00:00+00:00,Agartala,pressure,stuck,1006.5,1009.7,1,44-Agartala-31
+2025-10-24 11:00:00+00:00,Agartala,pressure,stuck,1006.8,1009.7,1,44-Agartala-31
+2025-10-24 12:00:00+00:00,Agartala,pressure,stuck,1007.0,1009.7,1,44-Agartala-31
+2025-10-24 13:00:00+00:00,Agartala,pressure,stuck,1008.0,1009.7,1,44-Agartala-31
+2025-10-24 14:00:00+00:00,Agartala,pressure,stuck,1008.7,1009.7,1,44-Agartala-31
+2025-10-24 15:00:00+00:00,Agartala,pressure,stuck,1009.1,1009.7,1,44-Agartala-31
+2025-10-27 00:00:00+00:00,Agartala,temperature,drift,25.1,25.373303964882236,1,44-Agartala-32
+2025-10-27 01:00:00+00:00,Agartala,temperature,drift,25.3,25.846607929764474,1,44-Agartala-32
+2025-10-27 02:00:00+00:00,Agartala,temperature,drift,29.6,30.41991189464671,1,44-Agartala-32
+2025-10-27 03:00:00+00:00,Agartala,temperature,drift,30.1,31.193215859528944,1,44-Agartala-32
+2025-10-27 04:00:00+00:00,Agartala,temperature,drift,30.2,31.56651982441118,1,44-Agartala-32
+2025-10-27 05:00:00+00:00,Agartala,temperature,drift,33.4,35.039823789293415,1,44-Agartala-32
+2025-10-27 06:00:00+00:00,Agartala,temperature,drift,33.5,35.413127754175655,1,44-Agartala-32
+2025-10-27 07:00:00+00:00,Agartala,temperature,drift,33.6,35.78643171905789,1,44-Agartala-32
+2025-10-27 08:00:00+00:00,Agartala,temperature,drift,33.6,36.059735683940126,1,44-Agartala-32
+2025-10-27 09:00:00+00:00,Agartala,temperature,drift,33.7,36.433039648822366,1,44-Agartala-32
+2025-10-27 10:00:00+00:00,Agartala,temperature,drift,33.0,36.006343613704594,1,44-Agartala-32
+2025-10-27 11:00:00+00:00,Agartala,temperature,drift,31.8,35.07964757858684,1,44-Agartala-32
+2025-10-27 12:00:00+00:00,Agartala,temperature,drift,29.5,33.05295154346907,1,44-Agartala-32
+2025-10-27 13:00:00+00:00,Agartala,temperature,drift,29.5,33.3262555083513,1,44-Agartala-32
+2025-10-27 14:00:00+00:00,Agartala,temperature,drift,27.7,31.79955947323354,1,44-Agartala-32
+2025-10-27 15:00:00+00:00,Agartala,temperature,drift,26.7,31.072863438115775,1,44-Agartala-32
+2025-10-27 16:00:00+00:00,Agartala,temperature,drift,26.5,31.146167402998014,1,44-Agartala-32
+2025-10-27 17:00:00+00:00,Agartala,temperature,drift,26.0,30.91947136788025,1,44-Agartala-32
+2025-10-27 18:00:00+00:00,Agartala,temperature,drift,25.7,30.892775332762483,1,44-Agartala-32
+2025-10-27 19:00:00+00:00,Agartala,temperature,drift,25.8,31.266079297644723,1,44-Agartala-32
+2025-10-27 20:00:00+00:00,Agartala,temperature,drift,25.1,30.839383262526958,1,44-Agartala-32
+2025-10-27 21:00:00+00:00,Agartala,temperature,drift,24.8,30.812687227409192,1,44-Agartala-32
+2025-10-29 23:00:00+00:00,Agartala,temperature,missing,26.2,,1,44-Agartala-33
+2025-10-30 00:00:00+00:00,Agartala,temperature,missing,26.4,,1,44-Agartala-33
+2025-11-01 15:00:00+00:00,Agartala,humidity,invalid,84.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 16:00:00+00:00,Agartala,humidity,invalid,84.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 17:00:00+00:00,Agartala,humidity,invalid,87.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 18:00:00+00:00,Agartala,humidity,invalid,91.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 19:00:00+00:00,Agartala,humidity,invalid,93.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 20:00:00+00:00,Agartala,humidity,invalid,95.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 21:00:00+00:00,Agartala,humidity,invalid,95.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 22:00:00+00:00,Agartala,humidity,invalid,96.0,119.58442787265753,1,44-Agartala-34
+2025-11-01 23:00:00+00:00,Agartala,humidity,invalid,96.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 00:00:00+00:00,Agartala,humidity,invalid,96.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 01:00:00+00:00,Agartala,humidity,invalid,95.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 02:00:00+00:00,Agartala,humidity,invalid,86.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 03:00:00+00:00,Agartala,humidity,invalid,86.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 04:00:00+00:00,Agartala,humidity,invalid,86.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 05:00:00+00:00,Agartala,humidity,invalid,78.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 06:00:00+00:00,Agartala,humidity,invalid,79.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 07:00:00+00:00,Agartala,humidity,invalid,80.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 08:00:00+00:00,Agartala,humidity,invalid,78.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 09:00:00+00:00,Agartala,humidity,invalid,73.0,119.58442787265753,1,44-Agartala-34
+2025-11-02 10:00:00+00:00,Agartala,humidity,invalid,85.0,119.58442787265753,1,44-Agartala-34
+2025-11-04 22:00:00+00:00,Agartala,humidity,bias,96.0,85.39351111632428,1,44-Agartala-35
+2025-11-04 23:00:00+00:00,Agartala,humidity,bias,94.0,83.39351111632428,1,44-Agartala-35
+2025-11-05 00:00:00+00:00,Agartala,humidity,bias,95.0,84.39351111632428,1,44-Agartala-35
+2025-11-05 01:00:00+00:00,Agartala,humidity,bias,94.0,83.39351111632428,1,44-Agartala-35
+2025-11-05 02:00:00+00:00,Agartala,humidity,bias,90.0,79.39351111632428,1,44-Agartala-35
+2025-11-05 03:00:00+00:00,Agartala,humidity,bias,87.0,76.39351111632428,1,44-Agartala-35
+2025-11-05 04:00:00+00:00,Agartala,humidity,bias,86.0,75.39351111632428,1,44-Agartala-35
+2025-11-05 05:00:00+00:00,Agartala,humidity,bias,76.0,65.39351111632428,1,44-Agartala-35
+2025-11-05 06:00:00+00:00,Agartala,humidity,bias,73.0,62.393511116324284,1,44-Agartala-35
+2025-11-05 07:00:00+00:00,Agartala,humidity,bias,67.0,56.393511116324284,1,44-Agartala-35
+2025-11-05 08:00:00+00:00,Agartala,humidity,bias,67.0,56.393511116324284,1,44-Agartala-35
+2025-11-05 09:00:00+00:00,Agartala,humidity,bias,68.0,57.393511116324284,1,44-Agartala-35
+2025-11-05 10:00:00+00:00,Agartala,humidity,bias,80.0,69.39351111632428,1,44-Agartala-35
+2025-11-05 11:00:00+00:00,Agartala,humidity,bias,79.0,68.39351111632428,1,44-Agartala-35
+2025-11-07 15:00:00+00:00,Agartala,temperature,spike,25.6,22.47095976433482,1,44-Agartala-36
+2025-11-10 19:00:00+00:00,Agartala,humidity,stuck,93.0,92.0,1,44-Agartala-37
+2025-11-10 20:00:00+00:00,Agartala,humidity,stuck,95.0,92.0,1,44-Agartala-37
+2025-11-10 21:00:00+00:00,Agartala,humidity,stuck,94.0,92.0,1,44-Agartala-37
+2025-11-10 22:00:00+00:00,Agartala,humidity,stuck,96.0,92.0,1,44-Agartala-37
+2025-11-10 23:00:00+00:00,Agartala,humidity,stuck,97.0,92.0,1,44-Agartala-37
+2025-11-11 00:00:00+00:00,Agartala,humidity,stuck,95.0,92.0,1,44-Agartala-37
+2025-11-11 01:00:00+00:00,Agartala,humidity,stuck,94.0,92.0,1,44-Agartala-37
+2025-11-11 02:00:00+00:00,Agartala,humidity,stuck,78.0,92.0,1,44-Agartala-37
+2025-11-11 03:00:00+00:00,Agartala,humidity,stuck,79.0,92.0,1,44-Agartala-37
+2025-11-13 23:00:00+00:00,Agartala,temperature,drift,18.4,19.181638662324723,1,44-Agartala-38
+2025-11-14 00:00:00+00:00,Agartala,temperature,drift,18.4,19.963277324649447,1,44-Agartala-38
+2025-11-14 01:00:00+00:00,Agartala,temperature,drift,18.4,20.74491598697417,1,44-Agartala-38
+2025-11-14 02:00:00+00:00,Agartala,temperature,drift,23.7,26.826554649298895,1,44-Agartala-38
+2025-11-14 03:00:00+00:00,Agartala,temperature,drift,24.8,28.70819331162362,1,44-Agartala-38
+2025-11-14 04:00:00+00:00,Agartala,temperature,drift,25.4,30.089831973948343,1,44-Agartala-38
+2025-11-14 05:00:00+00:00,Agartala,temperature,drift,28.9,34.37147063627307,1,44-Agartala-38
+2025-11-14 06:00:00+00:00,Agartala,temperature,drift,29.0,35.25310929859779,1,44-Agartala-38
+2025-11-14 07:00:00+00:00,Agartala,temperature,drift,29.1,36.13474796092252,1,44-Agartala-38
+2025-11-14 08:00:00+00:00,Agartala,temperature,drift,29.6,37.41638662324724,1,44-Agartala-38
+2025-11-14 09:00:00+00:00,Agartala,temperature,drift,29.7,38.29802528557196,1,44-Agartala-38
+2025-11-14 10:00:00+00:00,Agartala,temperature,drift,25.4,34.77966394789669,1,44-Agartala-38
+2025-11-14 11:00:00+00:00,Agartala,temperature,drift,24.6,34.76130261022141,1,44-Agartala-38
+2025-11-14 12:00:00+00:00,Agartala,temperature,drift,23.7,34.64294127254613,1,44-Agartala-38
+2025-11-14 13:00:00+00:00,Agartala,temperature,drift,24.2,35.924579934870856,1,44-Agartala-38
+2025-11-17 00:00:00+00:00,Agartala,humidity,missing,91.0,,1,44-Agartala-39
+2025-11-17 01:00:00+00:00,Agartala,humidity,missing,87.0,,1,44-Agartala-39
+2025-11-17 02:00:00+00:00,Agartala,humidity,missing,64.0,,1,44-Agartala-39
+2025-11-17 03:00:00+00:00,Agartala,humidity,missing,63.0,,1,44-Agartala-39
+2025-11-19 23:00:00+00:00,Agartala,pressure,invalid,1013.8,-4.804840551781118,1,44-Agartala-40
+2025-11-20 00:00:00+00:00,Agartala,pressure,invalid,1014.3,-4.804840551781118,1,44-Agartala-40
+2025-11-20 01:00:00+00:00,Agartala,pressure,invalid,1015.2,-4.804840551781118,1,44-Agartala-40
+2025-11-20 02:00:00+00:00,Agartala,pressure,invalid,1016.0,-4.804840551781118,1,44-Agartala-40
+2025-11-20 03:00:00+00:00,Agartala,pressure,invalid,1016.1,-4.804840551781118,1,44-Agartala-40
+2025-11-20 04:00:00+00:00,Agartala,pressure,invalid,1016.0,-4.804840551781118,1,44-Agartala-40
+2025-11-20 05:00:00+00:00,Agartala,pressure,invalid,1015.1,-4.804840551781118,1,44-Agartala-40
+2025-11-20 06:00:00+00:00,Agartala,pressure,invalid,1014.1,-4.804840551781118,1,44-Agartala-40
+2025-11-20 07:00:00+00:00,Agartala,pressure,invalid,1012.9,-4.804840551781118,1,44-Agartala-40
+2025-11-20 08:00:00+00:00,Agartala,pressure,invalid,1012.2,-4.804840551781118,1,44-Agartala-40
+2025-11-20 09:00:00+00:00,Agartala,pressure,invalid,1011.7,-4.804840551781118,1,44-Agartala-40
+2025-11-20 10:00:00+00:00,Agartala,pressure,invalid,1011.7,-4.804840551781118,1,44-Agartala-40
+2025-11-20 11:00:00+00:00,Agartala,pressure,invalid,1011.9,-4.804840551781118,1,44-Agartala-40
+2025-11-20 12:00:00+00:00,Agartala,pressure,invalid,1012.5,-4.804840551781118,1,44-Agartala-40
+2025-11-20 13:00:00+00:00,Agartala,pressure,invalid,1013.3,-4.804840551781118,1,44-Agartala-40
+2025-11-20 14:00:00+00:00,Agartala,pressure,invalid,1014.1,-4.804840551781118,1,44-Agartala-40
+2025-11-22 19:00:00+00:00,Agartala,temperature,bias,19.5,2.194884878575394,1,44-Agartala-41
+2025-11-22 20:00:00+00:00,Agartala,temperature,bias,18.4,1.0948848785753924,1,44-Agartala-41
+2025-11-22 21:00:00+00:00,Agartala,temperature,bias,18.3,0.9948848785753945,1,44-Agartala-41
+2025-11-22 22:00:00+00:00,Agartala,temperature,bias,18.1,0.7948848785753952,1,44-Agartala-41
+2025-11-22 23:00:00+00:00,Agartala,temperature,bias,18.2,0.8948848785753931,1,44-Agartala-41
+2025-11-23 00:00:00+00:00,Agartala,temperature,bias,17.9,0.5948848785753924,1,44-Agartala-41
+2025-11-23 01:00:00+00:00,Agartala,temperature,bias,17.9,0.5948848785753924,1,44-Agartala-41
+2025-11-23 02:00:00+00:00,Agartala,temperature,bias,21.9,4.594884878575392,1,44-Agartala-41
+2025-11-23 03:00:00+00:00,Agartala,temperature,bias,23.2,5.894884878575393,1,44-Agartala-41
+2025-11-23 04:00:00+00:00,Agartala,temperature,bias,23.7,6.394884878575393,1,44-Agartala-41
+2025-11-23 05:00:00+00:00,Agartala,temperature,bias,27.8,10.494884878575395,1,44-Agartala-41
+2025-11-23 06:00:00+00:00,Agartala,temperature,bias,27.9,10.594884878575392,1,44-Agartala-41
+2025-11-23 07:00:00+00:00,Agartala,temperature,bias,28.0,10.694884878575394,1,44-Agartala-41
+2025-11-23 08:00:00+00:00,Agartala,temperature,bias,28.4,11.094884878575392,1,44-Agartala-41
+2025-11-23 09:00:00+00:00,Agartala,temperature,bias,28.4,11.094884878575392,1,44-Agartala-41
+2025-11-23 10:00:00+00:00,Agartala,temperature,bias,24.1,6.794884878575395,1,44-Agartala-41
+2025-11-23 11:00:00+00:00,Agartala,temperature,bias,23.4,6.094884878575392,1,44-Agartala-41
+2025-11-25 14:00:00+00:00,Agartala,humidity,spike,85.0,118.64115783352938,1,44-Agartala-42
+2025-11-29 00:00:00+00:00,Agartala,pressure,stuck,1013.0,1012.3,1,44-Agartala-43
+2025-11-29 01:00:00+00:00,Agartala,pressure,stuck,1013.8,1012.3,1,44-Agartala-43
+2025-11-29 02:00:00+00:00,Agartala,pressure,stuck,1014.4,1012.3,1,44-Agartala-43
+2025-11-29 03:00:00+00:00,Agartala,pressure,stuck,1014.7,1012.3,1,44-Agartala-43
+2025-11-29 04:00:00+00:00,Agartala,pressure,stuck,1014.5,1012.3,1,44-Agartala-43
+2025-11-29 05:00:00+00:00,Agartala,pressure,stuck,1013.5,1012.3,1,44-Agartala-43
+2025-11-29 06:00:00+00:00,Agartala,pressure,stuck,1012.5,1012.3,1,44-Agartala-43
+2025-11-29 07:00:00+00:00,Agartala,pressure,stuck,1010.9,1012.3,1,44-Agartala-43
+2025-11-29 08:00:00+00:00,Agartala,pressure,stuck,1010.1,1012.3,1,44-Agartala-43
+2025-11-29 09:00:00+00:00,Agartala,pressure,stuck,1009.8,1012.3,1,44-Agartala-43
+2025-11-29 10:00:00+00:00,Agartala,pressure,stuck,1009.8,1012.3,1,44-Agartala-43
+2025-11-29 11:00:00+00:00,Agartala,pressure,stuck,1009.7,1012.3,1,44-Agartala-43
+2025-11-29 12:00:00+00:00,Agartala,pressure,stuck,1010.2,1012.3,1,44-Agartala-43
+2025-11-29 13:00:00+00:00,Agartala,pressure,stuck,1010.7,1012.3,1,44-Agartala-43
+2025-11-29 14:00:00+00:00,Agartala,pressure,stuck,1011.0,1012.3,1,44-Agartala-43
+2025-11-29 15:00:00+00:00,Agartala,pressure,stuck,1011.5,1012.3,1,44-Agartala-43
+2025-11-29 16:00:00+00:00,Agartala,pressure,stuck,1011.8,1012.3,1,44-Agartala-43
+2025-11-29 17:00:00+00:00,Agartala,pressure,stuck,1011.8,1012.3,1,44-Agartala-43
+2025-11-29 18:00:00+00:00,Agartala,pressure,stuck,1011.6,1012.3,1,44-Agartala-43
+2025-11-29 19:00:00+00:00,Agartala,pressure,stuck,1011.3,1012.3,1,44-Agartala-43
+2025-11-29 20:00:00+00:00,Agartala,pressure,stuck,1011.3,1012.3,1,44-Agartala-43
+2025-11-29 21:00:00+00:00,Agartala,pressure,stuck,1011.3,1012.3,1,44-Agartala-43
+2025-11-29 22:00:00+00:00,Agartala,pressure,stuck,1011.1,1012.3,1,44-Agartala-43
+2025-12-01 20:00:00+00:00,Agartala,temperature,drift,18.8,19.134057401421078,1,44-Agartala-44
+2025-12-01 21:00:00+00:00,Agartala,temperature,drift,18.6,19.268114802842156,1,44-Agartala-44
+2025-12-01 22:00:00+00:00,Agartala,temperature,drift,17.6,18.602172204263233,1,44-Agartala-44
+2025-12-01 23:00:00+00:00,Agartala,temperature,drift,17.6,18.93622960568431,1,44-Agartala-44
+2025-12-02 00:00:00+00:00,Agartala,temperature,drift,17.9,19.570287007105385,1,44-Agartala-44
+2025-12-02 01:00:00+00:00,Agartala,temperature,drift,18.3,20.304344408526465,1,44-Agartala-44
+2025-12-02 02:00:00+00:00,Agartala,temperature,drift,21.3,23.638401809947542,1,44-Agartala-44
+2025-12-02 03:00:00+00:00,Agartala,temperature,drift,21.6,24.27245921136862,1,44-Agartala-44
+2025-12-02 04:00:00+00:00,Agartala,temperature,drift,22.6,25.606516612789697,1,44-Agartala-44
+2025-12-02 05:00:00+00:00,Agartala,temperature,drift,26.6,29.940574014210775,1,44-Agartala-44
+2025-12-02 06:00:00+00:00,Agartala,temperature,drift,27.0,30.67463141563185,1,44-Agartala-44
+2025-12-02 07:00:00+00:00,Agartala,temperature,drift,27.2,31.208688817052927,1,44-Agartala-44
+2025-12-02 08:00:00+00:00,Agartala,temperature,drift,27.7,32.04274621847401,1,44-Agartala-44
+2025-12-02 09:00:00+00:00,Agartala,temperature,drift,27.6,32.276803619895084,1,44-Agartala-44
+2025-12-04 15:00:00+00:00,Agartala,pressure,missing,1015.5,,1,44-Agartala-45
+2025-12-04 16:00:00+00:00,Agartala,pressure,missing,1015.8,,1,44-Agartala-45
+2025-12-04 17:00:00+00:00,Agartala,pressure,missing,1016.0,,1,44-Agartala-45
+2025-12-04 18:00:00+00:00,Agartala,pressure,missing,1015.7,,1,44-Agartala-45
+2025-12-04 19:00:00+00:00,Agartala,pressure,missing,1015.5,,1,44-Agartala-45
+2025-12-04 20:00:00+00:00,Agartala,pressure,missing,1015.1,,1,44-Agartala-45
+2025-12-07 23:00:00+00:00,Agartala,humidity,invalid,94.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 00:00:00+00:00,Agartala,humidity,invalid,97.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 01:00:00+00:00,Agartala,humidity,invalid,98.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 02:00:00+00:00,Agartala,humidity,invalid,85.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 03:00:00+00:00,Agartala,humidity,invalid,82.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 04:00:00+00:00,Agartala,humidity,invalid,76.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 05:00:00+00:00,Agartala,humidity,invalid,52.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 06:00:00+00:00,Agartala,humidity,invalid,48.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 07:00:00+00:00,Agartala,humidity,invalid,47.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 08:00:00+00:00,Agartala,humidity,invalid,46.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 09:00:00+00:00,Agartala,humidity,invalid,44.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 10:00:00+00:00,Agartala,humidity,invalid,65.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 11:00:00+00:00,Agartala,humidity,invalid,70.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 12:00:00+00:00,Agartala,humidity,invalid,74.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 13:00:00+00:00,Agartala,humidity,invalid,73.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 14:00:00+00:00,Agartala,humidity,invalid,81.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 15:00:00+00:00,Agartala,humidity,invalid,82.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 16:00:00+00:00,Agartala,humidity,invalid,82.0,149.74741662654208,1,44-Agartala-46
+2025-12-08 17:00:00+00:00,Agartala,humidity,invalid,84.0,149.74741662654208,1,44-Agartala-46
+2025-12-10 19:00:00+00:00,Agartala,pressure,bias,1013.7,993.0145109291856,1,44-Agartala-47
+2025-12-10 20:00:00+00:00,Agartala,pressure,bias,1013.4,992.7145109291855,1,44-Agartala-47
+2025-12-10 21:00:00+00:00,Agartala,pressure,bias,1013.5,992.8145109291855,1,44-Agartala-47
+2025-12-10 22:00:00+00:00,Agartala,pressure,bias,1013.7,993.0145109291856,1,44-Agartala-47
+2025-12-10 23:00:00+00:00,Agartala,pressure,bias,1013.5,992.8145109291855,1,44-Agartala-47
+2025-12-11 00:00:00+00:00,Agartala,pressure,bias,1013.8,993.1145109291855,1,44-Agartala-47
+2025-12-11 01:00:00+00:00,Agartala,pressure,bias,1014.3,993.6145109291855,1,44-Agartala-47
+2025-12-11 02:00:00+00:00,Agartala,pressure,bias,1015.3,994.6145109291855,1,44-Agartala-47
+2025-12-11 03:00:00+00:00,Agartala,pressure,bias,1015.8,995.1145109291855,1,44-Agartala-47
+2025-12-11 04:00:00+00:00,Agartala,pressure,bias,1015.6,994.9145109291856,1,44-Agartala-47
+2025-12-11 05:00:00+00:00,Agartala,pressure,bias,1014.8,994.1145109291855,1,44-Agartala-47
+2025-12-11 06:00:00+00:00,Agartala,pressure,bias,1013.4,992.7145109291855,1,44-Agartala-47
+2025-12-11 07:00:00+00:00,Agartala,pressure,bias,1012.2,991.5145109291856,1,44-Agartala-47
+2025-12-11 08:00:00+00:00,Agartala,pressure,bias,1011.0,990.3145109291855,1,44-Agartala-47
+2025-12-11 09:00:00+00:00,Agartala,pressure,bias,1010.9,990.2145109291855,1,44-Agartala-47
+2025-12-11 10:00:00+00:00,Agartala,pressure,bias,1010.7,990.0145109291856,1,44-Agartala-47
+2025-12-13 18:00:00+00:00,Agartala,temperature,spike,16.7,1.0206675404324486,1,44-Agartala-48
+2025-12-16 15:00:00+00:00,Agartala,humidity,stuck,85.0,83.0,1,44-Agartala-49
+2025-12-16 16:00:00+00:00,Agartala,humidity,stuck,84.0,83.0,1,44-Agartala-49
+2025-12-16 17:00:00+00:00,Agartala,humidity,stuck,88.0,83.0,1,44-Agartala-49
+2025-12-16 18:00:00+00:00,Agartala,humidity,stuck,90.0,83.0,1,44-Agartala-49
+2025-12-16 19:00:00+00:00,Agartala,humidity,stuck,93.0,83.0,1,44-Agartala-49
+2025-12-16 20:00:00+00:00,Agartala,humidity,stuck,95.0,83.0,1,44-Agartala-49
+2025-12-16 21:00:00+00:00,Agartala,humidity,stuck,96.0,83.0,1,44-Agartala-49
+2025-12-16 22:00:00+00:00,Agartala,humidity,stuck,97.0,83.0,1,44-Agartala-49
+2025-12-16 23:00:00+00:00,Agartala,humidity,stuck,97.0,83.0,1,44-Agartala-49
+2025-12-17 00:00:00+00:00,Agartala,humidity,stuck,98.0,83.0,1,44-Agartala-49
+2025-12-17 01:00:00+00:00,Agartala,humidity,stuck,98.0,83.0,1,44-Agartala-49
+2025-12-17 02:00:00+00:00,Agartala,humidity,stuck,88.0,83.0,1,44-Agartala-49
+2025-12-17 03:00:00+00:00,Agartala,humidity,stuck,86.0,83.0,1,44-Agartala-49
+2025-12-17 04:00:00+00:00,Agartala,humidity,stuck,79.0,83.0,1,44-Agartala-49
+2025-12-17 05:00:00+00:00,Agartala,humidity,stuck,56.0,83.0,1,44-Agartala-49
+2025-12-17 06:00:00+00:00,Agartala,humidity,stuck,50.0,83.0,1,44-Agartala-49
+2025-12-17 07:00:00+00:00,Agartala,humidity,stuck,48.0,83.0,1,44-Agartala-49
+2025-12-17 08:00:00+00:00,Agartala,humidity,stuck,45.0,83.0,1,44-Agartala-49
+2025-12-19 17:00:00+00:00,Agartala,pressure,drift,1012.6,1011.4476239493031,1,44-Agartala-50
+2025-12-19 18:00:00+00:00,Agartala,pressure,drift,1012.1,1009.795247898606,1,44-Agartala-50
+2025-12-19 19:00:00+00:00,Agartala,pressure,drift,1011.7,1008.2428718479091,1,44-Agartala-50
+2025-12-19 20:00:00+00:00,Agartala,pressure,drift,1011.2,1006.5904957972122,1,44-Agartala-50
+2025-12-19 21:00:00+00:00,Agartala,pressure,drift,1010.8,1005.0381197465151,1,44-Agartala-50
+2025-12-19 22:00:00+00:00,Agartala,pressure,drift,1010.7,1003.7857436958182,1,44-Agartala-50
+2025-12-19 23:00:00+00:00,Agartala,pressure,drift,1010.4,1002.3333676451211,1,44-Agartala-50
+2025-12-20 00:00:00+00:00,Agartala,pressure,drift,1011.2,1001.9809915944243,1,44-Agartala-50
+2025-12-20 01:00:00+00:00,Agartala,pressure,drift,1011.9,1001.5286155437273,1,44-Agartala-50
+2025-12-20 02:00:00+00:00,Agartala,pressure,drift,1012.8,1001.2762394930302,1,44-Agartala-50
+2025-12-20 03:00:00+00:00,Agartala,pressure,drift,1013.6,1000.9238634423333,1,44-Agartala-50
+2025-12-20 04:00:00+00:00,Agartala,pressure,drift,1013.6,999.7714873916364,1,44-Agartala-50
+2025-12-20 05:00:00+00:00,Agartala,pressure,drift,1012.9,997.9191113409394,1,44-Agartala-50
+2025-12-20 06:00:00+00:00,Agartala,pressure,drift,1012.0,995.8667352902423,1,44-Agartala-50
+2025-12-20 07:00:00+00:00,Agartala,pressure,drift,1010.9,993.6143592395454,1,44-Agartala-50
+2025-12-20 08:00:00+00:00,Agartala,pressure,drift,1010.2,991.7619831888485,1,44-Agartala-50
+2025-12-20 09:00:00+00:00,Agartala,pressure,drift,1009.7,990.1096071381514,1,44-Agartala-50
+2025-12-20 10:00:00+00:00,Agartala,pressure,drift,1009.8,989.0572310874544,1,44-Agartala-50
+2025-12-22 18:00:00+00:00,Agartala,humidity,missing,91.0,,1,44-Agartala-51
+2025-12-22 19:00:00+00:00,Agartala,humidity,missing,94.0,,1,44-Agartala-51
+2025-12-22 20:00:00+00:00,Agartala,humidity,missing,96.0,,1,44-Agartala-51
+2025-12-22 21:00:00+00:00,Agartala,humidity,missing,96.0,,1,44-Agartala-51
+2025-12-22 22:00:00+00:00,Agartala,humidity,missing,98.0,,1,44-Agartala-51
+2025-12-25 16:00:00+00:00,Agartala,pressure,invalid,1014.3,-8.256479449495584,1,44-Agartala-52
+2025-12-25 17:00:00+00:00,Agartala,pressure,invalid,1014.2,-8.256479449495584,1,44-Agartala-52
+2025-12-25 18:00:00+00:00,Agartala,pressure,invalid,1014.1,-8.256479449495584,1,44-Agartala-52
+2025-12-25 19:00:00+00:00,Agartala,pressure,invalid,1013.9,-8.256479449495584,1,44-Agartala-52
+2025-12-25 20:00:00+00:00,Agartala,pressure,invalid,1013.8,-8.256479449495584,1,44-Agartala-52
+2025-12-25 21:00:00+00:00,Agartala,pressure,invalid,1013.4,-8.256479449495584,1,44-Agartala-52
+2025-12-25 22:00:00+00:00,Agartala,pressure,invalid,1013.5,-8.256479449495584,1,44-Agartala-52
+2025-12-25 23:00:00+00:00,Agartala,pressure,invalid,1013.1,-8.256479449495584,1,44-Agartala-52
+2025-12-28 23:00:00+00:00,Agartala,humidity,bias,98.0,118.05385005038508,1,44-Agartala-53
+2025-12-29 00:00:00+00:00,Agartala,humidity,bias,98.0,118.05385005038508,1,44-Agartala-53
+2025-12-29 01:00:00+00:00,Agartala,humidity,bias,99.0,119.05385005038508,1,44-Agartala-53
+2025-12-29 02:00:00+00:00,Agartala,humidity,bias,98.0,118.05385005038508,1,44-Agartala-53
+2025-12-29 03:00:00+00:00,Agartala,humidity,bias,99.0,119.05385005038508,1,44-Agartala-53
+2025-12-29 04:00:00+00:00,Agartala,humidity,bias,98.0,118.05385005038508,1,44-Agartala-53
+2025-12-29 05:00:00+00:00,Agartala,humidity,bias,88.0,108.05385005038508,1,44-Agartala-53
+2025-12-29 06:00:00+00:00,Agartala,humidity,bias,87.0,107.05385005038508,1,44-Agartala-53
+2025-12-29 07:00:00+00:00,Agartala,humidity,bias,84.0,104.05385005038508,1,44-Agartala-53
+2025-12-29 08:00:00+00:00,Agartala,humidity,bias,80.0,100.05385005038508,1,44-Agartala-53
+2025-12-29 09:00:00+00:00,Agartala,humidity,bias,79.0,99.05385005038508,1,44-Agartala-53
+2025-12-29 10:00:00+00:00,Agartala,humidity,bias,87.0,107.05385005038508,1,44-Agartala-53
+2025-07-22 20:00:00+00:00,Mumbai,temperature,spike,26.4,21.95175260038539,1,44-Mumbai-0
+2025-07-25 19:00:00+00:00,Mumbai,temperature,stuck,26.3,26.6,1,44-Mumbai-1
+2025-07-25 20:00:00+00:00,Mumbai,temperature,stuck,26.5,26.6,1,44-Mumbai-1
+2025-07-25 21:00:00+00:00,Mumbai,temperature,stuck,26.6,26.6,0,44-Mumbai-1
+2025-07-25 22:00:00+00:00,Mumbai,temperature,stuck,26.5,26.6,1,44-Mumbai-1
+2025-07-25 23:00:00+00:00,Mumbai,temperature,stuck,26.4,26.6,1,44-Mumbai-1
+2025-07-26 00:00:00+00:00,Mumbai,temperature,stuck,26.6,26.6,0,44-Mumbai-1
+2025-07-26 01:00:00+00:00,Mumbai,temperature,stuck,26.6,26.6,0,44-Mumbai-1
+2025-07-26 02:00:00+00:00,Mumbai,temperature,stuck,27.0,26.6,1,44-Mumbai-1
+2025-07-26 03:00:00+00:00,Mumbai,temperature,stuck,27.4,26.6,1,44-Mumbai-1
+2025-07-26 04:00:00+00:00,Mumbai,temperature,stuck,27.5,26.6,1,44-Mumbai-1
+2025-07-26 05:00:00+00:00,Mumbai,temperature,stuck,27.4,26.6,1,44-Mumbai-1
+2025-07-26 06:00:00+00:00,Mumbai,temperature,stuck,27.7,26.6,1,44-Mumbai-1
+2025-07-26 07:00:00+00:00,Mumbai,temperature,stuck,27.6,26.6,1,44-Mumbai-1
+2025-07-26 08:00:00+00:00,Mumbai,temperature,stuck,27.3,26.6,1,44-Mumbai-1
+2025-07-26 09:00:00+00:00,Mumbai,temperature,stuck,27.1,26.6,1,44-Mumbai-1
+2025-07-26 10:00:00+00:00,Mumbai,temperature,stuck,26.9,26.6,1,44-Mumbai-1
+2025-07-26 11:00:00+00:00,Mumbai,temperature,stuck,26.4,26.6,1,44-Mumbai-1
+2025-07-26 12:00:00+00:00,Mumbai,temperature,stuck,26.6,26.6,0,44-Mumbai-1
+2025-07-26 13:00:00+00:00,Mumbai,temperature,stuck,26.5,26.6,1,44-Mumbai-1
+2025-07-26 14:00:00+00:00,Mumbai,temperature,stuck,26.4,26.6,1,44-Mumbai-1
+2025-07-26 15:00:00+00:00,Mumbai,temperature,stuck,26.2,26.6,1,44-Mumbai-1
+2025-07-28 22:00:00+00:00,Mumbai,humidity,drift,89.0,91.89337307924394,1,44-Mumbai-2
+2025-07-28 23:00:00+00:00,Mumbai,humidity,drift,89.0,94.78674615848787,1,44-Mumbai-2
+2025-07-29 00:00:00+00:00,Mumbai,humidity,drift,89.0,97.68011923773182,1,44-Mumbai-2
+2025-07-29 01:00:00+00:00,Mumbai,humidity,drift,89.0,100.57349231697576,1,44-Mumbai-2
+2025-07-29 02:00:00+00:00,Mumbai,humidity,drift,90.0,104.46686539621969,1,44-Mumbai-2
+2025-07-29 03:00:00+00:00,Mumbai,humidity,drift,90.0,107.36023847546363,1,44-Mumbai-2
+2025-07-29 04:00:00+00:00,Mumbai,humidity,drift,89.0,109.25361155470758,1,44-Mumbai-2
+2025-07-29 05:00:00+00:00,Mumbai,humidity,drift,87.0,110.1469846339515,1,44-Mumbai-2
+2025-07-31 17:00:00+00:00,Mumbai,humidity,missing,88.0,,1,44-Mumbai-3
+2025-07-31 18:00:00+00:00,Mumbai,humidity,missing,87.0,,1,44-Mumbai-3
+2025-07-31 19:00:00+00:00,Mumbai,humidity,missing,90.0,,1,44-Mumbai-3
+2025-08-03 21:00:00+00:00,Mumbai,humidity,invalid,92.0,133.68447161766358,1,44-Mumbai-4
+2025-08-03 22:00:00+00:00,Mumbai,humidity,invalid,91.0,133.68447161766358,1,44-Mumbai-4
+2025-08-03 23:00:00+00:00,Mumbai,humidity,invalid,90.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 00:00:00+00:00,Mumbai,humidity,invalid,90.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 01:00:00+00:00,Mumbai,humidity,invalid,90.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 02:00:00+00:00,Mumbai,humidity,invalid,90.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 03:00:00+00:00,Mumbai,humidity,invalid,89.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 04:00:00+00:00,Mumbai,humidity,invalid,90.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 05:00:00+00:00,Mumbai,humidity,invalid,87.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 06:00:00+00:00,Mumbai,humidity,invalid,83.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 07:00:00+00:00,Mumbai,humidity,invalid,83.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 08:00:00+00:00,Mumbai,humidity,invalid,79.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 09:00:00+00:00,Mumbai,humidity,invalid,77.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 10:00:00+00:00,Mumbai,humidity,invalid,81.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 11:00:00+00:00,Mumbai,humidity,invalid,79.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 12:00:00+00:00,Mumbai,humidity,invalid,79.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 13:00:00+00:00,Mumbai,humidity,invalid,79.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 14:00:00+00:00,Mumbai,humidity,invalid,80.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 15:00:00+00:00,Mumbai,humidity,invalid,85.0,133.68447161766358,1,44-Mumbai-4
+2025-08-04 16:00:00+00:00,Mumbai,humidity,invalid,87.0,133.68447161766358,1,44-Mumbai-4
+2025-08-06 22:00:00+00:00,Mumbai,temperature,bias,26.7,37.041026662587264,1,44-Mumbai-5
+2025-08-06 23:00:00+00:00,Mumbai,temperature,bias,26.6,36.94102666258727,1,44-Mumbai-5
+2025-08-07 00:00:00+00:00,Mumbai,temperature,bias,26.8,37.141026662587265,1,44-Mumbai-5
+2025-08-07 01:00:00+00:00,Mumbai,temperature,bias,26.8,37.141026662587265,1,44-Mumbai-5
+2025-08-07 02:00:00+00:00,Mumbai,temperature,bias,27.3,37.641026662587265,1,44-Mumbai-5
+2025-08-07 03:00:00+00:00,Mumbai,temperature,bias,27.5,37.84102666258727,1,44-Mumbai-5
+2025-08-07 04:00:00+00:00,Mumbai,temperature,bias,27.8,38.141026662587265,1,44-Mumbai-5
+2025-08-07 05:00:00+00:00,Mumbai,temperature,bias,28.7,39.041026662587264,1,44-Mumbai-5
+2025-08-07 06:00:00+00:00,Mumbai,temperature,bias,29.2,39.541026662587264,1,44-Mumbai-5
+2025-08-07 07:00:00+00:00,Mumbai,temperature,bias,29.4,39.74102666258727,1,44-Mumbai-5
+2025-08-07 08:00:00+00:00,Mumbai,temperature,bias,29.5,39.84102666258727,1,44-Mumbai-5
+2025-08-07 09:00:00+00:00,Mumbai,temperature,bias,29.4,39.74102666258727,1,44-Mumbai-5
+2025-08-07 10:00:00+00:00,Mumbai,temperature,bias,29.2,39.541026662587264,1,44-Mumbai-5
+2025-08-07 11:00:00+00:00,Mumbai,temperature,bias,29.2,39.541026662587264,1,44-Mumbai-5
+2025-08-07 12:00:00+00:00,Mumbai,temperature,bias,28.9,39.24102666258727,1,44-Mumbai-5
+2025-08-07 13:00:00+00:00,Mumbai,temperature,bias,28.8,39.141026662587265,1,44-Mumbai-5
+2025-08-07 14:00:00+00:00,Mumbai,temperature,bias,28.6,38.94102666258727,1,44-Mumbai-5
+2025-08-09 22:00:00+00:00,Mumbai,temperature,spike,25.9,30.384561900193244,1,44-Mumbai-6
+2025-08-12 16:00:00+00:00,Mumbai,temperature,stuck,26.4,26.4,0,44-Mumbai-7
+2025-08-12 17:00:00+00:00,Mumbai,temperature,stuck,26.3,26.4,1,44-Mumbai-7
+2025-08-12 18:00:00+00:00,Mumbai,temperature,stuck,26.5,26.4,1,44-Mumbai-7
+2025-08-12 19:00:00+00:00,Mumbai,temperature,stuck,26.3,26.4,1,44-Mumbai-7
+2025-08-12 20:00:00+00:00,Mumbai,temperature,stuck,26.1,26.4,1,44-Mumbai-7
+2025-08-12 21:00:00+00:00,Mumbai,temperature,stuck,25.9,26.4,1,44-Mumbai-7
+2025-08-12 22:00:00+00:00,Mumbai,temperature,stuck,25.7,26.4,1,44-Mumbai-7
+2025-08-12 23:00:00+00:00,Mumbai,temperature,stuck,25.6,26.4,1,44-Mumbai-7
+2025-08-13 00:00:00+00:00,Mumbai,temperature,stuck,25.7,26.4,1,44-Mumbai-7
+2025-08-13 01:00:00+00:00,Mumbai,temperature,stuck,25.7,26.4,1,44-Mumbai-7
+2025-08-13 02:00:00+00:00,Mumbai,temperature,stuck,26.0,26.4,1,44-Mumbai-7
+2025-08-13 03:00:00+00:00,Mumbai,temperature,stuck,26.2,26.4,1,44-Mumbai-7
+2025-08-13 04:00:00+00:00,Mumbai,temperature,stuck,26.5,26.4,1,44-Mumbai-7
+2025-08-13 05:00:00+00:00,Mumbai,temperature,stuck,27.0,26.4,1,44-Mumbai-7
+2025-08-13 06:00:00+00:00,Mumbai,temperature,stuck,27.4,26.4,1,44-Mumbai-7
+2025-08-13 07:00:00+00:00,Mumbai,temperature,stuck,27.4,26.4,1,44-Mumbai-7
+2025-08-13 08:00:00+00:00,Mumbai,temperature,stuck,27.3,26.4,1,44-Mumbai-7
+2025-08-13 09:00:00+00:00,Mumbai,temperature,stuck,27.2,26.4,1,44-Mumbai-7
+2025-08-13 10:00:00+00:00,Mumbai,temperature,stuck,27.5,26.4,1,44-Mumbai-7
+2025-08-15 16:00:00+00:00,Mumbai,pressure,drift,1003.9,1004.8502684240159,1,44-Mumbai-8
+2025-08-15 17:00:00+00:00,Mumbai,pressure,drift,1004.1,1006.000536848032,1,44-Mumbai-8
+2025-08-15 18:00:00+00:00,Mumbai,pressure,drift,1003.8,1006.6508052720478,1,44-Mumbai-8
+2025-08-15 19:00:00+00:00,Mumbai,pressure,drift,1003.2,1007.0010736960638,1,44-Mumbai-8
+2025-08-15 20:00:00+00:00,Mumbai,pressure,drift,1002.5,1007.2513421200798,1,44-Mumbai-8
+2025-08-15 21:00:00+00:00,Mumbai,pressure,drift,1002.2,1007.9016105440958,1,44-Mumbai-8
+2025-08-15 22:00:00+00:00,Mumbai,pressure,drift,1001.6,1008.2518789681117,1,44-Mumbai-8
+2025-08-15 23:00:00+00:00,Mumbai,pressure,drift,1001.7,1009.3021473921276,1,44-Mumbai-8
+2025-08-16 00:00:00+00:00,Mumbai,pressure,drift,1001.8,1010.3524158161435,1,44-Mumbai-8
+2025-08-16 01:00:00+00:00,Mumbai,pressure,drift,1001.9,1011.4026842401595,1,44-Mumbai-8
+2025-08-16 02:00:00+00:00,Mumbai,pressure,drift,1002.5,1012.9529526641754,1,44-Mumbai-8
+2025-08-16 03:00:00+00:00,Mumbai,pressure,drift,1003.1,1014.5032210881915,1,44-Mumbai-8
+2025-08-16 04:00:00+00:00,Mumbai,pressure,drift,1003.2,1015.5534895122074,1,44-Mumbai-8
+2025-08-16 05:00:00+00:00,Mumbai,pressure,drift,1003.1,1016.4037579362233,1,44-Mumbai-8
+2025-08-16 06:00:00+00:00,Mumbai,pressure,drift,1003.1,1017.3540263602393,1,44-Mumbai-8
+2025-08-19 00:00:00+00:00,Mumbai,pressure,missing,1001.0,,1,44-Mumbai-9
+2025-08-19 01:00:00+00:00,Mumbai,pressure,missing,1001.4,,1,44-Mumbai-9
+2025-08-19 02:00:00+00:00,Mumbai,pressure,missing,1001.8,,1,44-Mumbai-9
+2025-08-19 03:00:00+00:00,Mumbai,pressure,missing,1002.5,,1,44-Mumbai-9
+2025-08-19 04:00:00+00:00,Mumbai,pressure,missing,1002.8,,1,44-Mumbai-9
+2025-08-22 00:00:00+00:00,Mumbai,temperature,invalid,26.5,89.80939472875596,1,44-Mumbai-10
+2025-08-22 01:00:00+00:00,Mumbai,temperature,invalid,26.4,89.80939472875596,1,44-Mumbai-10
+2025-08-22 02:00:00+00:00,Mumbai,temperature,invalid,26.4,89.80939472875596,1,44-Mumbai-10
+2025-08-22 03:00:00+00:00,Mumbai,temperature,invalid,26.5,89.80939472875596,1,44-Mumbai-10
+2025-08-22 04:00:00+00:00,Mumbai,temperature,invalid,26.6,89.80939472875596,1,44-Mumbai-10
+2025-08-22 05:00:00+00:00,Mumbai,temperature,invalid,26.9,89.80939472875596,1,44-Mumbai-10
+2025-08-22 06:00:00+00:00,Mumbai,temperature,invalid,27.5,89.80939472875596,1,44-Mumbai-10
+2025-08-22 07:00:00+00:00,Mumbai,temperature,invalid,27.8,89.80939472875596,1,44-Mumbai-10
+2025-08-22 08:00:00+00:00,Mumbai,temperature,invalid,27.4,89.80939472875596,1,44-Mumbai-10
+2025-08-22 09:00:00+00:00,Mumbai,temperature,invalid,28.2,89.80939472875596,1,44-Mumbai-10
+2025-08-22 10:00:00+00:00,Mumbai,temperature,invalid,27.9,89.80939472875596,1,44-Mumbai-10
+2025-08-22 11:00:00+00:00,Mumbai,temperature,invalid,28.1,89.80939472875596,1,44-Mumbai-10
+2025-08-22 12:00:00+00:00,Mumbai,temperature,invalid,27.8,89.80939472875596,1,44-Mumbai-10
+2025-08-24 22:00:00+00:00,Mumbai,temperature,bias,26.0,38.39104976344063,1,44-Mumbai-11
+2025-08-24 23:00:00+00:00,Mumbai,temperature,bias,25.7,38.09104976344063,1,44-Mumbai-11
+2025-08-25 00:00:00+00:00,Mumbai,temperature,bias,25.9,38.291049763440625,1,44-Mumbai-11
+2025-08-25 01:00:00+00:00,Mumbai,temperature,bias,25.8,38.19104976344063,1,44-Mumbai-11
+2025-08-25 02:00:00+00:00,Mumbai,temperature,bias,26.0,38.39104976344063,1,44-Mumbai-11
+2025-08-25 03:00:00+00:00,Mumbai,temperature,bias,26.1,38.49104976344063,1,44-Mumbai-11
+2025-08-25 04:00:00+00:00,Mumbai,temperature,bias,26.4,38.791049763440625,1,44-Mumbai-11
+2025-08-25 05:00:00+00:00,Mumbai,temperature,bias,26.7,39.09104976344063,1,44-Mumbai-11
+2025-08-25 06:00:00+00:00,Mumbai,temperature,bias,26.8,39.19104976344063,1,44-Mumbai-11
+2025-08-25 07:00:00+00:00,Mumbai,temperature,bias,27.1,39.49104976344063,1,44-Mumbai-11
+2025-08-27 14:00:00+00:00,Mumbai,humidity,spike,89.0,71.53237183284031,1,44-Mumbai-12
+2025-08-30 19:00:00+00:00,Mumbai,temperature,stuck,26.1,26.1,0,44-Mumbai-13
+2025-08-30 20:00:00+00:00,Mumbai,temperature,stuck,26.2,26.1,1,44-Mumbai-13
+2025-08-30 21:00:00+00:00,Mumbai,temperature,stuck,26.1,26.1,0,44-Mumbai-13
+2025-08-30 22:00:00+00:00,Mumbai,temperature,stuck,26.0,26.1,1,44-Mumbai-13
+2025-08-30 23:00:00+00:00,Mumbai,temperature,stuck,25.9,26.1,1,44-Mumbai-13
+2025-08-31 00:00:00+00:00,Mumbai,temperature,stuck,26.0,26.1,1,44-Mumbai-13
+2025-08-31 01:00:00+00:00,Mumbai,temperature,stuck,25.9,26.1,1,44-Mumbai-13
+2025-08-31 02:00:00+00:00,Mumbai,temperature,stuck,26.0,26.1,1,44-Mumbai-13
+2025-08-31 03:00:00+00:00,Mumbai,temperature,stuck,26.1,26.1,0,44-Mumbai-13
+2025-08-31 04:00:00+00:00,Mumbai,temperature,stuck,26.2,26.1,1,44-Mumbai-13
+2025-08-31 05:00:00+00:00,Mumbai,temperature,stuck,26.9,26.1,1,44-Mumbai-13
+2025-08-31 06:00:00+00:00,Mumbai,temperature,stuck,27.6,26.1,1,44-Mumbai-13
+2025-08-31 07:00:00+00:00,Mumbai,temperature,stuck,27.9,26.1,1,44-Mumbai-13
+2025-09-03 01:00:00+00:00,Mumbai,humidity,drift,90.0,91.10230943528313,1,44-Mumbai-14
+2025-09-03 02:00:00+00:00,Mumbai,humidity,drift,88.0,90.20461887056628,1,44-Mumbai-14
+2025-09-03 03:00:00+00:00,Mumbai,humidity,drift,87.0,90.30692830584941,1,44-Mumbai-14
+2025-09-03 04:00:00+00:00,Mumbai,humidity,drift,87.0,91.40923774113256,1,44-Mumbai-14
+2025-09-03 05:00:00+00:00,Mumbai,humidity,drift,87.0,92.51154717641569,1,44-Mumbai-14
+2025-09-03 06:00:00+00:00,Mumbai,humidity,drift,85.0,91.61385661169882,1,44-Mumbai-14
+2025-09-03 07:00:00+00:00,Mumbai,humidity,drift,85.0,92.71616604698197,1,44-Mumbai-14
+2025-09-03 08:00:00+00:00,Mumbai,humidity,drift,84.0,92.8184754822651,1,44-Mumbai-14
+2025-09-03 09:00:00+00:00,Mumbai,humidity,drift,84.0,93.92078491754825,1,44-Mumbai-14
+2025-09-03 10:00:00+00:00,Mumbai,humidity,drift,83.0,94.02309435283138,1,44-Mumbai-14
+2025-09-03 11:00:00+00:00,Mumbai,humidity,drift,82.0,94.12540378811451,1,44-Mumbai-14
+2025-09-03 12:00:00+00:00,Mumbai,humidity,drift,83.0,96.22771322339766,1,44-Mumbai-14
+2025-09-03 13:00:00+00:00,Mumbai,humidity,drift,85.0,99.33002265868079,1,44-Mumbai-14
+2025-09-03 14:00:00+00:00,Mumbai,humidity,drift,86.0,101.43233209396394,1,44-Mumbai-14
+2025-09-03 15:00:00+00:00,Mumbai,humidity,drift,87.0,103.53464152924707,1,44-Mumbai-14
+2025-09-03 16:00:00+00:00,Mumbai,humidity,drift,89.0,106.6369509645302,1,44-Mumbai-14
+2025-09-03 17:00:00+00:00,Mumbai,humidity,drift,91.0,109.73926039981335,1,44-Mumbai-14
+2025-09-03 18:00:00+00:00,Mumbai,humidity,drift,92.0,111.8415698350965,1,44-Mumbai-14
+2025-09-03 19:00:00+00:00,Mumbai,humidity,drift,92.0,112.94387927037963,1,44-Mumbai-14
+2025-09-03 20:00:00+00:00,Mumbai,humidity,drift,91.0,113.04618870566276,1,44-Mumbai-14
+2025-09-03 21:00:00+00:00,Mumbai,humidity,drift,91.0,114.14849814094589,1,44-Mumbai-14
+2025-09-03 22:00:00+00:00,Mumbai,humidity,drift,90.0,114.25080757622904,1,44-Mumbai-14
+2025-09-05 18:00:00+00:00,Mumbai,temperature,missing,25.8,,1,44-Mumbai-15
+2025-09-05 19:00:00+00:00,Mumbai,temperature,missing,25.8,,1,44-Mumbai-15
+2025-09-05 20:00:00+00:00,Mumbai,temperature,missing,25.9,,1,44-Mumbai-15
+2025-09-05 21:00:00+00:00,Mumbai,temperature,missing,25.9,,1,44-Mumbai-15
+2025-09-05 22:00:00+00:00,Mumbai,temperature,missing,25.7,,1,44-Mumbai-15
+2025-09-08 21:00:00+00:00,Mumbai,temperature,invalid,25.1,93.90398421933112,1,44-Mumbai-16
+2025-09-08 22:00:00+00:00,Mumbai,temperature,invalid,24.7,93.90398421933112,1,44-Mumbai-16
+2025-09-08 23:00:00+00:00,Mumbai,temperature,invalid,24.3,93.90398421933112,1,44-Mumbai-16
+2025-09-09 00:00:00+00:00,Mumbai,temperature,invalid,24.7,93.90398421933112,1,44-Mumbai-16
+2025-09-09 01:00:00+00:00,Mumbai,temperature,invalid,24.9,93.90398421933112,1,44-Mumbai-16
+2025-09-09 02:00:00+00:00,Mumbai,temperature,invalid,25.5,93.90398421933112,1,44-Mumbai-16
+2025-09-09 03:00:00+00:00,Mumbai,temperature,invalid,26.2,93.90398421933112,1,44-Mumbai-16
+2025-09-09 04:00:00+00:00,Mumbai,temperature,invalid,26.6,93.90398421933112,1,44-Mumbai-16
+2025-09-09 05:00:00+00:00,Mumbai,temperature,invalid,27.8,93.90398421933112,1,44-Mumbai-16
+2025-09-09 06:00:00+00:00,Mumbai,temperature,invalid,28.6,93.90398421933112,1,44-Mumbai-16
+2025-09-09 07:00:00+00:00,Mumbai,temperature,invalid,28.8,93.90398421933112,1,44-Mumbai-16
+2025-09-09 08:00:00+00:00,Mumbai,temperature,invalid,29.4,93.90398421933112,1,44-Mumbai-16
+2025-09-09 09:00:00+00:00,Mumbai,temperature,invalid,29.3,93.90398421933112,1,44-Mumbai-16
+2025-09-09 10:00:00+00:00,Mumbai,temperature,invalid,29.1,93.90398421933112,1,44-Mumbai-16
+2025-09-09 11:00:00+00:00,Mumbai,temperature,invalid,29.0,93.90398421933112,1,44-Mumbai-16
+2025-09-09 12:00:00+00:00,Mumbai,temperature,invalid,28.8,93.90398421933112,1,44-Mumbai-16
+2025-09-09 13:00:00+00:00,Mumbai,temperature,invalid,28.6,93.90398421933112,1,44-Mumbai-16
+2025-09-09 14:00:00+00:00,Mumbai,temperature,invalid,27.8,93.90398421933112,1,44-Mumbai-16
+2025-09-09 15:00:00+00:00,Mumbai,temperature,invalid,26.5,93.90398421933112,1,44-Mumbai-16
+2025-09-09 16:00:00+00:00,Mumbai,temperature,invalid,26.2,93.90398421933112,1,44-Mumbai-16
+2025-09-09 17:00:00+00:00,Mumbai,temperature,invalid,25.9,93.90398421933112,1,44-Mumbai-16
+2025-09-11 20:00:00+00:00,Mumbai,temperature,bias,26.5,38.38107516005783,1,44-Mumbai-17
+2025-09-11 21:00:00+00:00,Mumbai,temperature,bias,25.8,37.68107516005783,1,44-Mumbai-17
+2025-09-11 22:00:00+00:00,Mumbai,temperature,bias,25.6,37.48107516005783,1,44-Mumbai-17
+2025-09-11 23:00:00+00:00,Mumbai,temperature,bias,25.4,37.281075160057824,1,44-Mumbai-17
+2025-09-12 00:00:00+00:00,Mumbai,temperature,bias,25.9,37.781075160057824,1,44-Mumbai-17
+2025-09-12 01:00:00+00:00,Mumbai,temperature,bias,25.8,37.68107516005783,1,44-Mumbai-17
+2025-09-12 02:00:00+00:00,Mumbai,temperature,bias,26.4,38.281075160057824,1,44-Mumbai-17
+2025-09-12 03:00:00+00:00,Mumbai,temperature,bias,26.7,38.58107516005783,1,44-Mumbai-17
+2025-09-12 04:00:00+00:00,Mumbai,temperature,bias,27.0,38.88107516005783,1,44-Mumbai-17
+2025-09-12 05:00:00+00:00,Mumbai,temperature,bias,27.9,39.781075160057824,1,44-Mumbai-17
+2025-09-12 06:00:00+00:00,Mumbai,temperature,bias,28.6,40.48107516005783,1,44-Mumbai-17
+2025-09-12 07:00:00+00:00,Mumbai,temperature,bias,28.7,40.58107516005783,1,44-Mumbai-17
+2025-09-12 08:00:00+00:00,Mumbai,temperature,bias,29.0,40.88107516005783,1,44-Mumbai-17
+2025-09-14 15:00:00+00:00,Mumbai,temperature,spike,26.9,13.446202470055432,1,44-Mumbai-18
+2025-09-17 16:00:00+00:00,Mumbai,temperature,stuck,27.3,27.2,1,44-Mumbai-19
+2025-09-17 17:00:00+00:00,Mumbai,temperature,stuck,26.7,27.2,1,44-Mumbai-19
+2025-09-17 18:00:00+00:00,Mumbai,temperature,stuck,26.5,27.2,1,44-Mumbai-19
+2025-09-17 19:00:00+00:00,Mumbai,temperature,stuck,26.2,27.2,1,44-Mumbai-19
+2025-09-17 20:00:00+00:00,Mumbai,temperature,stuck,26.1,27.2,1,44-Mumbai-19
+2025-09-17 21:00:00+00:00,Mumbai,temperature,stuck,26.1,27.2,1,44-Mumbai-19
+2025-09-17 22:00:00+00:00,Mumbai,temperature,stuck,26.0,27.2,1,44-Mumbai-19
+2025-09-17 23:00:00+00:00,Mumbai,temperature,stuck,25.9,27.2,1,44-Mumbai-19
+2025-09-18 00:00:00+00:00,Mumbai,temperature,stuck,26.0,27.2,1,44-Mumbai-19
+2025-09-18 01:00:00+00:00,Mumbai,temperature,stuck,26.0,27.2,1,44-Mumbai-19
+2025-09-18 02:00:00+00:00,Mumbai,temperature,stuck,26.3,27.2,1,44-Mumbai-19
+2025-09-18 03:00:00+00:00,Mumbai,temperature,stuck,26.5,27.2,1,44-Mumbai-19
+2025-09-18 04:00:00+00:00,Mumbai,temperature,stuck,26.8,27.2,1,44-Mumbai-19
+2025-09-18 05:00:00+00:00,Mumbai,temperature,stuck,27.5,27.2,1,44-Mumbai-19
+2025-09-18 06:00:00+00:00,Mumbai,temperature,stuck,28.0,27.2,1,44-Mumbai-19
+2025-09-20 15:00:00+00:00,Mumbai,temperature,drift,27.0,26.399399671421552,1,44-Mumbai-20
+2025-09-20 16:00:00+00:00,Mumbai,temperature,drift,26.9,25.6987993428431,1,44-Mumbai-20
+2025-09-20 17:00:00+00:00,Mumbai,temperature,drift,26.4,24.59819901426465,1,44-Mumbai-20
+2025-09-20 18:00:00+00:00,Mumbai,temperature,drift,26.2,23.797598685686204,1,44-Mumbai-20
+2025-09-20 19:00:00+00:00,Mumbai,temperature,drift,26.1,23.096998357107758,1,44-Mumbai-20
+2025-09-20 20:00:00+00:00,Mumbai,temperature,drift,26.0,22.396398028529305,1,44-Mumbai-20
+2025-09-20 21:00:00+00:00,Mumbai,temperature,drift,25.9,21.695797699950855,1,44-Mumbai-20
+2025-09-20 22:00:00+00:00,Mumbai,temperature,drift,25.7,20.895197371372404,1,44-Mumbai-20
+2025-09-20 23:00:00+00:00,Mumbai,temperature,drift,25.8,20.394597042793958,1,44-Mumbai-20
+2025-09-21 00:00:00+00:00,Mumbai,temperature,drift,26.1,20.09399671421551,1,44-Mumbai-20
+2025-09-21 01:00:00+00:00,Mumbai,temperature,drift,26.1,19.493396385637062,1,44-Mumbai-20
+2025-09-21 02:00:00+00:00,Mumbai,temperature,drift,26.3,19.09279605705861,1,44-Mumbai-20
+2025-09-21 03:00:00+00:00,Mumbai,temperature,drift,26.7,18.89219572848016,1,44-Mumbai-20
+2025-09-21 04:00:00+00:00,Mumbai,temperature,drift,27.2,18.79159539990171,1,44-Mumbai-20
+2025-09-21 05:00:00+00:00,Mumbai,temperature,drift,27.9,18.89099507132326,1,44-Mumbai-20
+2025-09-21 06:00:00+00:00,Mumbai,temperature,drift,28.5,18.890394742744814,1,44-Mumbai-20
+2025-09-21 07:00:00+00:00,Mumbai,temperature,drift,28.6,18.389794414166367,1,44-Mumbai-20
+2025-09-21 08:00:00+00:00,Mumbai,temperature,drift,29.0,18.189194085587914,1,44-Mumbai-20
+2025-09-21 09:00:00+00:00,Mumbai,temperature,drift,29.3,17.888593757009467,1,44-Mumbai-20
+2025-09-21 10:00:00+00:00,Mumbai,temperature,drift,28.7,16.687993428431014,1,44-Mumbai-20
+2025-09-21 11:00:00+00:00,Mumbai,temperature,drift,28.3,15.687393099852569,1,44-Mumbai-20
+2025-09-23 23:00:00+00:00,Mumbai,humidity,missing,89.0,,1,44-Mumbai-21
+2025-09-24 00:00:00+00:00,Mumbai,humidity,missing,88.0,,1,44-Mumbai-21
+2025-09-24 01:00:00+00:00,Mumbai,humidity,missing,89.0,,1,44-Mumbai-21
+2025-09-24 02:00:00+00:00,Mumbai,humidity,missing,88.0,,1,44-Mumbai-21
+2025-09-27 01:00:00+00:00,Mumbai,pressure,invalid,1006.9,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 02:00:00+00:00,Mumbai,pressure,invalid,1007.6,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 03:00:00+00:00,Mumbai,pressure,invalid,1008.5,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 04:00:00+00:00,Mumbai,pressure,invalid,1008.7,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 05:00:00+00:00,Mumbai,pressure,invalid,1008.8,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 06:00:00+00:00,Mumbai,pressure,invalid,1008.4,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 07:00:00+00:00,Mumbai,pressure,invalid,1007.9,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 08:00:00+00:00,Mumbai,pressure,invalid,1007.0,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 09:00:00+00:00,Mumbai,pressure,invalid,1006.3,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 10:00:00+00:00,Mumbai,pressure,invalid,1005.6,-6.160424133418801,1,44-Mumbai-22
+2025-09-27 11:00:00+00:00,Mumbai,pressure,invalid,1005.3,-6.160424133418801,1,44-Mumbai-22
+2025-09-29 19:00:00+00:00,Mumbai,pressure,bias,1005.4,1011.8985289521132,1,44-Mumbai-23
+2025-09-29 20:00:00+00:00,Mumbai,pressure,bias,1005.1,1011.5985289521133,1,44-Mumbai-23
+2025-09-29 21:00:00+00:00,Mumbai,pressure,bias,1004.5,1010.9985289521132,1,44-Mumbai-23
+2025-09-29 22:00:00+00:00,Mumbai,pressure,bias,1004.3,1010.7985289521132,1,44-Mumbai-23
+2025-09-29 23:00:00+00:00,Mumbai,pressure,bias,1003.9,1010.3985289521132,1,44-Mumbai-23
+2025-09-30 00:00:00+00:00,Mumbai,pressure,bias,1003.8,1010.2985289521132,1,44-Mumbai-23
+2025-09-30 01:00:00+00:00,Mumbai,pressure,bias,1004.7,1011.1985289521133,1,44-Mumbai-23
+2025-09-30 02:00:00+00:00,Mumbai,pressure,bias,1004.8,1011.2985289521132,1,44-Mumbai-23
+2025-09-30 03:00:00+00:00,Mumbai,pressure,bias,1005.3,1011.7985289521132,1,44-Mumbai-23
+2025-09-30 04:00:00+00:00,Mumbai,pressure,bias,1005.7,1012.1985289521133,1,44-Mumbai-23
+2025-09-30 05:00:00+00:00,Mumbai,pressure,bias,1005.6,1012.0985289521133,1,44-Mumbai-23
+2025-09-30 06:00:00+00:00,Mumbai,pressure,bias,1005.4,1011.8985289521132,1,44-Mumbai-23
+2025-09-30 07:00:00+00:00,Mumbai,pressure,bias,1004.9,1011.3985289521132,1,44-Mumbai-23
+2025-09-30 08:00:00+00:00,Mumbai,pressure,bias,1004.5,1010.9985289521132,1,44-Mumbai-23
+2025-09-30 09:00:00+00:00,Mumbai,pressure,bias,1003.8,1010.2985289521132,1,44-Mumbai-23
+2025-09-30 10:00:00+00:00,Mumbai,pressure,bias,1003.3,1009.7985289521132,1,44-Mumbai-23
+2025-09-30 11:00:00+00:00,Mumbai,pressure,bias,1003.0,1009.4985289521132,1,44-Mumbai-23
+2025-09-30 12:00:00+00:00,Mumbai,pressure,bias,1003.2,1009.6985289521133,1,44-Mumbai-23
+2025-09-30 13:00:00+00:00,Mumbai,pressure,bias,1003.7,1010.1985289521133,1,44-Mumbai-23
+2025-09-30 14:00:00+00:00,Mumbai,pressure,bias,1004.6,1011.0985289521133,1,44-Mumbai-23
+2025-10-02 19:00:00+00:00,Mumbai,temperature,spike,25.8,17.92092093947511,1,44-Mumbai-24
+2025-10-05 18:00:00+00:00,Mumbai,pressure,stuck,1011.7,1011.6,1,44-Mumbai-25
+2025-10-05 19:00:00+00:00,Mumbai,pressure,stuck,1011.5,1011.6,1,44-Mumbai-25
+2025-10-05 20:00:00+00:00,Mumbai,pressure,stuck,1011.3,1011.6,1,44-Mumbai-25
+2025-10-05 21:00:00+00:00,Mumbai,pressure,stuck,1010.8,1011.6,1,44-Mumbai-25
+2025-10-05 22:00:00+00:00,Mumbai,pressure,stuck,1010.6,1011.6,1,44-Mumbai-25
+2025-10-05 23:00:00+00:00,Mumbai,pressure,stuck,1010.1,1011.6,1,44-Mumbai-25
+2025-10-06 00:00:00+00:00,Mumbai,pressure,stuck,1010.6,1011.6,1,44-Mumbai-25
+2025-10-06 01:00:00+00:00,Mumbai,pressure,stuck,1010.9,1011.6,1,44-Mumbai-25
+2025-10-06 02:00:00+00:00,Mumbai,pressure,stuck,1011.7,1011.6,1,44-Mumbai-25
+2025-10-06 03:00:00+00:00,Mumbai,pressure,stuck,1012.8,1011.6,1,44-Mumbai-25
+2025-10-08 17:00:00+00:00,Mumbai,pressure,drift,1011.8,1012.2279180425725,1,44-Mumbai-26
+2025-10-08 18:00:00+00:00,Mumbai,pressure,drift,1012.0,1012.8558360851449,1,44-Mumbai-26
+2025-10-08 19:00:00+00:00,Mumbai,pressure,drift,1011.8,1013.0837541277174,1,44-Mumbai-26
+2025-10-08 20:00:00+00:00,Mumbai,pressure,drift,1011.5,1013.21167217029,1,44-Mumbai-26
+2025-10-08 21:00:00+00:00,Mumbai,pressure,drift,1011.1,1013.2395902128624,1,44-Mumbai-26
+2025-10-08 22:00:00+00:00,Mumbai,pressure,drift,1010.8,1013.3675082554348,1,44-Mumbai-26
+2025-10-08 23:00:00+00:00,Mumbai,pressure,drift,1010.8,1013.7954262980073,1,44-Mumbai-26
+2025-10-09 00:00:00+00:00,Mumbai,pressure,drift,1010.8,1014.2233443405797,1,44-Mumbai-26
+2025-10-09 01:00:00+00:00,Mumbai,pressure,drift,1011.0,1014.8512623831523,1,44-Mumbai-26
+2025-10-09 02:00:00+00:00,Mumbai,pressure,drift,1011.8,1016.0791804257248,1,44-Mumbai-26
+2025-10-09 03:00:00+00:00,Mumbai,pressure,drift,1012.4,1017.1070984682973,1,44-Mumbai-26
+2025-10-09 04:00:00+00:00,Mumbai,pressure,drift,1012.6,1017.7350165108697,1,44-Mumbai-26
+2025-10-09 05:00:00+00:00,Mumbai,pressure,drift,1012.9,1018.4629345534422,1,44-Mumbai-26
+2025-10-09 06:00:00+00:00,Mumbai,pressure,drift,1012.2,1018.1908525960148,1,44-Mumbai-26
+2025-10-09 07:00:00+00:00,Mumbai,pressure,drift,1011.3,1017.7187706385871,1,44-Mumbai-26
+2025-10-09 08:00:00+00:00,Mumbai,pressure,drift,1010.4,1017.2466886811596,1,44-Mumbai-26
+2025-10-09 09:00:00+00:00,Mumbai,pressure,drift,1009.5,1016.7746067237322,1,44-Mumbai-26
+2025-10-09 10:00:00+00:00,Mumbai,pressure,drift,1008.9,1016.6025247663046,1,44-Mumbai-26
+2025-10-09 11:00:00+00:00,Mumbai,pressure,drift,1008.8,1016.930442808877,1,44-Mumbai-26
+2025-10-09 12:00:00+00:00,Mumbai,pressure,drift,1009.0,1017.5583608514496,1,44-Mumbai-26
+2025-10-09 13:00:00+00:00,Mumbai,pressure,drift,1009.4,1018.386278894022,1,44-Mumbai-26
+2025-10-09 14:00:00+00:00,Mumbai,pressure,drift,1009.9,1019.3141969365945,1,44-Mumbai-26
+2025-10-09 15:00:00+00:00,Mumbai,pressure,drift,1011.0,1020.842114979167,1,44-Mumbai-26
+2025-10-09 16:00:00+00:00,Mumbai,pressure,drift,1011.1,1021.3700330217395,1,44-Mumbai-26
+2025-10-11 17:00:00+00:00,Mumbai,pressure,missing,1010.0,,1,44-Mumbai-27
+2025-10-11 18:00:00+00:00,Mumbai,pressure,missing,1009.8,,1,44-Mumbai-27
+2025-10-14 14:00:00+00:00,Mumbai,temperature,invalid,28.9,93.36614090013366,1,44-Mumbai-28
+2025-10-14 15:00:00+00:00,Mumbai,temperature,invalid,27.2,93.36614090013366,1,44-Mumbai-28
+2025-10-14 16:00:00+00:00,Mumbai,temperature,invalid,26.9,93.36614090013366,1,44-Mumbai-28
+2025-10-14 17:00:00+00:00,Mumbai,temperature,invalid,26.3,93.36614090013366,1,44-Mumbai-28
+2025-10-14 18:00:00+00:00,Mumbai,temperature,invalid,26.7,93.36614090013366,1,44-Mumbai-28
+2025-10-14 19:00:00+00:00,Mumbai,temperature,invalid,27.6,93.36614090013366,1,44-Mumbai-28
+2025-10-14 20:00:00+00:00,Mumbai,temperature,invalid,27.0,93.36614090013366,1,44-Mumbai-28
+2025-10-14 21:00:00+00:00,Mumbai,temperature,invalid,26.1,93.36614090013366,1,44-Mumbai-28
+2025-10-14 22:00:00+00:00,Mumbai,temperature,invalid,25.3,93.36614090013366,1,44-Mumbai-28
+2025-10-14 23:00:00+00:00,Mumbai,temperature,invalid,24.4,93.36614090013366,1,44-Mumbai-28
+2025-10-15 00:00:00+00:00,Mumbai,temperature,invalid,24.7,93.36614090013366,1,44-Mumbai-28
+2025-10-15 01:00:00+00:00,Mumbai,temperature,invalid,24.6,93.36614090013366,1,44-Mumbai-28
+2025-10-15 02:00:00+00:00,Mumbai,temperature,invalid,25.6,93.36614090013366,1,44-Mumbai-28
+2025-10-17 14:00:00+00:00,Mumbai,pressure,bias,1007.9,1004.2433464216455,1,44-Mumbai-29
+2025-10-17 15:00:00+00:00,Mumbai,pressure,bias,1008.6,1004.9433464216455,1,44-Mumbai-29
+2025-10-17 16:00:00+00:00,Mumbai,pressure,bias,1009.1,1005.4433464216455,1,44-Mumbai-29
+2025-10-17 17:00:00+00:00,Mumbai,pressure,bias,1009.5,1005.8433464216455,1,44-Mumbai-29
+2025-10-17 18:00:00+00:00,Mumbai,pressure,bias,1009.2,1005.5433464216455,1,44-Mumbai-29
+2025-10-17 19:00:00+00:00,Mumbai,pressure,bias,1008.9,1005.2433464216455,1,44-Mumbai-29
+2025-10-17 20:00:00+00:00,Mumbai,pressure,bias,1008.5,1004.8433464216455,1,44-Mumbai-29
+2025-10-17 21:00:00+00:00,Mumbai,pressure,bias,1007.7,1004.0433464216455,1,44-Mumbai-29
+2025-10-17 22:00:00+00:00,Mumbai,pressure,bias,1007.9,1004.2433464216455,1,44-Mumbai-29
+2025-10-17 23:00:00+00:00,Mumbai,pressure,bias,1007.8,1004.1433464216454,1,44-Mumbai-29
+2025-10-20 19:00:00+00:00,Mumbai,temperature,spike,27.2,19.65223638751837,1,44-Mumbai-30
+2025-10-23 15:00:00+00:00,Mumbai,pressure,stuck,1006.3,1005.4,1,44-Mumbai-31
+2025-10-23 16:00:00+00:00,Mumbai,pressure,stuck,1007.0,1005.4,1,44-Mumbai-31
+2025-10-23 17:00:00+00:00,Mumbai,pressure,stuck,1007.8,1005.4,1,44-Mumbai-31
+2025-10-23 18:00:00+00:00,Mumbai,pressure,stuck,1007.5,1005.4,1,44-Mumbai-31
+2025-10-23 19:00:00+00:00,Mumbai,pressure,stuck,1007.2,1005.4,1,44-Mumbai-31
+2025-10-23 20:00:00+00:00,Mumbai,pressure,stuck,1006.8,1005.4,1,44-Mumbai-31
+2025-10-23 21:00:00+00:00,Mumbai,pressure,stuck,1006.1,1005.4,1,44-Mumbai-31
+2025-10-23 22:00:00+00:00,Mumbai,pressure,stuck,1005.9,1005.4,1,44-Mumbai-31
+2025-10-26 16:00:00+00:00,Mumbai,humidity,drift,89.0,88.26770347843909,1,44-Mumbai-32
+2025-10-26 17:00:00+00:00,Mumbai,humidity,drift,88.0,86.53540695687818,1,44-Mumbai-32
+2025-10-26 18:00:00+00:00,Mumbai,humidity,drift,89.0,86.80311043531728,1,44-Mumbai-32
+2025-10-26 19:00:00+00:00,Mumbai,humidity,drift,89.0,86.07081391375637,1,44-Mumbai-32
+2025-10-26 20:00:00+00:00,Mumbai,humidity,drift,88.0,84.33851739219546,1,44-Mumbai-32
+2025-10-26 21:00:00+00:00,Mumbai,humidity,drift,88.0,83.60622087063454,1,44-Mumbai-32
+2025-10-26 22:00:00+00:00,Mumbai,humidity,drift,92.0,86.87392434907365,1,44-Mumbai-32
+2025-10-26 23:00:00+00:00,Mumbai,humidity,drift,91.0,85.14162782751274,1,44-Mumbai-32
+2025-10-27 00:00:00+00:00,Mumbai,humidity,drift,90.0,83.40933130595182,1,44-Mumbai-32
+2025-10-27 01:00:00+00:00,Mumbai,humidity,drift,89.0,81.67703478439091,1,44-Mumbai-32
+2025-10-27 02:00:00+00:00,Mumbai,humidity,drift,87.0,78.94473826283001,1,44-Mumbai-32
+2025-10-27 03:00:00+00:00,Mumbai,humidity,drift,87.0,78.2124417412691,1,44-Mumbai-32
+2025-10-27 04:00:00+00:00,Mumbai,humidity,drift,87.0,77.48014521970819,1,44-Mumbai-32
+2025-10-27 05:00:00+00:00,Mumbai,humidity,drift,82.0,71.74784869814728,1,44-Mumbai-32
+2025-10-27 06:00:00+00:00,Mumbai,humidity,drift,78.0,67.01555217658637,1,44-Mumbai-32
+2025-10-27 07:00:00+00:00,Mumbai,humidity,drift,75.0,63.28325565502547,1,44-Mumbai-32
+2025-10-27 08:00:00+00:00,Mumbai,humidity,drift,75.0,62.55095913346456,1,44-Mumbai-32
+2025-10-27 09:00:00+00:00,Mumbai,humidity,drift,79.0,65.81866261190365,1,44-Mumbai-32
+2025-10-27 10:00:00+00:00,Mumbai,humidity,drift,82.0,68.08636609034275,1,44-Mumbai-32
+2025-10-27 11:00:00+00:00,Mumbai,humidity,drift,82.0,67.35406956878184,1,44-Mumbai-32
+2025-10-27 12:00:00+00:00,Mumbai,humidity,drift,83.0,67.62177304722093,1,44-Mumbai-32
+2025-10-29 19:00:00+00:00,Mumbai,humidity,missing,85.0,,1,44-Mumbai-33
+2025-10-29 20:00:00+00:00,Mumbai,humidity,missing,86.0,,1,44-Mumbai-33
+2025-10-29 21:00:00+00:00,Mumbai,humidity,missing,86.0,,1,44-Mumbai-33
+2025-11-01 20:00:00+00:00,Mumbai,temperature,invalid,26.5,93.68152291045952,1,44-Mumbai-34
+2025-11-01 21:00:00+00:00,Mumbai,temperature,invalid,26.4,93.68152291045952,1,44-Mumbai-34
+2025-11-01 22:00:00+00:00,Mumbai,temperature,invalid,26.1,93.68152291045952,1,44-Mumbai-34
+2025-11-01 23:00:00+00:00,Mumbai,temperature,invalid,25.8,93.68152291045952,1,44-Mumbai-34
+2025-11-02 00:00:00+00:00,Mumbai,temperature,invalid,26.1,93.68152291045952,1,44-Mumbai-34
+2025-11-02 01:00:00+00:00,Mumbai,temperature,invalid,26.2,93.68152291045952,1,44-Mumbai-34
+2025-11-02 02:00:00+00:00,Mumbai,temperature,invalid,26.4,93.68152291045952,1,44-Mumbai-34
+2025-11-02 03:00:00+00:00,Mumbai,temperature,invalid,26.8,93.68152291045952,1,44-Mumbai-34
+2025-11-02 04:00:00+00:00,Mumbai,temperature,invalid,27.2,93.68152291045952,1,44-Mumbai-34
+2025-11-02 05:00:00+00:00,Mumbai,temperature,invalid,28.1,93.68152291045952,1,44-Mumbai-34
+2025-11-02 06:00:00+00:00,Mumbai,temperature,invalid,28.6,93.68152291045952,1,44-Mumbai-34
+2025-11-02 07:00:00+00:00,Mumbai,temperature,invalid,28.5,93.68152291045952,1,44-Mumbai-34
+2025-11-02 08:00:00+00:00,Mumbai,temperature,invalid,28.9,93.68152291045952,1,44-Mumbai-34
+2025-11-02 09:00:00+00:00,Mumbai,temperature,invalid,29.0,93.68152291045952,1,44-Mumbai-34
+2025-11-02 10:00:00+00:00,Mumbai,temperature,invalid,28.3,93.68152291045952,1,44-Mumbai-34
+2025-11-02 11:00:00+00:00,Mumbai,temperature,invalid,28.2,93.68152291045952,1,44-Mumbai-34
+2025-11-02 12:00:00+00:00,Mumbai,temperature,invalid,28.1,93.68152291045952,1,44-Mumbai-34
+2025-11-02 13:00:00+00:00,Mumbai,temperature,invalid,27.8,93.68152291045952,1,44-Mumbai-34
+2025-11-02 14:00:00+00:00,Mumbai,temperature,invalid,27.4,93.68152291045952,1,44-Mumbai-34
+2025-11-02 15:00:00+00:00,Mumbai,temperature,invalid,26.5,93.68152291045952,1,44-Mumbai-34
+2025-11-02 16:00:00+00:00,Mumbai,temperature,invalid,26.5,93.68152291045952,1,44-Mumbai-34
+2025-11-02 17:00:00+00:00,Mumbai,temperature,invalid,26.4,93.68152291045952,1,44-Mumbai-34
+2025-11-02 18:00:00+00:00,Mumbai,temperature,invalid,26.3,93.68152291045952,1,44-Mumbai-34
+2025-11-04 19:00:00+00:00,Mumbai,humidity,bias,92.0,77.70598995873543,1,44-Mumbai-35
+2025-11-04 20:00:00+00:00,Mumbai,humidity,bias,93.0,78.70598995873543,1,44-Mumbai-35
+2025-11-04 21:00:00+00:00,Mumbai,humidity,bias,94.0,79.70598995873543,1,44-Mumbai-35
+2025-11-04 22:00:00+00:00,Mumbai,humidity,bias,93.0,78.70598995873543,1,44-Mumbai-35
+2025-11-04 23:00:00+00:00,Mumbai,humidity,bias,92.0,77.70598995873543,1,44-Mumbai-35
+2025-11-05 00:00:00+00:00,Mumbai,humidity,bias,92.0,77.70598995873543,1,44-Mumbai-35
+2025-11-05 01:00:00+00:00,Mumbai,humidity,bias,92.0,77.70598995873543,1,44-Mumbai-35
+2025-11-05 02:00:00+00:00,Mumbai,humidity,bias,92.0,77.70598995873543,1,44-Mumbai-35
+2025-11-05 03:00:00+00:00,Mumbai,humidity,bias,90.0,75.70598995873543,1,44-Mumbai-35
+2025-11-05 04:00:00+00:00,Mumbai,humidity,bias,87.0,72.70598995873543,1,44-Mumbai-35
+2025-11-05 05:00:00+00:00,Mumbai,humidity,bias,79.0,64.70598995873543,1,44-Mumbai-35
+2025-11-05 06:00:00+00:00,Mumbai,humidity,bias,75.0,60.70598995873542,1,44-Mumbai-35
+2025-11-05 07:00:00+00:00,Mumbai,humidity,bias,74.0,59.70598995873542,1,44-Mumbai-35
+2025-11-05 08:00:00+00:00,Mumbai,humidity,bias,73.0,58.70598995873542,1,44-Mumbai-35
+2025-11-07 20:00:00+00:00,Mumbai,humidity,spike,83.0,78.49893451152406,1,44-Mumbai-36
+2025-11-10 14:00:00+00:00,Mumbai,humidity,stuck,61.0,62.0,1,44-Mumbai-37
+2025-11-10 15:00:00+00:00,Mumbai,humidity,stuck,65.0,62.0,1,44-Mumbai-37
+2025-11-10 16:00:00+00:00,Mumbai,humidity,stuck,71.0,62.0,1,44-Mumbai-37
+2025-11-10 17:00:00+00:00,Mumbai,humidity,stuck,79.0,62.0,1,44-Mumbai-37
+2025-11-10 18:00:00+00:00,Mumbai,humidity,stuck,83.0,62.0,1,44-Mumbai-37
+2025-11-10 19:00:00+00:00,Mumbai,humidity,stuck,84.0,62.0,1,44-Mumbai-37
+2025-11-10 20:00:00+00:00,Mumbai,humidity,stuck,88.0,62.0,1,44-Mumbai-37
+2025-11-10 21:00:00+00:00,Mumbai,humidity,stuck,87.0,62.0,1,44-Mumbai-37
+2025-11-10 22:00:00+00:00,Mumbai,humidity,stuck,90.0,62.0,1,44-Mumbai-37
+2025-11-10 23:00:00+00:00,Mumbai,humidity,stuck,90.0,62.0,1,44-Mumbai-37
+2025-11-11 00:00:00+00:00,Mumbai,humidity,stuck,89.0,62.0,1,44-Mumbai-37
+2025-11-11 01:00:00+00:00,Mumbai,humidity,stuck,89.0,62.0,1,44-Mumbai-37
+2025-11-11 02:00:00+00:00,Mumbai,humidity,stuck,88.0,62.0,1,44-Mumbai-37
+2025-11-11 03:00:00+00:00,Mumbai,humidity,stuck,79.0,62.0,1,44-Mumbai-37
+2025-11-11 04:00:00+00:00,Mumbai,humidity,stuck,68.0,62.0,1,44-Mumbai-37
+2025-11-11 05:00:00+00:00,Mumbai,humidity,stuck,55.0,62.0,1,44-Mumbai-37
+2025-11-11 06:00:00+00:00,Mumbai,humidity,stuck,45.0,62.0,1,44-Mumbai-37
+2025-11-11 07:00:00+00:00,Mumbai,humidity,stuck,43.0,62.0,1,44-Mumbai-37
+2025-11-11 08:00:00+00:00,Mumbai,humidity,stuck,42.0,62.0,1,44-Mumbai-37
+2025-11-11 09:00:00+00:00,Mumbai,humidity,stuck,42.0,62.0,1,44-Mumbai-37
+2025-11-11 10:00:00+00:00,Mumbai,humidity,stuck,50.0,62.0,1,44-Mumbai-37
+2025-11-11 11:00:00+00:00,Mumbai,humidity,stuck,53.0,62.0,1,44-Mumbai-37
+2025-11-13 18:00:00+00:00,Mumbai,pressure,drift,1013.6,1014.1310540805836,1,44-Mumbai-38
+2025-11-13 19:00:00+00:00,Mumbai,pressure,drift,1013.1,1014.1621081611672,1,44-Mumbai-38
+2025-11-13 20:00:00+00:00,Mumbai,pressure,drift,1012.5,1014.0931622417507,1,44-Mumbai-38
+2025-11-13 21:00:00+00:00,Mumbai,pressure,drift,1012.2,1014.3242163223343,1,44-Mumbai-38
+2025-11-13 22:00:00+00:00,Mumbai,pressure,drift,1012.1,1014.755270402918,1,44-Mumbai-38
+2025-11-13 23:00:00+00:00,Mumbai,pressure,drift,1012.3,1015.4863244835014,1,44-Mumbai-38
+2025-11-14 00:00:00+00:00,Mumbai,pressure,drift,1012.6,1016.3173785640852,1,44-Mumbai-38
+2025-11-14 01:00:00+00:00,Mumbai,pressure,drift,1013.1,1017.3484326446687,1,44-Mumbai-38
+2025-11-14 02:00:00+00:00,Mumbai,pressure,drift,1013.9,1018.6794867252522,1,44-Mumbai-38
+2025-11-14 03:00:00+00:00,Mumbai,pressure,drift,1014.6,1019.9105408058359,1,44-Mumbai-38
+2025-11-14 04:00:00+00:00,Mumbai,pressure,drift,1014.9,1020.7415948864194,1,44-Mumbai-38
+2025-11-14 05:00:00+00:00,Mumbai,pressure,drift,1015.0,1021.372648967003,1,44-Mumbai-38
+2025-11-14 06:00:00+00:00,Mumbai,pressure,drift,1014.3,1021.2037030475866,1,44-Mumbai-38
+2025-11-16 22:00:00+00:00,Mumbai,temperature,missing,19.6,,1,44-Mumbai-39
+2025-11-16 23:00:00+00:00,Mumbai,temperature,missing,19.2,,1,44-Mumbai-39
+2025-11-17 00:00:00+00:00,Mumbai,temperature,missing,19.5,,1,44-Mumbai-39
+2025-11-17 01:00:00+00:00,Mumbai,temperature,missing,19.5,,1,44-Mumbai-39
+2025-11-17 02:00:00+00:00,Mumbai,temperature,missing,20.4,,1,44-Mumbai-39
+2025-11-19 16:00:00+00:00,Mumbai,humidity,invalid,71.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 17:00:00+00:00,Mumbai,humidity,invalid,71.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 18:00:00+00:00,Mumbai,humidity,invalid,67.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 19:00:00+00:00,Mumbai,humidity,invalid,63.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 20:00:00+00:00,Mumbai,humidity,invalid,66.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 21:00:00+00:00,Mumbai,humidity,invalid,69.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 22:00:00+00:00,Mumbai,humidity,invalid,79.0,141.17080752343054,1,44-Mumbai-40
+2025-11-19 23:00:00+00:00,Mumbai,humidity,invalid,80.0,141.17080752343054,1,44-Mumbai-40
+2025-11-20 00:00:00+00:00,Mumbai,humidity,invalid,79.0,141.17080752343054,1,44-Mumbai-40
+2025-11-20 01:00:00+00:00,Mumbai,humidity,invalid,78.0,141.17080752343054,1,44-Mumbai-40
+2025-11-22 14:00:00+00:00,Mumbai,humidity,bias,71.0,44.96539819497728,1,44-Mumbai-41
+2025-11-22 15:00:00+00:00,Mumbai,humidity,bias,76.0,49.96539819497728,1,44-Mumbai-41
+2025-11-22 16:00:00+00:00,Mumbai,humidity,bias,76.0,49.96539819497728,1,44-Mumbai-41
+2025-11-22 17:00:00+00:00,Mumbai,humidity,bias,83.0,56.96539819497728,1,44-Mumbai-41
+2025-11-22 18:00:00+00:00,Mumbai,humidity,bias,84.0,57.96539819497728,1,44-Mumbai-41
+2025-11-22 19:00:00+00:00,Mumbai,humidity,bias,84.0,57.96539819497728,1,44-Mumbai-41
+2025-11-22 20:00:00+00:00,Mumbai,humidity,bias,84.0,57.96539819497728,1,44-Mumbai-41
+2025-11-22 21:00:00+00:00,Mumbai,humidity,bias,84.0,57.96539819497728,1,44-Mumbai-41
+2025-11-22 22:00:00+00:00,Mumbai,humidity,bias,86.0,59.96539819497728,1,44-Mumbai-41
+2025-11-22 23:00:00+00:00,Mumbai,humidity,bias,88.0,61.96539819497728,1,44-Mumbai-41
+2025-11-23 00:00:00+00:00,Mumbai,humidity,bias,87.0,60.96539819497728,1,44-Mumbai-41
+2025-11-23 01:00:00+00:00,Mumbai,humidity,bias,86.0,59.96539819497728,1,44-Mumbai-41
+2025-11-23 02:00:00+00:00,Mumbai,humidity,bias,85.0,58.96539819497728,1,44-Mumbai-41
+2025-11-23 03:00:00+00:00,Mumbai,humidity,bias,79.0,52.96539819497728,1,44-Mumbai-41
+2025-11-23 04:00:00+00:00,Mumbai,humidity,bias,70.0,43.96539819497728,1,44-Mumbai-41
+2025-11-23 05:00:00+00:00,Mumbai,humidity,bias,60.0,33.96539819497728,1,44-Mumbai-41
+2025-11-23 06:00:00+00:00,Mumbai,humidity,bias,53.0,26.965398194977283,1,44-Mumbai-41
+2025-11-23 07:00:00+00:00,Mumbai,humidity,bias,53.0,26.965398194977283,1,44-Mumbai-41
+2025-11-25 17:00:00+00:00,Mumbai,temperature,spike,26.3,38.53855102613113,1,44-Mumbai-42
+2025-11-28 16:00:00+00:00,Mumbai,humidity,stuck,82.0,78.0,1,44-Mumbai-43
+2025-11-28 17:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 18:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 19:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 20:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 21:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 22:00:00+00:00,Mumbai,humidity,stuck,83.0,78.0,1,44-Mumbai-43
+2025-11-28 23:00:00+00:00,Mumbai,humidity,stuck,82.0,78.0,1,44-Mumbai-43
+2025-11-29 00:00:00+00:00,Mumbai,humidity,stuck,78.0,78.0,0,44-Mumbai-43
+2025-12-01 17:00:00+00:00,Mumbai,humidity,drift,71.0,72.27076254273831,1,44-Mumbai-44
+2025-12-01 18:00:00+00:00,Mumbai,humidity,drift,74.0,76.54152508547662,1,44-Mumbai-44
+2025-12-01 19:00:00+00:00,Mumbai,humidity,drift,74.0,77.81228762821493,1,44-Mumbai-44
+2025-12-01 20:00:00+00:00,Mumbai,humidity,drift,72.0,77.08305017095324,1,44-Mumbai-44
+2025-12-01 21:00:00+00:00,Mumbai,humidity,drift,73.0,79.35381271369155,1,44-Mumbai-44
+2025-12-01 22:00:00+00:00,Mumbai,humidity,drift,82.0,89.62457525642986,1,44-Mumbai-44
+2025-12-01 23:00:00+00:00,Mumbai,humidity,drift,86.0,94.89533779916817,1,44-Mumbai-44
+2025-12-02 00:00:00+00:00,Mumbai,humidity,drift,84.0,94.16610034190649,1,44-Mumbai-44
+2025-12-02 01:00:00+00:00,Mumbai,humidity,drift,82.0,93.4368628846448,1,44-Mumbai-44
+2025-12-02 02:00:00+00:00,Mumbai,humidity,drift,78.0,90.7076254273831,1,44-Mumbai-44
+2025-12-02 03:00:00+00:00,Mumbai,humidity,drift,71.0,84.9783879701214,1,44-Mumbai-44
+2025-12-02 04:00:00+00:00,Mumbai,humidity,drift,60.0,75.24915051285971,1,44-Mumbai-44
+2025-12-02 05:00:00+00:00,Mumbai,humidity,drift,46.0,62.519913055598025,1,44-Mumbai-44
+2025-12-02 06:00:00+00:00,Mumbai,humidity,drift,39.0,56.790675598336335,1,44-Mumbai-44
+2025-12-02 07:00:00+00:00,Mumbai,humidity,drift,37.0,56.061438141074646,1,44-Mumbai-44
+2025-12-02 08:00:00+00:00,Mumbai,humidity,drift,35.0,55.33220068381296,1,44-Mumbai-44
+2025-12-02 09:00:00+00:00,Mumbai,humidity,drift,37.0,58.60296322655127,1,44-Mumbai-44
+2025-12-02 10:00:00+00:00,Mumbai,humidity,drift,45.0,67.87372576928958,1,44-Mumbai-44
+2025-12-04 23:00:00+00:00,Mumbai,humidity,missing,78.0,,1,44-Mumbai-45
+2025-12-07 14:00:00+00:00,Mumbai,temperature,invalid,26.5,83.72866867045579,1,44-Mumbai-46
+2025-12-07 15:00:00+00:00,Mumbai,temperature,invalid,24.4,83.72866867045579,1,44-Mumbai-46
+2025-12-07 16:00:00+00:00,Mumbai,temperature,invalid,24.3,83.72866867045579,1,44-Mumbai-46
+2025-12-07 17:00:00+00:00,Mumbai,temperature,invalid,23.2,83.72866867045579,1,44-Mumbai-46
+2025-12-07 18:00:00+00:00,Mumbai,temperature,invalid,23.1,83.72866867045579,1,44-Mumbai-46
+2025-12-07 19:00:00+00:00,Mumbai,temperature,invalid,23.9,83.72866867045579,1,44-Mumbai-46
+2025-12-07 20:00:00+00:00,Mumbai,temperature,invalid,23.4,83.72866867045579,1,44-Mumbai-46
+2025-12-07 21:00:00+00:00,Mumbai,temperature,invalid,22.7,83.72866867045579,1,44-Mumbai-46
+2025-12-07 22:00:00+00:00,Mumbai,temperature,invalid,20.8,83.72866867045579,1,44-Mumbai-46
+2025-12-07 23:00:00+00:00,Mumbai,temperature,invalid,20.3,83.72866867045579,1,44-Mumbai-46
+2025-12-08 00:00:00+00:00,Mumbai,temperature,invalid,20.5,83.72866867045579,1,44-Mumbai-46
+2025-12-08 01:00:00+00:00,Mumbai,temperature,invalid,20.3,83.72866867045579,1,44-Mumbai-46
+2025-12-08 02:00:00+00:00,Mumbai,temperature,invalid,20.7,83.72866867045579,1,44-Mumbai-46
+2025-12-08 03:00:00+00:00,Mumbai,temperature,invalid,22.2,83.72866867045579,1,44-Mumbai-46
+2025-12-08 04:00:00+00:00,Mumbai,temperature,invalid,24.1,83.72866867045579,1,44-Mumbai-46
+2025-12-08 05:00:00+00:00,Mumbai,temperature,invalid,28.2,83.72866867045579,1,44-Mumbai-46
+2025-12-08 06:00:00+00:00,Mumbai,temperature,invalid,29.6,83.72866867045579,1,44-Mumbai-46
+2025-12-10 23:00:00+00:00,Mumbai,temperature,bias,17.5,1.808226867215522,1,44-Mumbai-47
+2025-12-11 00:00:00+00:00,Mumbai,temperature,bias,18.0,2.308226867215522,1,44-Mumbai-47
+2025-12-11 01:00:00+00:00,Mumbai,temperature,bias,18.0,2.308226867215522,1,44-Mumbai-47
+2025-12-11 02:00:00+00:00,Mumbai,temperature,bias,18.8,3.1082268672155227,1,44-Mumbai-47
+2025-12-11 03:00:00+00:00,Mumbai,temperature,bias,19.9,4.2082268672155205,1,44-Mumbai-47
+2025-12-11 04:00:00+00:00,Mumbai,temperature,bias,23.2,7.508226867215521,1,44-Mumbai-47
+2025-12-11 05:00:00+00:00,Mumbai,temperature,bias,27.6,11.908226867215523,1,44-Mumbai-47
+2025-12-11 06:00:00+00:00,Mumbai,temperature,bias,28.8,13.108226867215523,1,44-Mumbai-47
+2025-12-11 07:00:00+00:00,Mumbai,temperature,bias,29.4,13.70822686721552,1,44-Mumbai-47
+2025-12-11 08:00:00+00:00,Mumbai,temperature,bias,30.4,14.70822686721552,1,44-Mumbai-47
+2025-12-13 18:00:00+00:00,Mumbai,temperature,spike,22.3,31.71492281991108,1,44-Mumbai-48
+2025-12-16 15:00:00+00:00,Mumbai,temperature,stuck,24.0,25.9,1,44-Mumbai-49
+2025-12-16 16:00:00+00:00,Mumbai,temperature,stuck,23.3,25.9,1,44-Mumbai-49
+2025-12-16 17:00:00+00:00,Mumbai,temperature,stuck,22.7,25.9,1,44-Mumbai-49
+2025-12-16 18:00:00+00:00,Mumbai,temperature,stuck,22.3,25.9,1,44-Mumbai-49
+2025-12-16 19:00:00+00:00,Mumbai,temperature,stuck,21.8,25.9,1,44-Mumbai-49
+2025-12-16 20:00:00+00:00,Mumbai,temperature,stuck,20.6,25.9,1,44-Mumbai-49
+2025-12-16 21:00:00+00:00,Mumbai,temperature,stuck,20.1,25.9,1,44-Mumbai-49
+2025-12-16 22:00:00+00:00,Mumbai,temperature,stuck,20.0,25.9,1,44-Mumbai-49
+2025-12-16 23:00:00+00:00,Mumbai,temperature,stuck,19.3,25.9,1,44-Mumbai-49
+2025-12-17 00:00:00+00:00,Mumbai,temperature,stuck,19.3,25.9,1,44-Mumbai-49
+2025-12-17 01:00:00+00:00,Mumbai,temperature,stuck,19.2,25.9,1,44-Mumbai-49
+2025-12-17 02:00:00+00:00,Mumbai,temperature,stuck,19.6,25.9,1,44-Mumbai-49
+2025-12-17 03:00:00+00:00,Mumbai,temperature,stuck,20.8,25.9,1,44-Mumbai-49
+2025-12-20 00:00:00+00:00,Mumbai,pressure,drift,1010.9,1012.5313361171401,1,44-Mumbai-50
+2025-12-20 01:00:00+00:00,Mumbai,pressure,drift,1011.4,1014.6626722342803,1,44-Mumbai-50
+2025-12-20 02:00:00+00:00,Mumbai,pressure,drift,1012.2,1017.0940083514205,1,44-Mumbai-50
+2025-12-20 03:00:00+00:00,Mumbai,pressure,drift,1012.7,1019.2253444685607,1,44-Mumbai-50
+2025-12-20 04:00:00+00:00,Mumbai,pressure,drift,1013.2,1021.3566805857008,1,44-Mumbai-50
+2025-12-20 05:00:00+00:00,Mumbai,pressure,drift,1013.0,1022.788016702841,1,44-Mumbai-50
+2025-12-20 06:00:00+00:00,Mumbai,pressure,drift,1012.3,1023.719352819981,1,44-Mumbai-50
+2025-12-20 07:00:00+00:00,Mumbai,pressure,drift,1010.9,1023.9506889371212,1,44-Mumbai-50
+2025-12-20 08:00:00+00:00,Mumbai,pressure,drift,1009.4,1024.0820250542613,1,44-Mumbai-50
+2025-12-20 09:00:00+00:00,Mumbai,pressure,drift,1008.4,1024.7133611714016,1,44-Mumbai-50
+2025-12-20 10:00:00+00:00,Mumbai,pressure,drift,1008.1,1026.0446972885418,1,44-Mumbai-50
+2025-12-20 11:00:00+00:00,Mumbai,pressure,drift,1008.1,1027.676033405682,1,44-Mumbai-50
+2025-12-22 21:00:00+00:00,Mumbai,pressure,missing,1011.2,,1,44-Mumbai-51
+2025-12-22 22:00:00+00:00,Mumbai,pressure,missing,1010.8,,1,44-Mumbai-51
+2025-12-22 23:00:00+00:00,Mumbai,pressure,missing,1010.8,,1,44-Mumbai-51
+2025-12-23 00:00:00+00:00,Mumbai,pressure,missing,1010.8,,1,44-Mumbai-51
+2025-12-23 01:00:00+00:00,Mumbai,pressure,missing,1011.4,,1,44-Mumbai-51
+2025-12-23 02:00:00+00:00,Mumbai,pressure,missing,1012.1,,1,44-Mumbai-51
+2025-12-25 14:00:00+00:00,Mumbai,pressure,invalid,1011.9,11.522009111971112,1,44-Mumbai-52
+2025-12-25 15:00:00+00:00,Mumbai,pressure,invalid,1012.5,11.522009111971112,1,44-Mumbai-52
+2025-12-25 16:00:00+00:00,Mumbai,pressure,invalid,1012.8,11.522009111971112,1,44-Mumbai-52
+2025-12-25 17:00:00+00:00,Mumbai,pressure,invalid,1012.8,11.522009111971112,1,44-Mumbai-52
+2025-12-25 18:00:00+00:00,Mumbai,pressure,invalid,1012.6,11.522009111971112,1,44-Mumbai-52
+2025-12-25 19:00:00+00:00,Mumbai,pressure,invalid,1012.4,11.522009111971112,1,44-Mumbai-52
+2025-12-25 20:00:00+00:00,Mumbai,pressure,invalid,1012.2,11.522009111971112,1,44-Mumbai-52
+2025-12-25 21:00:00+00:00,Mumbai,pressure,invalid,1012.0,11.522009111971112,1,44-Mumbai-52
+2025-12-25 22:00:00+00:00,Mumbai,pressure,invalid,1011.6,11.522009111971112,1,44-Mumbai-52
+2025-12-25 23:00:00+00:00,Mumbai,pressure,invalid,1012.0,11.522009111971112,1,44-Mumbai-52
+2025-12-26 00:00:00+00:00,Mumbai,pressure,invalid,1011.9,11.522009111971112,1,44-Mumbai-52
+2025-12-26 01:00:00+00:00,Mumbai,pressure,invalid,1012.6,11.522009111971112,1,44-Mumbai-52
+2025-12-26 02:00:00+00:00,Mumbai,pressure,invalid,1013.1,11.522009111971112,1,44-Mumbai-52
+2025-12-26 03:00:00+00:00,Mumbai,pressure,invalid,1014.0,11.522009111971112,1,44-Mumbai-52
+2025-12-28 17:00:00+00:00,Mumbai,pressure,bias,1013.0,1001.749798560461,1,44-Mumbai-53
+2025-12-28 18:00:00+00:00,Mumbai,pressure,bias,1012.6,1001.3497985604611,1,44-Mumbai-53
+2025-12-28 19:00:00+00:00,Mumbai,pressure,bias,1012.3,1001.049798560461,1,44-Mumbai-53
+2025-12-28 20:00:00+00:00,Mumbai,pressure,bias,1012.1,1000.8497985604611,1,44-Mumbai-53
+2025-12-28 21:00:00+00:00,Mumbai,pressure,bias,1011.8,1000.549798560461,1,44-Mumbai-53
+2025-12-28 22:00:00+00:00,Mumbai,pressure,bias,1011.8,1000.549798560461,1,44-Mumbai-53
+2025-12-28 23:00:00+00:00,Mumbai,pressure,bias,1012.0,1000.749798560461,1,44-Mumbai-53
+2025-12-29 00:00:00+00:00,Mumbai,pressure,bias,1012.1,1000.8497985604611,1,44-Mumbai-53
+2025-12-29 01:00:00+00:00,Mumbai,pressure,bias,1012.8,1001.549798560461,1,44-Mumbai-53
+2025-12-29 02:00:00+00:00,Mumbai,pressure,bias,1013.5,1002.249798560461,1,44-Mumbai-53
+2025-12-29 03:00:00+00:00,Mumbai,pressure,bias,1014.5,1003.249798560461,1,44-Mumbai-53
+2025-12-29 04:00:00+00:00,Mumbai,pressure,bias,1015.1,1003.8497985604611,1,44-Mumbai-53
+2025-12-29 05:00:00+00:00,Mumbai,pressure,bias,1015.3,1004.049798560461,1,44-Mumbai-53
+2025-12-29 06:00:00+00:00,Mumbai,pressure,bias,1014.5,1003.249798560461,1,44-Mumbai-53
+2025-07-23 00:00:00+00:00,New Delhi,temperature,spike,28.4,38.756366457611186,1,44-New Delhi-0
+2025-07-26 00:00:00+00:00,New Delhi,humidity,stuck,90.0,94.0,1,44-New Delhi-1
+2025-07-26 01:00:00+00:00,New Delhi,humidity,stuck,90.0,94.0,1,44-New Delhi-1
+2025-07-26 02:00:00+00:00,New Delhi,humidity,stuck,87.0,94.0,1,44-New Delhi-1
+2025-07-26 03:00:00+00:00,New Delhi,humidity,stuck,89.0,94.0,1,44-New Delhi-1
+2025-07-26 04:00:00+00:00,New Delhi,humidity,stuck,85.0,94.0,1,44-New Delhi-1
+2025-07-26 05:00:00+00:00,New Delhi,humidity,stuck,76.0,94.0,1,44-New Delhi-1
+2025-07-26 06:00:00+00:00,New Delhi,humidity,stuck,74.0,94.0,1,44-New Delhi-1
+2025-07-26 07:00:00+00:00,New Delhi,humidity,stuck,72.0,94.0,1,44-New Delhi-1
+2025-07-28 22:00:00+00:00,New Delhi,temperature,drift,27.8,28.244734756238007,1,44-New Delhi-2
+2025-07-28 23:00:00+00:00,New Delhi,temperature,drift,27.7,28.589469512476008,1,44-New Delhi-2
+2025-07-29 00:00:00+00:00,New Delhi,temperature,drift,28.2,29.534204268714014,1,44-New Delhi-2
+2025-07-29 01:00:00+00:00,New Delhi,temperature,drift,28.2,29.97893902495202,1,44-New Delhi-2
+2025-07-29 02:00:00+00:00,New Delhi,temperature,drift,28.2,30.423673781190022,1,44-New Delhi-2
+2025-07-29 03:00:00+00:00,New Delhi,temperature,drift,28.1,30.76840853742803,1,44-New Delhi-2
+2025-07-29 04:00:00+00:00,New Delhi,temperature,drift,28.2,31.313143293666034,1,44-New Delhi-2
+2025-07-29 05:00:00+00:00,New Delhi,temperature,drift,28.7,32.257878049904036,1,44-New Delhi-2
+2025-07-29 06:00:00+00:00,New Delhi,temperature,drift,28.8,32.802612806142044,1,44-New Delhi-2
+2025-07-29 07:00:00+00:00,New Delhi,temperature,drift,29.2,33.64734756238005,1,44-New Delhi-2
+2025-07-29 08:00:00+00:00,New Delhi,temperature,drift,30.6,35.49208231861805,1,44-New Delhi-2
+2025-07-31 21:00:00+00:00,New Delhi,pressure,missing,975.5,,1,44-New Delhi-3
+2025-07-31 22:00:00+00:00,New Delhi,pressure,missing,975.0,,1,44-New Delhi-3
+2025-07-31 23:00:00+00:00,New Delhi,pressure,missing,975.4,,1,44-New Delhi-3
+2025-08-01 00:00:00+00:00,New Delhi,pressure,missing,975.7,,1,44-New Delhi-3
+2025-08-01 01:00:00+00:00,New Delhi,pressure,missing,976.0,,1,44-New Delhi-3
+2025-08-01 02:00:00+00:00,New Delhi,pressure,missing,976.4,,1,44-New Delhi-3
+2025-08-03 23:00:00+00:00,New Delhi,humidity,invalid,87.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 00:00:00+00:00,New Delhi,humidity,invalid,87.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 01:00:00+00:00,New Delhi,humidity,invalid,87.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 02:00:00+00:00,New Delhi,humidity,invalid,87.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 03:00:00+00:00,New Delhi,humidity,invalid,88.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 04:00:00+00:00,New Delhi,humidity,invalid,90.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 05:00:00+00:00,New Delhi,humidity,invalid,88.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 06:00:00+00:00,New Delhi,humidity,invalid,82.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 07:00:00+00:00,New Delhi,humidity,invalid,80.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 08:00:00+00:00,New Delhi,humidity,invalid,80.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 09:00:00+00:00,New Delhi,humidity,invalid,78.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 10:00:00+00:00,New Delhi,humidity,invalid,80.0,123.63309646110514,1,44-New Delhi-4
+2025-08-04 11:00:00+00:00,New Delhi,humidity,invalid,81.0,123.63309646110514,1,44-New Delhi-4
+2025-08-06 18:00:00+00:00,New Delhi,temperature,bias,29.2,41.826771323493034,1,44-New Delhi-5
+2025-08-06 19:00:00+00:00,New Delhi,temperature,bias,28.9,41.52677132349303,1,44-New Delhi-5
+2025-08-06 20:00:00+00:00,New Delhi,temperature,bias,28.8,41.42677132349303,1,44-New Delhi-5
+2025-08-06 21:00:00+00:00,New Delhi,temperature,bias,28.6,41.22677132349303,1,44-New Delhi-5
+2025-08-06 22:00:00+00:00,New Delhi,temperature,bias,27.7,40.326771323493034,1,44-New Delhi-5
+2025-08-06 23:00:00+00:00,New Delhi,temperature,bias,27.4,40.02677132349303,1,44-New Delhi-5
+2025-08-07 00:00:00+00:00,New Delhi,temperature,bias,28.3,40.92677132349303,1,44-New Delhi-5
+2025-08-07 01:00:00+00:00,New Delhi,temperature,bias,28.2,40.826771323493034,1,44-New Delhi-5
+2025-08-07 02:00:00+00:00,New Delhi,temperature,bias,29.4,42.02677132349303,1,44-New Delhi-5
+2025-08-07 03:00:00+00:00,New Delhi,temperature,bias,29.7,42.326771323493034,1,44-New Delhi-5
+2025-08-07 04:00:00+00:00,New Delhi,temperature,bias,29.8,42.42677132349303,1,44-New Delhi-5
+2025-08-09 15:00:00+00:00,New Delhi,humidity,spike,93.0,65.56977647889084,1,44-New Delhi-6
+2025-08-12 19:00:00+00:00,New Delhi,temperature,stuck,28.8,29.0,1,44-New Delhi-7
+2025-08-12 20:00:00+00:00,New Delhi,temperature,stuck,28.5,29.0,1,44-New Delhi-7
+2025-08-12 21:00:00+00:00,New Delhi,temperature,stuck,28.4,29.0,1,44-New Delhi-7
+2025-08-12 22:00:00+00:00,New Delhi,temperature,stuck,28.2,29.0,1,44-New Delhi-7
+2025-08-12 23:00:00+00:00,New Delhi,temperature,stuck,28.3,29.0,1,44-New Delhi-7
+2025-08-13 00:00:00+00:00,New Delhi,temperature,stuck,28.9,29.0,1,44-New Delhi-7
+2025-08-13 01:00:00+00:00,New Delhi,temperature,stuck,29.0,29.0,0,44-New Delhi-7
+2025-08-13 02:00:00+00:00,New Delhi,temperature,stuck,29.9,29.0,1,44-New Delhi-7
+2025-08-13 03:00:00+00:00,New Delhi,temperature,stuck,30.2,29.0,1,44-New Delhi-7
+2025-08-13 04:00:00+00:00,New Delhi,temperature,stuck,30.4,29.0,1,44-New Delhi-7
+2025-08-13 05:00:00+00:00,New Delhi,temperature,stuck,31.8,29.0,1,44-New Delhi-7
+2025-08-13 06:00:00+00:00,New Delhi,temperature,stuck,33.5,29.0,1,44-New Delhi-7
+2025-08-13 07:00:00+00:00,New Delhi,temperature,stuck,33.6,29.0,1,44-New Delhi-7
+2025-08-13 08:00:00+00:00,New Delhi,temperature,stuck,34.5,29.0,1,44-New Delhi-7
+2025-08-15 16:00:00+00:00,New Delhi,humidity,drift,90.0,89.76826046555999,1,44-New Delhi-8
+2025-08-15 17:00:00+00:00,New Delhi,humidity,drift,92.0,91.53652093111998,1,44-New Delhi-8
+2025-08-15 18:00:00+00:00,New Delhi,humidity,drift,93.0,92.30478139667996,1,44-New Delhi-8
+2025-08-15 19:00:00+00:00,New Delhi,humidity,drift,92.0,91.07304186223995,1,44-New Delhi-8
+2025-08-15 20:00:00+00:00,New Delhi,humidity,drift,94.0,92.84130232779994,1,44-New Delhi-8
+2025-08-15 21:00:00+00:00,New Delhi,humidity,drift,95.0,93.60956279335993,1,44-New Delhi-8
+2025-08-15 22:00:00+00:00,New Delhi,humidity,drift,95.0,93.37782325891992,1,44-New Delhi-8
+2025-08-15 23:00:00+00:00,New Delhi,humidity,drift,96.0,94.14608372447991,1,44-New Delhi-8
+2025-08-16 00:00:00+00:00,New Delhi,humidity,drift,94.0,91.91434419003988,1,44-New Delhi-8
+2025-08-16 01:00:00+00:00,New Delhi,humidity,drift,94.0,91.68260465559987,1,44-New Delhi-8
+2025-08-16 02:00:00+00:00,New Delhi,humidity,drift,92.0,89.45086512115986,1,44-New Delhi-8
+2025-08-16 03:00:00+00:00,New Delhi,humidity,drift,90.0,87.21912558671985,1,44-New Delhi-8
+2025-08-16 04:00:00+00:00,New Delhi,humidity,drift,90.0,86.98738605227985,1,44-New Delhi-8
+2025-08-16 05:00:00+00:00,New Delhi,humidity,drift,85.0,81.75564651783984,1,44-New Delhi-8
+2025-08-16 06:00:00+00:00,New Delhi,humidity,drift,82.0,78.52390698339981,1,44-New Delhi-8
+2025-08-16 07:00:00+00:00,New Delhi,humidity,drift,80.0,76.2921674489598,1,44-New Delhi-8
+2025-08-16 08:00:00+00:00,New Delhi,humidity,drift,76.0,72.06042791451979,1,44-New Delhi-8
+2025-08-16 09:00:00+00:00,New Delhi,humidity,drift,75.0,70.82868838007978,1,44-New Delhi-8
+2025-08-16 10:00:00+00:00,New Delhi,humidity,drift,75.0,70.59694884563977,1,44-New Delhi-8
+2025-08-16 11:00:00+00:00,New Delhi,humidity,drift,75.0,70.36520931119975,1,44-New Delhi-8
+2025-08-16 12:00:00+00:00,New Delhi,humidity,drift,76.0,71.13346977675974,1,44-New Delhi-8
+2025-08-16 13:00:00+00:00,New Delhi,humidity,drift,77.0,71.90173024231973,1,44-New Delhi-8
+2025-08-16 14:00:00+00:00,New Delhi,humidity,drift,83.0,77.66999070787972,1,44-New Delhi-8
+2025-08-18 22:00:00+00:00,New Delhi,pressure,missing,978.7,,1,44-New Delhi-9
+2025-08-18 23:00:00+00:00,New Delhi,pressure,missing,978.5,,1,44-New Delhi-9
+2025-08-19 00:00:00+00:00,New Delhi,pressure,missing,979.0,,1,44-New Delhi-9
+2025-08-22 01:00:00+00:00,New Delhi,humidity,invalid,91.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 02:00:00+00:00,New Delhi,humidity,invalid,89.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 03:00:00+00:00,New Delhi,humidity,invalid,85.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 04:00:00+00:00,New Delhi,humidity,invalid,84.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 05:00:00+00:00,New Delhi,humidity,invalid,80.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 06:00:00+00:00,New Delhi,humidity,invalid,75.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 07:00:00+00:00,New Delhi,humidity,invalid,75.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 08:00:00+00:00,New Delhi,humidity,invalid,75.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 09:00:00+00:00,New Delhi,humidity,invalid,72.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 10:00:00+00:00,New Delhi,humidity,invalid,80.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 11:00:00+00:00,New Delhi,humidity,invalid,76.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 12:00:00+00:00,New Delhi,humidity,invalid,74.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 13:00:00+00:00,New Delhi,humidity,invalid,75.0,115.69926649435399,1,44-New Delhi-10
+2025-08-22 14:00:00+00:00,New Delhi,humidity,invalid,80.0,115.69926649435399,1,44-New Delhi-10
+2025-08-24 15:00:00+00:00,New Delhi,humidity,bias,89.0,122.88535365275537,1,44-New Delhi-11
+2025-08-24 16:00:00+00:00,New Delhi,humidity,bias,90.0,123.88535365275537,1,44-New Delhi-11
+2025-08-24 17:00:00+00:00,New Delhi,humidity,bias,93.0,126.88535365275537,1,44-New Delhi-11
+2025-08-24 18:00:00+00:00,New Delhi,humidity,bias,92.0,125.88535365275537,1,44-New Delhi-11
+2025-08-24 19:00:00+00:00,New Delhi,humidity,bias,92.0,125.88535365275537,1,44-New Delhi-11
+2025-08-24 20:00:00+00:00,New Delhi,humidity,bias,94.0,127.88535365275537,1,44-New Delhi-11
+2025-08-24 21:00:00+00:00,New Delhi,humidity,bias,94.0,127.88535365275537,1,44-New Delhi-11
+2025-08-24 22:00:00+00:00,New Delhi,humidity,bias,95.0,128.88535365275538,1,44-New Delhi-11
+2025-08-24 23:00:00+00:00,New Delhi,humidity,bias,95.0,128.88535365275538,1,44-New Delhi-11
+2025-08-25 00:00:00+00:00,New Delhi,humidity,bias,92.0,125.88535365275537,1,44-New Delhi-11
+2025-08-25 01:00:00+00:00,New Delhi,humidity,bias,91.0,124.88535365275537,1,44-New Delhi-11
+2025-08-25 02:00:00+00:00,New Delhi,humidity,bias,91.0,124.88535365275537,1,44-New Delhi-11
+2025-08-25 03:00:00+00:00,New Delhi,humidity,bias,90.0,123.88535365275537,1,44-New Delhi-11
+2025-08-25 04:00:00+00:00,New Delhi,humidity,bias,92.0,125.88535365275537,1,44-New Delhi-11
+2025-08-27 20:00:00+00:00,New Delhi,humidity,spike,92.0,71.87332316701801,1,44-New Delhi-12
+2025-08-30 21:00:00+00:00,New Delhi,temperature,stuck,27.5,27.9,1,44-New Delhi-13
+2025-08-30 22:00:00+00:00,New Delhi,temperature,stuck,27.2,27.9,1,44-New Delhi-13
+2025-08-30 23:00:00+00:00,New Delhi,temperature,stuck,27.1,27.9,1,44-New Delhi-13
+2025-08-31 00:00:00+00:00,New Delhi,temperature,stuck,27.2,27.9,1,44-New Delhi-13
+2025-08-31 01:00:00+00:00,New Delhi,temperature,stuck,27.2,27.9,1,44-New Delhi-13
+2025-08-31 02:00:00+00:00,New Delhi,temperature,stuck,27.1,27.9,1,44-New Delhi-13
+2025-08-31 03:00:00+00:00,New Delhi,temperature,stuck,27.3,27.9,1,44-New Delhi-13
+2025-08-31 04:00:00+00:00,New Delhi,temperature,stuck,27.1,27.9,1,44-New Delhi-13
+2025-08-31 05:00:00+00:00,New Delhi,temperature,stuck,27.7,27.9,1,44-New Delhi-13
+2025-08-31 06:00:00+00:00,New Delhi,temperature,stuck,27.8,27.9,1,44-New Delhi-13
+2025-08-31 07:00:00+00:00,New Delhi,temperature,stuck,27.6,27.9,1,44-New Delhi-13
+2025-09-02 20:00:00+00:00,New Delhi,temperature,drift,25.5,25.135946328941273,1,44-New Delhi-14
+2025-09-02 21:00:00+00:00,New Delhi,temperature,drift,25.7,24.97189265788254,1,44-New Delhi-14
+2025-09-02 22:00:00+00:00,New Delhi,temperature,drift,25.6,24.507838986823817,1,44-New Delhi-14
+2025-09-02 23:00:00+00:00,New Delhi,temperature,drift,25.6,24.14378531576509,1,44-New Delhi-14
+2025-09-03 00:00:00+00:00,New Delhi,temperature,drift,26.2,24.37973164470636,1,44-New Delhi-14
+2025-09-03 01:00:00+00:00,New Delhi,temperature,drift,26.3,24.11567797364763,1,44-New Delhi-14
+2025-09-03 02:00:00+00:00,New Delhi,temperature,drift,26.6,24.051624302588905,1,44-New Delhi-14
+2025-09-03 03:00:00+00:00,New Delhi,temperature,drift,26.5,23.587570631530177,1,44-New Delhi-14
+2025-09-03 04:00:00+00:00,New Delhi,temperature,drift,26.6,23.32351696047145,1,44-New Delhi-14
+2025-09-03 05:00:00+00:00,New Delhi,temperature,drift,27.9,24.259463289412718,1,44-New Delhi-14
+2025-09-03 06:00:00+00:00,New Delhi,temperature,drift,29.6,25.595409618353994,1,44-New Delhi-14
+2025-09-03 07:00:00+00:00,New Delhi,temperature,drift,30.1,25.731355947295267,1,44-New Delhi-14
+2025-09-03 08:00:00+00:00,New Delhi,temperature,drift,30.6,25.867302276236536,1,44-New Delhi-14
+2025-09-03 09:00:00+00:00,New Delhi,temperature,drift,29.7,24.603248605177807,1,44-New Delhi-14
+2025-09-03 10:00:00+00:00,New Delhi,temperature,drift,27.5,22.03919493411908,1,44-New Delhi-14
+2025-09-03 11:00:00+00:00,New Delhi,temperature,drift,25.8,19.97514126306035,1,44-New Delhi-14
+2025-09-03 12:00:00+00:00,New Delhi,temperature,drift,26.1,19.911087592001625,1,44-New Delhi-14
+2025-09-03 13:00:00+00:00,New Delhi,temperature,drift,26.5,19.947033920942896,1,44-New Delhi-14
+2025-09-03 14:00:00+00:00,New Delhi,temperature,drift,26.4,19.482980249884168,1,44-New Delhi-14
+2025-09-03 15:00:00+00:00,New Delhi,temperature,drift,26.1,18.81892657882544,1,44-New Delhi-14
+2025-09-03 16:00:00+00:00,New Delhi,temperature,drift,26.2,18.55487290776671,1,44-New Delhi-14
+2025-09-03 17:00:00+00:00,New Delhi,temperature,drift,26.2,18.190819236707984,1,44-New Delhi-14
+2025-09-05 17:00:00+00:00,New Delhi,humidity,missing,92.0,,1,44-New Delhi-15
+2025-09-05 18:00:00+00:00,New Delhi,humidity,missing,92.0,,1,44-New Delhi-15
+2025-09-05 19:00:00+00:00,New Delhi,humidity,missing,93.0,,1,44-New Delhi-15
+2025-09-05 20:00:00+00:00,New Delhi,humidity,missing,93.0,,1,44-New Delhi-15
+2025-09-05 21:00:00+00:00,New Delhi,humidity,missing,93.0,,1,44-New Delhi-15
+2025-09-08 22:00:00+00:00,New Delhi,humidity,invalid,83.0,142.48644088151497,1,44-New Delhi-16
+2025-09-08 23:00:00+00:00,New Delhi,humidity,invalid,84.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 00:00:00+00:00,New Delhi,humidity,invalid,83.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 01:00:00+00:00,New Delhi,humidity,invalid,84.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 02:00:00+00:00,New Delhi,humidity,invalid,81.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 03:00:00+00:00,New Delhi,humidity,invalid,80.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 04:00:00+00:00,New Delhi,humidity,invalid,79.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 05:00:00+00:00,New Delhi,humidity,invalid,71.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 06:00:00+00:00,New Delhi,humidity,invalid,66.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 07:00:00+00:00,New Delhi,humidity,invalid,64.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 08:00:00+00:00,New Delhi,humidity,invalid,63.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 09:00:00+00:00,New Delhi,humidity,invalid,61.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 10:00:00+00:00,New Delhi,humidity,invalid,66.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 11:00:00+00:00,New Delhi,humidity,invalid,66.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 12:00:00+00:00,New Delhi,humidity,invalid,66.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 13:00:00+00:00,New Delhi,humidity,invalid,67.0,142.48644088151497,1,44-New Delhi-16
+2025-09-09 14:00:00+00:00,New Delhi,humidity,invalid,73.0,142.48644088151497,1,44-New Delhi-16
+2025-09-11 18:00:00+00:00,New Delhi,temperature,bias,27.8,42.90342301081202,1,44-New Delhi-17
+2025-09-11 19:00:00+00:00,New Delhi,temperature,bias,27.5,42.603423010812016,1,44-New Delhi-17
+2025-09-11 20:00:00+00:00,New Delhi,temperature,bias,26.8,41.90342301081202,1,44-New Delhi-17
+2025-09-11 21:00:00+00:00,New Delhi,temperature,bias,26.6,41.70342301081202,1,44-New Delhi-17
+2025-09-11 22:00:00+00:00,New Delhi,temperature,bias,26.3,41.40342301081202,1,44-New Delhi-17
+2025-09-11 23:00:00+00:00,New Delhi,temperature,bias,26.4,41.503423010812014,1,44-New Delhi-17
+2025-09-12 00:00:00+00:00,New Delhi,temperature,bias,27.0,42.103423010812016,1,44-New Delhi-17
+2025-09-12 01:00:00+00:00,New Delhi,temperature,bias,27.0,42.103423010812016,1,44-New Delhi-17
+2025-09-12 02:00:00+00:00,New Delhi,temperature,bias,27.6,42.70342301081202,1,44-New Delhi-17
+2025-09-14 14:00:00+00:00,New Delhi,humidity,spike,69.0,100.1552030862928,1,44-New Delhi-18
+2025-09-18 00:00:00+00:00,New Delhi,pressure,stuck,981.1,981.1,0,44-New Delhi-19
+2025-09-18 01:00:00+00:00,New Delhi,pressure,stuck,981.6,981.1,1,44-New Delhi-19
+2025-09-18 02:00:00+00:00,New Delhi,pressure,stuck,982.3,981.1,1,44-New Delhi-19
+2025-09-18 03:00:00+00:00,New Delhi,pressure,stuck,982.8,981.1,1,44-New Delhi-19
+2025-09-18 04:00:00+00:00,New Delhi,pressure,stuck,983.3,981.1,1,44-New Delhi-19
+2025-09-18 05:00:00+00:00,New Delhi,pressure,stuck,983.6,981.1,1,44-New Delhi-19
+2025-09-18 06:00:00+00:00,New Delhi,pressure,stuck,983.0,981.1,1,44-New Delhi-19
+2025-09-18 07:00:00+00:00,New Delhi,pressure,stuck,982.4,981.1,1,44-New Delhi-19
+2025-09-20 20:00:00+00:00,New Delhi,humidity,drift,84.0,85.41366517723341,1,44-New Delhi-20
+2025-09-20 21:00:00+00:00,New Delhi,humidity,drift,85.0,87.82733035446684,1,44-New Delhi-20
+2025-09-20 22:00:00+00:00,New Delhi,humidity,drift,86.0,90.24099553170025,1,44-New Delhi-20
+2025-09-20 23:00:00+00:00,New Delhi,humidity,drift,86.0,91.65466070893368,1,44-New Delhi-20
+2025-09-21 00:00:00+00:00,New Delhi,humidity,drift,84.0,91.06832588616709,1,44-New Delhi-20
+2025-09-21 01:00:00+00:00,New Delhi,humidity,drift,83.0,91.4819910634005,1,44-New Delhi-20
+2025-09-21 02:00:00+00:00,New Delhi,humidity,drift,78.0,87.89565624063393,1,44-New Delhi-20
+2025-09-21 03:00:00+00:00,New Delhi,humidity,drift,76.0,87.30932141786734,1,44-New Delhi-20
+2025-09-21 04:00:00+00:00,New Delhi,humidity,drift,74.0,86.72298659510076,1,44-New Delhi-20
+2025-09-21 05:00:00+00:00,New Delhi,humidity,drift,63.0,77.13665177233418,1,44-New Delhi-20
+2025-09-21 06:00:00+00:00,New Delhi,humidity,drift,59.0,74.55031694956759,1,44-New Delhi-20
+2025-09-21 07:00:00+00:00,New Delhi,humidity,drift,58.0,74.963982126801,1,44-New Delhi-20
+2025-09-21 08:00:00+00:00,New Delhi,humidity,drift,54.0,72.37764730403443,1,44-New Delhi-20
+2025-09-21 09:00:00+00:00,New Delhi,humidity,drift,53.0,72.79131248126784,1,44-New Delhi-20
+2025-09-24 01:00:00+00:00,New Delhi,humidity,missing,76.0,,1,44-New Delhi-21
+2025-09-26 19:00:00+00:00,New Delhi,temperature,invalid,27.7,95.07242322987175,1,44-New Delhi-22
+2025-09-26 20:00:00+00:00,New Delhi,temperature,invalid,27.0,95.07242322987175,1,44-New Delhi-22
+2025-09-26 21:00:00+00:00,New Delhi,temperature,invalid,26.9,95.07242322987175,1,44-New Delhi-22
+2025-09-26 22:00:00+00:00,New Delhi,temperature,invalid,26.5,95.07242322987175,1,44-New Delhi-22
+2025-09-26 23:00:00+00:00,New Delhi,temperature,invalid,26.2,95.07242322987175,1,44-New Delhi-22
+2025-09-27 00:00:00+00:00,New Delhi,temperature,invalid,26.9,95.07242322987175,1,44-New Delhi-22
+2025-09-27 01:00:00+00:00,New Delhi,temperature,invalid,26.7,95.07242322987175,1,44-New Delhi-22
+2025-09-27 02:00:00+00:00,New Delhi,temperature,invalid,28.0,95.07242322987175,1,44-New Delhi-22
+2025-09-29 16:00:00+00:00,New Delhi,pressure,bias,979.9,988.9928220886823,1,44-New Delhi-23
+2025-09-29 17:00:00+00:00,New Delhi,pressure,bias,979.8,988.8928220886822,1,44-New Delhi-23
+2025-09-29 18:00:00+00:00,New Delhi,pressure,bias,980.3,989.3928220886822,1,44-New Delhi-23
+2025-09-29 19:00:00+00:00,New Delhi,pressure,bias,980.2,989.2928220886823,1,44-New Delhi-23
+2025-09-29 20:00:00+00:00,New Delhi,pressure,bias,979.8,988.8928220886822,1,44-New Delhi-23
+2025-09-29 21:00:00+00:00,New Delhi,pressure,bias,979.0,988.0928220886823,1,44-New Delhi-23
+2025-09-29 22:00:00+00:00,New Delhi,pressure,bias,979.7,988.7928220886823,1,44-New Delhi-23
+2025-09-29 23:00:00+00:00,New Delhi,pressure,bias,979.2,988.2928220886823,1,44-New Delhi-23
+2025-09-30 00:00:00+00:00,New Delhi,pressure,bias,979.7,988.7928220886823,1,44-New Delhi-23
+2025-09-30 01:00:00+00:00,New Delhi,pressure,bias,980.2,989.2928220886823,1,44-New Delhi-23
+2025-09-30 02:00:00+00:00,New Delhi,pressure,bias,980.5,989.5928220886823,1,44-New Delhi-23
+2025-09-30 03:00:00+00:00,New Delhi,pressure,bias,981.1,990.1928220886823,1,44-New Delhi-23
+2025-10-02 16:00:00+00:00,New Delhi,humidity,spike,87.0,68.63910025187938,1,44-New Delhi-24
+2025-10-05 19:00:00+00:00,New Delhi,pressure,stuck,983.5,983.6,1,44-New Delhi-25
+2025-10-05 20:00:00+00:00,New Delhi,pressure,stuck,983.4,983.6,1,44-New Delhi-25
+2025-10-05 21:00:00+00:00,New Delhi,pressure,stuck,983.2,983.6,1,44-New Delhi-25
+2025-10-05 22:00:00+00:00,New Delhi,pressure,stuck,983.0,983.6,1,44-New Delhi-25
+2025-10-05 23:00:00+00:00,New Delhi,pressure,stuck,983.4,983.6,1,44-New Delhi-25
+2025-10-06 00:00:00+00:00,New Delhi,pressure,stuck,983.5,983.6,1,44-New Delhi-25
+2025-10-06 01:00:00+00:00,New Delhi,pressure,stuck,983.8,983.6,1,44-New Delhi-25
+2025-10-06 02:00:00+00:00,New Delhi,pressure,stuck,984.6,983.6,1,44-New Delhi-25
+2025-10-06 03:00:00+00:00,New Delhi,pressure,stuck,985.4,983.6,1,44-New Delhi-25
+2025-10-06 04:00:00+00:00,New Delhi,pressure,stuck,985.2,983.6,1,44-New Delhi-25
+2025-10-06 05:00:00+00:00,New Delhi,pressure,stuck,985.5,983.6,1,44-New Delhi-25
+2025-10-06 06:00:00+00:00,New Delhi,pressure,stuck,986.0,983.6,1,44-New Delhi-25
+2025-10-06 07:00:00+00:00,New Delhi,pressure,stuck,986.0,983.6,1,44-New Delhi-25
+2025-10-06 08:00:00+00:00,New Delhi,pressure,stuck,985.1,983.6,1,44-New Delhi-25
+2025-10-06 09:00:00+00:00,New Delhi,pressure,stuck,984.2,983.6,1,44-New Delhi-25
+2025-10-09 01:00:00+00:00,New Delhi,humidity,drift,91.0,90.74085888433137,1,44-New Delhi-26
+2025-10-09 02:00:00+00:00,New Delhi,humidity,drift,88.0,87.48171776866276,1,44-New Delhi-26
+2025-10-09 03:00:00+00:00,New Delhi,humidity,drift,86.0,85.22257665299414,1,44-New Delhi-26
+2025-10-09 04:00:00+00:00,New Delhi,humidity,drift,86.0,84.96343553732551,1,44-New Delhi-26
+2025-10-09 05:00:00+00:00,New Delhi,humidity,drift,73.0,71.7042944216569,1,44-New Delhi-26
+2025-10-09 06:00:00+00:00,New Delhi,humidity,drift,63.0,61.44515330598827,1,44-New Delhi-26
+2025-10-09 07:00:00+00:00,New Delhi,humidity,drift,61.0,59.186012190319644,1,44-New Delhi-26
+2025-10-09 08:00:00+00:00,New Delhi,humidity,drift,56.0,53.926871074651025,1,44-New Delhi-26
+2025-10-09 09:00:00+00:00,New Delhi,humidity,drift,57.0,54.667729958982406,1,44-New Delhi-26
+2025-10-09 10:00:00+00:00,New Delhi,humidity,drift,61.0,58.40858884331378,1,44-New Delhi-26
+2025-10-09 11:00:00+00:00,New Delhi,humidity,drift,64.0,61.14944772764516,1,44-New Delhi-26
+2025-10-09 12:00:00+00:00,New Delhi,humidity,drift,63.0,59.89030661197654,1,44-New Delhi-26
+2025-10-09 13:00:00+00:00,New Delhi,humidity,drift,67.0,63.631165496307915,1,44-New Delhi-26
+2025-10-09 14:00:00+00:00,New Delhi,humidity,drift,70.0,66.37202438063929,1,44-New Delhi-26
+2025-10-09 15:00:00+00:00,New Delhi,humidity,drift,76.0,72.11288326497068,1,44-New Delhi-26
+2025-10-09 16:00:00+00:00,New Delhi,humidity,drift,76.0,71.85374214930205,1,44-New Delhi-26
+2025-10-09 17:00:00+00:00,New Delhi,humidity,drift,81.0,76.59460103363342,1,44-New Delhi-26
+2025-10-09 18:00:00+00:00,New Delhi,humidity,drift,82.0,77.33545991796481,1,44-New Delhi-26
+2025-10-11 20:00:00+00:00,New Delhi,temperature,missing,21.8,,1,44-New Delhi-27
+2025-10-11 21:00:00+00:00,New Delhi,temperature,missing,21.7,,1,44-New Delhi-27
+2025-10-11 22:00:00+00:00,New Delhi,temperature,missing,20.8,,1,44-New Delhi-27
+2025-10-11 23:00:00+00:00,New Delhi,temperature,missing,20.3,,1,44-New Delhi-27
+2025-10-14 19:00:00+00:00,New Delhi,temperature,invalid,22.8,83.70456818687484,1,44-New Delhi-28
+2025-10-14 20:00:00+00:00,New Delhi,temperature,invalid,21.4,83.70456818687484,1,44-New Delhi-28
+2025-10-14 21:00:00+00:00,New Delhi,temperature,invalid,20.2,83.70456818687484,1,44-New Delhi-28
+2025-10-14 22:00:00+00:00,New Delhi,temperature,invalid,18.8,83.70456818687484,1,44-New Delhi-28
+2025-10-14 23:00:00+00:00,New Delhi,temperature,invalid,18.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 00:00:00+00:00,New Delhi,temperature,invalid,19.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 01:00:00+00:00,New Delhi,temperature,invalid,19.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 02:00:00+00:00,New Delhi,temperature,invalid,21.7,83.70456818687484,1,44-New Delhi-28
+2025-10-15 03:00:00+00:00,New Delhi,temperature,invalid,22.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 04:00:00+00:00,New Delhi,temperature,invalid,23.2,83.70456818687484,1,44-New Delhi-28
+2025-10-15 05:00:00+00:00,New Delhi,temperature,invalid,27.7,83.70456818687484,1,44-New Delhi-28
+2025-10-15 06:00:00+00:00,New Delhi,temperature,invalid,30.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 07:00:00+00:00,New Delhi,temperature,invalid,30.6,83.70456818687484,1,44-New Delhi-28
+2025-10-15 08:00:00+00:00,New Delhi,temperature,invalid,31.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 09:00:00+00:00,New Delhi,temperature,invalid,31.4,83.70456818687484,1,44-New Delhi-28
+2025-10-15 10:00:00+00:00,New Delhi,temperature,invalid,29.8,83.70456818687484,1,44-New Delhi-28
+2025-10-15 11:00:00+00:00,New Delhi,temperature,invalid,29.6,83.70456818687484,1,44-New Delhi-28
+2025-10-17 14:00:00+00:00,New Delhi,temperature,bias,27.0,11.891197583798213,1,44-New Delhi-29
+2025-10-17 15:00:00+00:00,New Delhi,temperature,bias,25.3,10.191197583798214,1,44-New Delhi-29
+2025-10-17 16:00:00+00:00,New Delhi,temperature,bias,25.0,9.891197583798213,1,44-New Delhi-29
+2025-10-17 17:00:00+00:00,New Delhi,temperature,bias,23.5,8.391197583798213,1,44-New Delhi-29
+2025-10-17 18:00:00+00:00,New Delhi,temperature,bias,22.5,7.391197583798213,1,44-New Delhi-29
+2025-10-17 19:00:00+00:00,New Delhi,temperature,bias,21.8,6.691197583798214,1,44-New Delhi-29
+2025-10-17 20:00:00+00:00,New Delhi,temperature,bias,20.9,5.791197583798212,1,44-New Delhi-29
+2025-10-17 21:00:00+00:00,New Delhi,temperature,bias,21.0,5.891197583798213,1,44-New Delhi-29
+2025-10-17 22:00:00+00:00,New Delhi,temperature,bias,20.5,5.391197583798213,1,44-New Delhi-29
+2025-10-17 23:00:00+00:00,New Delhi,temperature,bias,20.5,5.391197583798213,1,44-New Delhi-29
+2025-10-18 00:00:00+00:00,New Delhi,temperature,bias,21.4,6.291197583798212,1,44-New Delhi-29
+2025-10-18 01:00:00+00:00,New Delhi,temperature,bias,21.4,6.291197583798212,1,44-New Delhi-29
+2025-10-18 02:00:00+00:00,New Delhi,temperature,bias,22.9,7.791197583798212,1,44-New Delhi-29
+2025-10-18 03:00:00+00:00,New Delhi,temperature,bias,23.2,8.091197583798213,1,44-New Delhi-29
+2025-10-18 04:00:00+00:00,New Delhi,temperature,bias,23.8,8.691197583798214,1,44-New Delhi-29
+2025-10-18 05:00:00+00:00,New Delhi,temperature,bias,27.4,12.291197583798212,1,44-New Delhi-29
+2025-10-20 14:00:00+00:00,New Delhi,humidity,spike,73.0,41.21773596824383,1,44-New Delhi-30
+2025-10-23 17:00:00+00:00,New Delhi,temperature,stuck,23.4,24.3,1,44-New Delhi-31
+2025-10-23 18:00:00+00:00,New Delhi,temperature,stuck,22.3,24.3,1,44-New Delhi-31
+2025-10-23 19:00:00+00:00,New Delhi,temperature,stuck,20.0,24.3,1,44-New Delhi-31
+2025-10-23 20:00:00+00:00,New Delhi,temperature,stuck,18.8,24.3,1,44-New Delhi-31
+2025-10-23 21:00:00+00:00,New Delhi,temperature,stuck,18.8,24.3,1,44-New Delhi-31
+2025-10-23 22:00:00+00:00,New Delhi,temperature,stuck,18.2,24.3,1,44-New Delhi-31
+2025-10-23 23:00:00+00:00,New Delhi,temperature,stuck,18.2,24.3,1,44-New Delhi-31
+2025-10-24 00:00:00+00:00,New Delhi,temperature,stuck,18.9,24.3,1,44-New Delhi-31
+2025-10-24 01:00:00+00:00,New Delhi,temperature,stuck,18.9,24.3,1,44-New Delhi-31
+2025-10-24 02:00:00+00:00,New Delhi,temperature,stuck,20.4,24.3,1,44-New Delhi-31
+2025-10-24 03:00:00+00:00,New Delhi,temperature,stuck,21.2,24.3,1,44-New Delhi-31
+2025-10-24 04:00:00+00:00,New Delhi,temperature,stuck,22.3,24.3,1,44-New Delhi-31
+2025-10-24 05:00:00+00:00,New Delhi,temperature,stuck,27.2,24.3,1,44-New Delhi-31
+2025-10-24 06:00:00+00:00,New Delhi,temperature,stuck,29.2,24.3,1,44-New Delhi-31
+2025-10-24 07:00:00+00:00,New Delhi,temperature,stuck,29.7,24.3,1,44-New Delhi-31
+2025-10-24 08:00:00+00:00,New Delhi,temperature,stuck,31.0,24.3,1,44-New Delhi-31
+2025-10-24 09:00:00+00:00,New Delhi,temperature,stuck,31.0,24.3,1,44-New Delhi-31
+2025-10-24 10:00:00+00:00,New Delhi,temperature,stuck,28.5,24.3,1,44-New Delhi-31
+2025-10-24 11:00:00+00:00,New Delhi,temperature,stuck,28.2,24.3,1,44-New Delhi-31
+2025-10-24 12:00:00+00:00,New Delhi,temperature,stuck,27.2,24.3,1,44-New Delhi-31
+2025-10-24 13:00:00+00:00,New Delhi,temperature,stuck,26.3,24.3,1,44-New Delhi-31
+2025-10-24 14:00:00+00:00,New Delhi,temperature,stuck,24.1,24.3,1,44-New Delhi-31
+2025-10-26 14:00:00+00:00,New Delhi,pressure,drift,987.2,987.3242058902636,1,44-New Delhi-32
+2025-10-26 15:00:00+00:00,New Delhi,pressure,drift,987.5,987.7484117805269,1,44-New Delhi-32
+2025-10-26 16:00:00+00:00,New Delhi,pressure,drift,987.7,988.0726176707905,1,44-New Delhi-32
+2025-10-26 17:00:00+00:00,New Delhi,pressure,drift,987.7,988.196823561054,1,44-New Delhi-32
+2025-10-26 18:00:00+00:00,New Delhi,pressure,drift,988.0,988.6210294513174,1,44-New Delhi-32
+2025-10-26 19:00:00+00:00,New Delhi,pressure,drift,988.1,988.8452353415809,1,44-New Delhi-32
+2025-10-26 20:00:00+00:00,New Delhi,pressure,drift,988.0,988.8694412318443,1,44-New Delhi-32
+2025-10-26 21:00:00+00:00,New Delhi,pressure,drift,987.7,988.6936471221079,1,44-New Delhi-32
+2025-10-26 22:00:00+00:00,New Delhi,pressure,drift,987.6,988.7178530123713,1,44-New Delhi-32
+2025-10-26 23:00:00+00:00,New Delhi,pressure,drift,987.1,988.3420589026348,1,44-New Delhi-32
+2025-10-27 00:00:00+00:00,New Delhi,pressure,drift,987.8,989.1662647928982,1,44-New Delhi-32
+2025-10-27 01:00:00+00:00,New Delhi,pressure,drift,988.2,989.6904706831617,1,44-New Delhi-32
+2025-10-27 02:00:00+00:00,New Delhi,pressure,drift,989.0,990.6146765734252,1,44-New Delhi-32
+2025-10-27 03:00:00+00:00,New Delhi,pressure,drift,989.5,991.2388824636887,1,44-New Delhi-32
+2025-10-27 04:00:00+00:00,New Delhi,pressure,drift,990.4,992.2630883539522,1,44-New Delhi-32
+2025-10-27 05:00:00+00:00,New Delhi,pressure,drift,990.6,992.5872942442156,1,44-New Delhi-32
+2025-10-29 18:00:00+00:00,New Delhi,humidity,missing,87.0,,1,44-New Delhi-33
+2025-10-29 19:00:00+00:00,New Delhi,humidity,missing,82.0,,1,44-New Delhi-33
+2025-10-29 20:00:00+00:00,New Delhi,humidity,missing,86.0,,1,44-New Delhi-33
+2025-11-01 19:00:00+00:00,New Delhi,humidity,invalid,77.0,129.10627325888473,1,44-New Delhi-34
+2025-11-01 20:00:00+00:00,New Delhi,humidity,invalid,78.0,129.10627325888473,1,44-New Delhi-34
+2025-11-01 21:00:00+00:00,New Delhi,humidity,invalid,80.0,129.10627325888473,1,44-New Delhi-34
+2025-11-01 22:00:00+00:00,New Delhi,humidity,invalid,82.0,129.10627325888473,1,44-New Delhi-34
+2025-11-01 23:00:00+00:00,New Delhi,humidity,invalid,82.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 00:00:00+00:00,New Delhi,humidity,invalid,82.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 01:00:00+00:00,New Delhi,humidity,invalid,82.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 02:00:00+00:00,New Delhi,humidity,invalid,81.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 03:00:00+00:00,New Delhi,humidity,invalid,78.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 04:00:00+00:00,New Delhi,humidity,invalid,74.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 05:00:00+00:00,New Delhi,humidity,invalid,60.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 06:00:00+00:00,New Delhi,humidity,invalid,53.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 07:00:00+00:00,New Delhi,humidity,invalid,49.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 08:00:00+00:00,New Delhi,humidity,invalid,40.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 09:00:00+00:00,New Delhi,humidity,invalid,38.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 10:00:00+00:00,New Delhi,humidity,invalid,49.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 11:00:00+00:00,New Delhi,humidity,invalid,53.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 12:00:00+00:00,New Delhi,humidity,invalid,60.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 13:00:00+00:00,New Delhi,humidity,invalid,62.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 14:00:00+00:00,New Delhi,humidity,invalid,66.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 15:00:00+00:00,New Delhi,humidity,invalid,72.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 16:00:00+00:00,New Delhi,humidity,invalid,73.0,129.10627325888473,1,44-New Delhi-34
+2025-11-02 17:00:00+00:00,New Delhi,humidity,invalid,77.0,129.10627325888473,1,44-New Delhi-34
+2025-11-04 20:00:00+00:00,New Delhi,humidity,bias,83.0,51.506298317368234,1,44-New Delhi-35
+2025-11-04 21:00:00+00:00,New Delhi,humidity,bias,82.0,50.506298317368234,1,44-New Delhi-35
+2025-11-04 22:00:00+00:00,New Delhi,humidity,bias,100.0,68.50629831736823,1,44-New Delhi-35
+2025-11-04 23:00:00+00:00,New Delhi,humidity,bias,100.0,68.50629831736823,1,44-New Delhi-35
+2025-11-05 00:00:00+00:00,New Delhi,humidity,bias,95.0,63.506298317368234,1,44-New Delhi-35
+2025-11-05 01:00:00+00:00,New Delhi,humidity,bias,96.0,64.50629831736823,1,44-New Delhi-35
+2025-11-05 02:00:00+00:00,New Delhi,humidity,bias,97.0,65.50629831736823,1,44-New Delhi-35
+2025-11-05 03:00:00+00:00,New Delhi,humidity,bias,97.0,65.50629831736823,1,44-New Delhi-35
+2025-11-05 04:00:00+00:00,New Delhi,humidity,bias,93.0,61.506298317368234,1,44-New Delhi-35
+2025-11-05 05:00:00+00:00,New Delhi,humidity,bias,77.0,45.506298317368234,1,44-New Delhi-35
+2025-11-05 06:00:00+00:00,New Delhi,humidity,bias,66.0,34.506298317368234,1,44-New Delhi-35
+2025-11-05 07:00:00+00:00,New Delhi,humidity,bias,63.0,31.50629831736823,1,44-New Delhi-35
+2025-11-05 08:00:00+00:00,New Delhi,humidity,bias,52.0,20.50629831736823,1,44-New Delhi-35
+2025-11-05 09:00:00+00:00,New Delhi,humidity,bias,50.0,18.50629831736823,1,44-New Delhi-35
+2025-11-05 10:00:00+00:00,New Delhi,humidity,bias,55.0,23.50629831736823,1,44-New Delhi-35
+2025-11-07 20:00:00+00:00,New Delhi,pressure,spike,989.0,996.2587114225319,1,44-New Delhi-36
+2025-11-10 23:00:00+00:00,New Delhi,humidity,stuck,87.0,86.0,1,44-New Delhi-37
+2025-11-11 00:00:00+00:00,New Delhi,humidity,stuck,88.0,86.0,1,44-New Delhi-37
+2025-11-11 01:00:00+00:00,New Delhi,humidity,stuck,88.0,86.0,1,44-New Delhi-37
+2025-11-11 02:00:00+00:00,New Delhi,humidity,stuck,80.0,86.0,1,44-New Delhi-37
+2025-11-11 03:00:00+00:00,New Delhi,humidity,stuck,75.0,86.0,1,44-New Delhi-37
+2025-11-11 04:00:00+00:00,New Delhi,humidity,stuck,69.0,86.0,1,44-New Delhi-37
+2025-11-11 05:00:00+00:00,New Delhi,humidity,stuck,51.0,86.0,1,44-New Delhi-37
+2025-11-11 06:00:00+00:00,New Delhi,humidity,stuck,42.0,86.0,1,44-New Delhi-37
+2025-11-11 07:00:00+00:00,New Delhi,humidity,stuck,40.0,86.0,1,44-New Delhi-37
+2025-11-11 08:00:00+00:00,New Delhi,humidity,stuck,35.0,86.0,1,44-New Delhi-37
+2025-11-11 09:00:00+00:00,New Delhi,humidity,stuck,34.0,86.0,1,44-New Delhi-37
+2025-11-11 10:00:00+00:00,New Delhi,humidity,stuck,46.0,86.0,1,44-New Delhi-37
+2025-11-11 11:00:00+00:00,New Delhi,humidity,stuck,50.0,86.0,1,44-New Delhi-37
+2025-11-11 12:00:00+00:00,New Delhi,humidity,stuck,57.0,86.0,1,44-New Delhi-37
+2025-11-13 21:00:00+00:00,New Delhi,temperature,drift,13.3,12.400769788812585,1,44-New Delhi-38
+2025-11-13 22:00:00+00:00,New Delhi,temperature,drift,11.9,10.10153957762517,1,44-New Delhi-38
+2025-11-13 23:00:00+00:00,New Delhi,temperature,drift,11.8,9.102309366437755,1,44-New Delhi-38
+2025-11-14 00:00:00+00:00,New Delhi,temperature,drift,12.4,8.803079155250337,1,44-New Delhi-38
+2025-11-14 01:00:00+00:00,New Delhi,temperature,drift,12.3,7.803848944062923,1,44-New Delhi-38
+2025-11-14 02:00:00+00:00,New Delhi,temperature,drift,13.3,7.904618732875508,1,44-New Delhi-38
+2025-11-14 03:00:00+00:00,New Delhi,temperature,drift,13.9,7.605388521688091,1,44-New Delhi-38
+2025-11-14 04:00:00+00:00,New Delhi,temperature,drift,16.3,9.106158310500676,1,44-New Delhi-38
+2025-11-14 05:00:00+00:00,New Delhi,temperature,drift,21.4,13.306928099313259,1,44-New Delhi-38
+2025-11-14 06:00:00+00:00,New Delhi,temperature,drift,23.5,14.507697888125845,1,44-New Delhi-38
+2025-11-14 07:00:00+00:00,New Delhi,temperature,drift,23.7,13.80846767693843,1,44-New Delhi-38
+2025-11-14 08:00:00+00:00,New Delhi,temperature,drift,26.0,15.209237465751015,1,44-New Delhi-38
+2025-11-14 09:00:00+00:00,New Delhi,temperature,drift,26.3,14.610007254563598,1,44-New Delhi-38
+2025-11-14 10:00:00+00:00,New Delhi,temperature,drift,23.0,10.410777043376182,1,44-New Delhi-38
+2025-11-14 11:00:00+00:00,New Delhi,temperature,drift,22.8,9.311546832188768,1,44-New Delhi-38
+2025-11-14 12:00:00+00:00,New Delhi,temperature,drift,21.8,7.412316621001352,1,44-New Delhi-38
+2025-11-16 15:00:00+00:00,New Delhi,pressure,missing,993.6,,1,44-New Delhi-39
+2025-11-16 16:00:00+00:00,New Delhi,pressure,missing,993.9,,1,44-New Delhi-39
+2025-11-16 17:00:00+00:00,New Delhi,pressure,missing,993.8,,1,44-New Delhi-39
+2025-11-16 18:00:00+00:00,New Delhi,pressure,missing,993.9,,1,44-New Delhi-39
+2025-11-16 19:00:00+00:00,New Delhi,pressure,missing,993.2,,1,44-New Delhi-39
+2025-11-16 20:00:00+00:00,New Delhi,pressure,missing,993.1,,1,44-New Delhi-39
+2025-11-19 14:00:00+00:00,New Delhi,temperature,invalid,20.6,87.3903550443416,1,44-New Delhi-40
+2025-11-19 15:00:00+00:00,New Delhi,temperature,invalid,18.3,87.3903550443416,1,44-New Delhi-40
+2025-11-19 16:00:00+00:00,New Delhi,temperature,invalid,18.1,87.3903550443416,1,44-New Delhi-40
+2025-11-19 17:00:00+00:00,New Delhi,temperature,invalid,17.4,87.3903550443416,1,44-New Delhi-40
+2025-11-19 18:00:00+00:00,New Delhi,temperature,invalid,16.8,87.3903550443416,1,44-New Delhi-40
+2025-11-19 19:00:00+00:00,New Delhi,temperature,invalid,16.5,87.3903550443416,1,44-New Delhi-40
+2025-11-19 20:00:00+00:00,New Delhi,temperature,invalid,14.9,87.3903550443416,1,44-New Delhi-40
+2025-11-19 21:00:00+00:00,New Delhi,temperature,invalid,13.5,87.3903550443416,1,44-New Delhi-40
+2025-11-19 22:00:00+00:00,New Delhi,temperature,invalid,13.0,87.3903550443416,1,44-New Delhi-40
+2025-11-19 23:00:00+00:00,New Delhi,temperature,invalid,13.0,87.3903550443416,1,44-New Delhi-40
+2025-11-20 00:00:00+00:00,New Delhi,temperature,invalid,13.1,87.3903550443416,1,44-New Delhi-40
+2025-11-20 01:00:00+00:00,New Delhi,temperature,invalid,12.8,87.3903550443416,1,44-New Delhi-40
+2025-11-22 22:00:00+00:00,New Delhi,pressure,bias,990.5,980.0549272456636,1,44-New Delhi-41
+2025-11-22 23:00:00+00:00,New Delhi,pressure,bias,990.4,979.9549272456636,1,44-New Delhi-41
+2025-11-23 00:00:00+00:00,New Delhi,pressure,bias,990.9,980.4549272456636,1,44-New Delhi-41
+2025-11-23 01:00:00+00:00,New Delhi,pressure,bias,991.4,980.9549272456636,1,44-New Delhi-41
+2025-11-23 02:00:00+00:00,New Delhi,pressure,bias,992.1,981.6549272456637,1,44-New Delhi-41
+2025-11-23 03:00:00+00:00,New Delhi,pressure,bias,993.1,982.6549272456637,1,44-New Delhi-41
+2025-11-23 04:00:00+00:00,New Delhi,pressure,bias,993.6,983.1549272456637,1,44-New Delhi-41
+2025-11-23 05:00:00+00:00,New Delhi,pressure,bias,994.3,983.8549272456636,1,44-New Delhi-41
+2025-11-23 06:00:00+00:00,New Delhi,pressure,bias,993.6,983.1549272456637,1,44-New Delhi-41
+2025-11-23 07:00:00+00:00,New Delhi,pressure,bias,993.0,982.5549272456636,1,44-New Delhi-41
+2025-11-23 08:00:00+00:00,New Delhi,pressure,bias,991.8,981.3549272456636,1,44-New Delhi-41
+2025-11-23 09:00:00+00:00,New Delhi,pressure,bias,991.4,980.9549272456636,1,44-New Delhi-41
+2025-11-23 10:00:00+00:00,New Delhi,pressure,bias,990.3,979.8549272456636,1,44-New Delhi-41
+2025-11-23 11:00:00+00:00,New Delhi,pressure,bias,990.3,979.8549272456636,1,44-New Delhi-41
+2025-11-23 12:00:00+00:00,New Delhi,pressure,bias,990.4,979.9549272456636,1,44-New Delhi-41
+2025-11-23 13:00:00+00:00,New Delhi,pressure,bias,990.8,980.3549272456636,1,44-New Delhi-41
+2025-11-23 14:00:00+00:00,New Delhi,pressure,bias,991.0,980.5549272456636,1,44-New Delhi-41
+2025-11-23 15:00:00+00:00,New Delhi,pressure,bias,991.2,980.7549272456637,1,44-New Delhi-41
+2025-11-23 16:00:00+00:00,New Delhi,pressure,bias,991.8,981.3549272456636,1,44-New Delhi-41
+2025-11-25 15:00:00+00:00,New Delhi,humidity,spike,77.0,51.006530446520614,1,44-New Delhi-42
+2025-11-28 14:00:00+00:00,New Delhi,humidity,stuck,72.0,63.0,1,44-New Delhi-43
+2025-11-28 15:00:00+00:00,New Delhi,humidity,stuck,78.0,63.0,1,44-New Delhi-43
+2025-11-28 16:00:00+00:00,New Delhi,humidity,stuck,76.0,63.0,1,44-New Delhi-43
+2025-11-28 17:00:00+00:00,New Delhi,humidity,stuck,78.0,63.0,1,44-New Delhi-43
+2025-11-28 18:00:00+00:00,New Delhi,humidity,stuck,76.0,63.0,1,44-New Delhi-43
+2025-11-28 19:00:00+00:00,New Delhi,humidity,stuck,75.0,63.0,1,44-New Delhi-43
+2025-11-28 20:00:00+00:00,New Delhi,humidity,stuck,78.0,63.0,1,44-New Delhi-43
+2025-11-28 21:00:00+00:00,New Delhi,humidity,stuck,79.0,63.0,1,44-New Delhi-43
+2025-11-28 22:00:00+00:00,New Delhi,humidity,stuck,84.0,63.0,1,44-New Delhi-43
+2025-11-28 23:00:00+00:00,New Delhi,humidity,stuck,86.0,63.0,1,44-New Delhi-43
+2025-11-29 00:00:00+00:00,New Delhi,humidity,stuck,84.0,63.0,1,44-New Delhi-43
+2025-11-29 01:00:00+00:00,New Delhi,humidity,stuck,85.0,63.0,1,44-New Delhi-43
+2025-11-29 02:00:00+00:00,New Delhi,humidity,stuck,84.0,63.0,1,44-New Delhi-43
+2025-11-29 03:00:00+00:00,New Delhi,humidity,stuck,80.0,63.0,1,44-New Delhi-43
+2025-11-29 04:00:00+00:00,New Delhi,humidity,stuck,72.0,63.0,1,44-New Delhi-43
+2025-11-29 05:00:00+00:00,New Delhi,humidity,stuck,54.0,63.0,1,44-New Delhi-43
+2025-11-29 06:00:00+00:00,New Delhi,humidity,stuck,46.0,63.0,1,44-New Delhi-43
+2025-11-29 07:00:00+00:00,New Delhi,humidity,stuck,43.0,63.0,1,44-New Delhi-43
+2025-12-01 21:00:00+00:00,New Delhi,pressure,drift,989.1,990.2466059358542,1,44-New Delhi-44
+2025-12-01 22:00:00+00:00,New Delhi,pressure,drift,988.6,990.8932118717083,1,44-New Delhi-44
+2025-12-01 23:00:00+00:00,New Delhi,pressure,drift,988.9,992.3398178075624,1,44-New Delhi-44
+2025-12-02 00:00:00+00:00,New Delhi,pressure,drift,988.9,993.4864237434166,1,44-New Delhi-44
+2025-12-02 01:00:00+00:00,New Delhi,pressure,drift,989.7,995.4330296792708,1,44-New Delhi-44
+2025-12-02 02:00:00+00:00,New Delhi,pressure,drift,990.5,997.3796356151249,1,44-New Delhi-44
+2025-12-02 03:00:00+00:00,New Delhi,pressure,drift,991.4,999.4262415509791,1,44-New Delhi-44
+2025-12-02 04:00:00+00:00,New Delhi,pressure,drift,991.7,1000.8728474868333,1,44-New Delhi-44
+2025-12-02 05:00:00+00:00,New Delhi,pressure,drift,992.4,1002.7194534226873,1,44-New Delhi-44
+2025-12-02 06:00:00+00:00,New Delhi,pressure,drift,991.7,1003.1660593585415,1,44-New Delhi-44
+2025-12-02 07:00:00+00:00,New Delhi,pressure,drift,990.8,1003.4126652943955,1,44-New Delhi-44
+2025-12-02 08:00:00+00:00,New Delhi,pressure,drift,989.5,1003.2592712302497,1,44-New Delhi-44
+2025-12-02 09:00:00+00:00,New Delhi,pressure,drift,988.9,1003.8058771661039,1,44-New Delhi-44
+2025-12-02 10:00:00+00:00,New Delhi,pressure,drift,987.9,1003.952483101958,1,44-New Delhi-44
+2025-12-05 01:00:00+00:00,New Delhi,humidity,missing,88.0,,1,44-New Delhi-45
+2025-12-05 02:00:00+00:00,New Delhi,humidity,missing,84.0,,1,44-New Delhi-45
+2025-12-05 03:00:00+00:00,New Delhi,humidity,missing,82.0,,1,44-New Delhi-45
+2025-12-07 15:00:00+00:00,New Delhi,pressure,invalid,993.0,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 16:00:00+00:00,New Delhi,pressure,invalid,993.1,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 17:00:00+00:00,New Delhi,pressure,invalid,993.2,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 18:00:00+00:00,New Delhi,pressure,invalid,993.0,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 19:00:00+00:00,New Delhi,pressure,invalid,992.9,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 20:00:00+00:00,New Delhi,pressure,invalid,992.4,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 21:00:00+00:00,New Delhi,pressure,invalid,992.1,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 22:00:00+00:00,New Delhi,pressure,invalid,991.4,-2.665208636098302,1,44-New Delhi-46
+2025-12-07 23:00:00+00:00,New Delhi,pressure,invalid,991.5,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 00:00:00+00:00,New Delhi,pressure,invalid,991.9,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 01:00:00+00:00,New Delhi,pressure,invalid,992.5,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 02:00:00+00:00,New Delhi,pressure,invalid,993.5,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 03:00:00+00:00,New Delhi,pressure,invalid,994.6,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 04:00:00+00:00,New Delhi,pressure,invalid,995.0,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 05:00:00+00:00,New Delhi,pressure,invalid,995.9,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 06:00:00+00:00,New Delhi,pressure,invalid,995.2,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 07:00:00+00:00,New Delhi,pressure,invalid,994.4,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 08:00:00+00:00,New Delhi,pressure,invalid,993.3,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 09:00:00+00:00,New Delhi,pressure,invalid,992.6,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 10:00:00+00:00,New Delhi,pressure,invalid,992.2,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 11:00:00+00:00,New Delhi,pressure,invalid,992.0,-2.665208636098302,1,44-New Delhi-46
+2025-12-08 12:00:00+00:00,New Delhi,pressure,invalid,992.3,-2.665208636098302,1,44-New Delhi-46
+2025-12-10 17:00:00+00:00,New Delhi,pressure,bias,992.7,1012.6437589934035,1,44-New Delhi-47
+2025-12-10 18:00:00+00:00,New Delhi,pressure,bias,992.5,1012.4437589934034,1,44-New Delhi-47
+2025-12-10 19:00:00+00:00,New Delhi,pressure,bias,992.4,1012.3437589934034,1,44-New Delhi-47
+2025-12-10 20:00:00+00:00,New Delhi,pressure,bias,992.0,1011.9437589934034,1,44-New Delhi-47
+2025-12-10 21:00:00+00:00,New Delhi,pressure,bias,991.7,1011.6437589934035,1,44-New Delhi-47
+2025-12-10 22:00:00+00:00,New Delhi,pressure,bias,991.1,1011.0437589934035,1,44-New Delhi-47
+2025-12-10 23:00:00+00:00,New Delhi,pressure,bias,991.1,1011.0437589934035,1,44-New Delhi-47
+2025-12-11 00:00:00+00:00,New Delhi,pressure,bias,990.8,1010.7437589934034,1,44-New Delhi-47
+2025-12-11 01:00:00+00:00,New Delhi,pressure,bias,991.1,1011.0437589934035,1,44-New Delhi-47
+2025-12-11 02:00:00+00:00,New Delhi,pressure,bias,992.0,1011.9437589934034,1,44-New Delhi-47
+2025-12-11 03:00:00+00:00,New Delhi,pressure,bias,992.8,1012.7437589934034,1,44-New Delhi-47
+2025-12-11 04:00:00+00:00,New Delhi,pressure,bias,993.4,1013.3437589934034,1,44-New Delhi-47
+2025-12-11 05:00:00+00:00,New Delhi,pressure,bias,993.7,1013.6437589934035,1,44-New Delhi-47
+2025-12-11 06:00:00+00:00,New Delhi,pressure,bias,993.0,1012.9437589934034,1,44-New Delhi-47
+2025-12-11 07:00:00+00:00,New Delhi,pressure,bias,992.1,1012.0437589934035,1,44-New Delhi-47
+2025-12-11 08:00:00+00:00,New Delhi,pressure,bias,991.3,1011.2437589934034,1,44-New Delhi-47
+2025-12-11 09:00:00+00:00,New Delhi,pressure,bias,990.6,1010.5437589934035,1,44-New Delhi-47
+2025-12-11 10:00:00+00:00,New Delhi,pressure,bias,990.3,1010.2437589934034,1,44-New Delhi-47
+2025-12-11 11:00:00+00:00,New Delhi,pressure,bias,989.9,1009.8437589934034,1,44-New Delhi-47
+2025-12-11 12:00:00+00:00,New Delhi,pressure,bias,990.1,1010.0437589934035,1,44-New Delhi-47
+2025-12-11 13:00:00+00:00,New Delhi,pressure,bias,990.3,1010.2437589934034,1,44-New Delhi-47
+2025-12-13 16:00:00+00:00,New Delhi,temperature,spike,14.1,18.046980201573263,1,44-New Delhi-48
+2025-12-16 15:00:00+00:00,New Delhi,humidity,stuck,74.0,67.0,1,44-New Delhi-49
+2025-12-16 16:00:00+00:00,New Delhi,humidity,stuck,75.0,67.0,1,44-New Delhi-49
+2025-12-16 17:00:00+00:00,New Delhi,humidity,stuck,81.0,67.0,1,44-New Delhi-49
+2025-12-16 18:00:00+00:00,New Delhi,humidity,stuck,82.0,67.0,1,44-New Delhi-49
+2025-12-16 19:00:00+00:00,New Delhi,humidity,stuck,85.0,67.0,1,44-New Delhi-49
+2025-12-16 20:00:00+00:00,New Delhi,humidity,stuck,89.0,67.0,1,44-New Delhi-49
+2025-12-16 21:00:00+00:00,New Delhi,humidity,stuck,90.0,67.0,1,44-New Delhi-49
+2025-12-16 22:00:00+00:00,New Delhi,humidity,stuck,93.0,67.0,1,44-New Delhi-49
+2025-12-19 19:00:00+00:00,New Delhi,pressure,drift,988.6,987.0834251797431,1,44-New Delhi-50
+2025-12-19 20:00:00+00:00,New Delhi,pressure,drift,988.4,985.3668503594861,1,44-New Delhi-50
+2025-12-19 21:00:00+00:00,New Delhi,pressure,drift,987.8,983.2502755392292,1,44-New Delhi-50
+2025-12-19 22:00:00+00:00,New Delhi,pressure,drift,987.7,981.6337007189722,1,44-New Delhi-50
+2025-12-19 23:00:00+00:00,New Delhi,pressure,drift,987.4,979.8171258987153,1,44-New Delhi-50
+2025-12-20 00:00:00+00:00,New Delhi,pressure,drift,988.0,978.9005510784584,1,44-New Delhi-50
+2025-12-20 01:00:00+00:00,New Delhi,pressure,drift,988.5,977.8839762582014,1,44-New Delhi-50
+2025-12-20 02:00:00+00:00,New Delhi,pressure,drift,989.8,977.6674014379445,1,44-New Delhi-50
+2025-12-20 03:00:00+00:00,New Delhi,pressure,drift,990.9,977.2508266176875,1,44-New Delhi-50
+2025-12-20 04:00:00+00:00,New Delhi,pressure,drift,991.7,976.5342517974307,1,44-New Delhi-50
+2025-12-20 05:00:00+00:00,New Delhi,pressure,drift,992.5,975.8176769771737,1,44-New Delhi-50
+2025-12-20 06:00:00+00:00,New Delhi,pressure,drift,992.1,973.9011021569167,1,44-New Delhi-50
+2025-12-22 16:00:00+00:00,New Delhi,temperature,missing,14.1,,1,44-New Delhi-51
+2025-12-25 18:00:00+00:00,New Delhi,pressure,invalid,991.8,-4.07754073322597,1,44-New Delhi-52
+2025-12-25 19:00:00+00:00,New Delhi,pressure,invalid,991.5,-4.07754073322597,1,44-New Delhi-52
+2025-12-25 20:00:00+00:00,New Delhi,pressure,invalid,991.2,-4.07754073322597,1,44-New Delhi-52
+2025-12-25 21:00:00+00:00,New Delhi,pressure,invalid,990.8,-4.07754073322597,1,44-New Delhi-52
+2025-12-25 22:00:00+00:00,New Delhi,pressure,invalid,990.8,-4.07754073322597,1,44-New Delhi-52
+2025-12-25 23:00:00+00:00,New Delhi,pressure,invalid,991.0,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 00:00:00+00:00,New Delhi,pressure,invalid,991.1,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 01:00:00+00:00,New Delhi,pressure,invalid,991.4,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 02:00:00+00:00,New Delhi,pressure,invalid,991.8,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 03:00:00+00:00,New Delhi,pressure,invalid,992.6,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 04:00:00+00:00,New Delhi,pressure,invalid,993.1,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 05:00:00+00:00,New Delhi,pressure,invalid,994.0,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 06:00:00+00:00,New Delhi,pressure,invalid,993.3,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 07:00:00+00:00,New Delhi,pressure,invalid,992.7,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 08:00:00+00:00,New Delhi,pressure,invalid,991.9,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 09:00:00+00:00,New Delhi,pressure,invalid,991.4,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 10:00:00+00:00,New Delhi,pressure,invalid,991.0,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 11:00:00+00:00,New Delhi,pressure,invalid,990.7,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 12:00:00+00:00,New Delhi,pressure,invalid,990.4,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 13:00:00+00:00,New Delhi,pressure,invalid,991.2,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 14:00:00+00:00,New Delhi,pressure,invalid,991.5,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 15:00:00+00:00,New Delhi,pressure,invalid,991.7,-4.07754073322597,1,44-New Delhi-52
+2025-12-26 16:00:00+00:00,New Delhi,pressure,invalid,991.7,-4.07754073322597,1,44-New Delhi-52
+2025-12-28 17:00:00+00:00,New Delhi,humidity,bias,100.0,120.02706124738634,1,44-New Delhi-53
+2025-12-28 18:00:00+00:00,New Delhi,humidity,bias,98.0,118.02706124738634,1,44-New Delhi-53
+2025-12-28 19:00:00+00:00,New Delhi,humidity,bias,96.0,116.02706124738634,1,44-New Delhi-53
+2025-12-28 20:00:00+00:00,New Delhi,humidity,bias,99.0,119.02706124738634,1,44-New Delhi-53
+2025-12-28 21:00:00+00:00,New Delhi,humidity,bias,100.0,120.02706124738634,1,44-New Delhi-53
+2025-12-28 22:00:00+00:00,New Delhi,humidity,bias,99.0,119.02706124738634,1,44-New Delhi-53
+2025-12-28 23:00:00+00:00,New Delhi,humidity,bias,100.0,120.02706124738634,1,44-New Delhi-53
+2025-12-29 00:00:00+00:00,New Delhi,humidity,bias,98.0,118.02706124738634,1,44-New Delhi-53
+2025-12-29 01:00:00+00:00,New Delhi,humidity,bias,98.0,118.02706124738634,1,44-New Delhi-53
+2025-12-29 02:00:00+00:00,New Delhi,humidity,bias,97.0,117.02706124738634,1,44-New Delhi-53
+2025-12-29 03:00:00+00:00,New Delhi,humidity,bias,98.0,118.02706124738634,1,44-New Delhi-53
+2025-12-29 04:00:00+00:00,New Delhi,humidity,bias,100.0,120.02706124738634,1,44-New Delhi-53
+2025-12-29 05:00:00+00:00,New Delhi,humidity,bias,97.0,117.02706124738634,1,44-New Delhi-53
+2025-12-29 06:00:00+00:00,New Delhi,humidity,bias,89.0,109.02706124738634,1,44-New Delhi-53
+2025-12-29 07:00:00+00:00,New Delhi,humidity,bias,82.0,102.02706124738634,1,44-New Delhi-53
+2025-12-29 08:00:00+00:00,New Delhi,humidity,bias,68.0,88.02706124738634,1,44-New Delhi-53
+2025-12-29 09:00:00+00:00,New Delhi,humidity,bias,65.0,85.02706124738634,1,44-New Delhi-53
+2025-12-29 10:00:00+00:00,New Delhi,humidity,bias,71.0,91.02706124738634,1,44-New Delhi-53

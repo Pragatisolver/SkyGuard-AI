@@ -1,0 +1,108 @@
+{
+  "examples": {
+    "normal": "2025-10-11 13:00:00+00:00",
+    "unusual": "2025-09-03 08:00:00+00:00"
+  },
+  "scenarios": [
+    {
+      "scenario": "Normal weather",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "NORMAL",
+      "model_score": 0.014789082109928131,
+      "affected_sensor": "None",
+      "probable_fault_type": "None",
+      "reason": "No quality-control failure or strong temporal fault evidence; the model score is below the fault threshold.",
+      "modified_readings": 0,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Temperature spike",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "PROBABLE SENSOR FAULT",
+      "model_score": 0.8428797125816345,
+      "affected_sensor": "temperature",
+      "probable_fault_type": "spike (suspected)",
+      "reason": "XGBoost score exceeds the validation-selected threshold. Temperature changed +17.50 \u00b0C/hour, beyond 1.5\u00d7 its learned usual change limit (5.40). Joint values and changes lack a close learned historical analogue.",
+      "modified_readings": 1,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Frozen humidity",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "PROBABLE SENSOR FAULT",
+      "model_score": 0.8957473039627075,
+      "affected_sensor": "humidity",
+      "probable_fault_type": "stuck (suspected)",
+      "reason": "XGBoost score exceeds the validation-selected threshold. Humidity repeated for 38 consecutive readings, beyond its learned local persistence limit (12). Joint weather context has a historical analogue.",
+      "modified_readings": 36,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Pressure drift",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "UNCERTAIN",
+      "model_score": 0.221468985080719,
+      "affected_sensor": "pressure",
+      "probable_fault_type": "drift / bias (unresolved)",
+      "reason": "Model, temporal and learned weather-context evidence disagree or lack support. Pressure differs from its past-only 24-hour mean by +10.63 hPa.",
+      "modified_readings": 24,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Missing reading",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "PROBABLE SENSOR FAULT",
+      "model_score": 0.9818564057350159,
+      "affected_sensor": "temperature",
+      "probable_fault_type": "missing",
+      "reason": "Explicit quality-control failure. Temperature has no observation; inspect telemetry and sensor power.",
+      "modified_readings": 1,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Invalid humidity",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "PROBABLE SENSOR FAULT",
+      "model_score": 0.9671007990837097,
+      "affected_sensor": "humidity",
+      "probable_fault_type": "invalid",
+      "reason": "Explicit quality-control failure. Humidity reading 115 % is outside the configured physical plausibility screen.",
+      "modified_readings": 1,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Naturally unusual weather",
+      "timestamp": "2025-09-03 08:00:00+00:00",
+      "decision": "METEOROLOGICALLY CONSISTENT EXTREME",
+      "model_score": 0.022241530939936638,
+      "affected_sensor": "temperature, humidity",
+      "probable_fault_type": "None",
+      "reason": "Outside the learned local 1\u201399% range or recent baseline, but joint values, changes and season have a historical analogue; model score is below the fault threshold. This does not confirm an extreme weather event.",
+      "modified_readings": 0,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "Uncertain: limited history",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "UNCERTAIN",
+      "model_score": 0.011725029908120632,
+      "affected_sensor": "temperature, pressure, humidity",
+      "probable_fault_type": "drift / bias (unresolved)",
+      "reason": "Insufficient continuous past context or no location-specific training reference. The ML score alone cannot determine a fault.",
+      "modified_readings": 0,
+      "authentic_base_rows": 192
+    },
+    {
+      "scenario": "55\u00b0C temperature example",
+      "timestamp": "2025-10-11 13:00:00+00:00",
+      "decision": "PROBABLE SENSOR FAULT",
+      "model_score": 0.8428797125816345,
+      "affected_sensor": "temperature",
+      "probable_fault_type": "spike (suspected)",
+      "reason": "XGBoost score exceeds the validation-selected threshold. Temperature changed +27.60 \u00b0C/hour, beyond 1.5\u00d7 its learned usual change limit (5.40). Joint values and changes lack a close learned historical analogue.",
+      "modified_readings": 1,
+      "authentic_base_rows": 192
+    }
+  ],
+  "note": "These are observed model outputs, not hardcoded expected labels. 55\u00b0C is a simulated test on authentic context; limited-history case uses a real unmodified row."
+}

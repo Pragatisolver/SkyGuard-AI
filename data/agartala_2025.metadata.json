@@ -1,0 +1,61 @@
+{
+  "source": "Open-Meteo / ERA5 historical reanalysis (model-based; not raw AWS measurements)",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.8315&longitude=91.2868&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Csurface_pressure%2Crelative_humidity_2m&timezone=UTC&models=era5&temperature_unit=celsius",
+  "documentation": "https://open-meteo.com/en/docs/historical-weather-api",
+  "location": "Agartala",
+  "requested_coordinates": [
+    23.8315,
+    91.2868
+  ],
+  "returned_coordinates": [
+    23.75,
+    91.25
+  ],
+  "elevation": 12.0,
+  "start": "2025-01-01 00:00:00+00:00",
+  "end": "2025-12-31 23:00:00+00:00",
+  "records": 8760,
+  "units": {
+    "temperature": "\u00b0C",
+    "pressure": "hPa",
+    "humidity": "%"
+  },
+  "model": "era5",
+  "timezone": "UTC",
+  "quality": {
+    "records": 8760,
+    "duplicate_timestamps": 0,
+    "missing": {
+      "temperature": 0,
+      "pressure": 0,
+      "humidity": 0
+    },
+    "invalid": {
+      "temperature": 0,
+      "pressure": 0,
+      "humidity": 0
+    },
+    "non_hourly_intervals": 0,
+    "units": {
+      "temperature": "\u00b0C",
+      "pressure": "hPa",
+      "humidity": "%"
+    },
+    "ranges": {
+      "temperature": [
+        10.8,
+        37.5
+      ],
+      "pressure": [
+        987.1,
+        1019.8
+      ],
+      "humidity": [
+        26.0,
+        100.0
+      ]
+    }
+  },
+  "downloaded_at": "2026-12-09T16:42:41.930451+00:00",
+  "sha256": "85f37a125abfe8b10dc8f11acf3e2e7d0596ed20e2190d896a021d35aaac2293"
+}
