@@ -1,10 +1,23 @@
 # SkyGuard AI
 
+**[Open the live dashboard](https://skyguard-ai-pragatisolver.streamlit.app/)** · [Source code](https://github.com/Pragatisolver/SkyGuard-AI)
+
 **Team Nexora · Smart India Hackathon 2026 · SIH26073 · Disaster Management**
 
 A working Python/Streamlit prototype for probable temperature, surface-pressure and relative-humidity sensor/data anomalies. XGBoost uses authentic historical meteorology with separately simulated sensor faults. A conservative context policy distinguishes likely faults, unusual but historically supported weather, and cases requiring review.
 
 This is a research demonstration, not an operational warning system. It does not confirm extreme weather events or establish accuracy on physical AWS failures.
+
+## Try the live app
+
+The dashboard is hosted on Streamlit Community Cloud. If it has gone to sleep, click **Yes, get this app back up!** and allow it to restart.
+
+- **Historical replay:** explore the included New Delhi, Agartala and Mumbai observations with no new data download.
+- **Current weather:** retrieve Open-Meteo estimates with recent context and the actual observation timestamp.
+- **Simulation mode:** select **55°C temperature example**, click **Inject Anomaly**, then **Run Detection**. Use **Reset Simulation** to restore the authentic observations.
+- Open **Model performance** for measured held-out results or **Anomaly history** to download the current window as CSV.
+
+Verified on **18 December 2026** in the hosted app: historical replay, 55°C injection and real XGBoost inference, reset, performance metrics, anomaly-history CSV download, and current-weather retrieval. The 55°C test returned **PROBABLE SENSOR FAULT** with an uncalibrated model score of **0.951**, using its abrupt change and historical context. Reset returned **NORMAL**. The cloud runs Debian Linux with Python **3.14.11**; the full 33-test automated suite was run locally with Python **3.11.9**.
 
 ## Run the delivered prototype
 
@@ -38,7 +51,7 @@ brew install libomp
 python -c "import xgboost; print(xgboost.__version__)"
 ```
 
-This missing runtime was encountered, installed, and verified on the actual Mac. The task environment reuses already installed Python packages through its project virtual environment; the fresh-install instructions above create an isolated environment. No CUDA, TensorFlow, Docker, database, React or FastAPI is required. Linux/Windows have not been executed here; use native Python and appropriate XGBoost platform runtimes.
+This missing runtime was encountered, installed, and verified on the actual Mac. The task environment reuses already installed Python packages through its project virtual environment; the fresh-install instructions above create an isolated environment. No CUDA, TensorFlow, Docker, database, React or FastAPI is required. The hosted Linux app passed the browser checks listed above; Windows has not been tested.
 
 Only when data or model artifacts are absent, or when intentionally rebuilding:
 
@@ -59,6 +72,30 @@ python scenarios.py
 ```
 
 Rebuild the model after changing the dataset or feature pipeline. The shipped dataset-quality test expects the delivered three-city dataset. `--force` explicitly replaces year caches; it is not needed for ordinary startup. Restart Streamlit after rebuilding artifacts to clear its in-memory cache.
+
+## Deploy with Streamlit Community Cloud
+
+The repository includes the trained model, historical data and measured reports, so deployment does not require downloading data or retraining.
+
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) and choose **Create app → Deploy from repo** (a public app from GitHub).
+2. Use these settings:
+
+   | Setting | Value |
+   |---|---|
+   | Repository | `Pragatisolver/SkyGuard-AI` |
+   | Branch | `main` |
+   | Main file path | `app.py` |
+   | Advanced settings → Python version | `3.14` (the verified hosted runtime) |
+   | App URL | `skyguard-ai-pragatisolver` (use a different available name for a separate deployment) |
+   | Secrets | None required |
+
+3. Click **Deploy**, wait for the build to finish, and open the app URL provided by Streamlit.
+
+`requirements.txt` selects the CPU-only XGBoost 3.2.0 package on Linux and the regular package on macOS/Windows. `packages.txt` installs the Linux OpenMP runtime (`libgomp1`). The app loads its saved artifacts on startup. The [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) explains the hosting settings.
+
+Push application changes to `main` to update the hosted app. After replacing data or model artifacts, reboot the app from its Streamlit management panel to clear cached resources. Cloud-local current-weather caches and simulation state are temporary; download any anomaly history you want to keep. The included historical dataset remains available from GitHub after a restart.
+
+If a build fails, inspect **Manage app → Logs**, check the Python version and dependency installation, and confirm that `data/` and `models/` are present. Historical replay and historical simulation can run without a fresh weather API request; Current weather needs network access.
 
 ## Authentic data and provenance
 
@@ -229,7 +266,7 @@ python -m pip check
 - **Subtle drift/bias and mild spikes:** many remain undetected or uncertain. Longer persistence can also make baselines adapt to corruption.
 - **Distribution and evaluation limits:** reanalysis is smoother than real sensors; no actual labelled AWS faults were used. Synthetic positives and repeated clean/corrupted rows are correlated, accuracy is class-imbalanced, and this single chronological test period emphasizes July–December. There is no calibration, independent event validation or uncertainty interval on the measured metrics.
 - **Context limits:** nearest historical analogues and three variables are insufficient to confirm or exclude real meteorological extremes. Current forecast estimates differ from ERA5 training data; their accuracy is not established by the historical test metrics. Custom locations lack local profiles.
-- **Scope:** no multiclass fault model, LSTM, advanced SHAP, hardware integration, predictive maintenance, persistent incident database or cloud deployment. History is the current loaded window, not a cross-session incident log.
+- **Scope:** no multiclass fault model, LSTM, advanced SHAP, hardware integration, predictive maintenance or persistent incident database. History is the current loaded window, not a cross-session incident log.
 
 ## Next phase
 
